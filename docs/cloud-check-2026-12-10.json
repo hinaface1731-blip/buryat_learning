@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-10",
+  "site": "https://hinaface1731-blip.github.io/buryat_learning/",
+  "bundleSha256": "857a9a752a24de73f07781c44f36522fbcface6625259a49f12339fcfb7ada68",
+  "observedModule": "Object.defineProperty(e,\"SERVER_ENABLED\",{enumerable:!0,get:function(){return n}}),r(d[0]),r(d[1]),r(d[2]),r(d[3]);const t=null,n=!1},1190,[1191,1510,1197,29]);\n__d(function(g,r,i,a,m,e,d){\"use strict",
+  "serverEnabled": false,
+  "environmentConfigured": false,
+  "authenticatedRoundTrip": "blocked-no-config-or-test-accounts",
+  "javascriptUrl": "https://hinaface1731-blip.github.io/buryat_learning/_expo/static/js/web/__common-02491e3b8c79757c0251d509267fca40.js"
+}

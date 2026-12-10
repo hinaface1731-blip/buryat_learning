@@ -5,10 +5,10 @@ describe('контент курса', () => {
     expect(() => buildContent(rawContent)).not.toThrow();
   });
 
-  it('алфавит содержит 36 букв и помечен для сверки по картинке', () => {
+  it('алфавит содержит 36 букв, сверенных по таблице, без отметки проверки носителем', () => {
     const { letters } = buildContent(rawContent);
     expect(letters).toHaveLength(36);
-    expect(letters.every((l) => l.needs_image_check && !l.verified)).toBe(true);
+    expect(letters.every((l) => !l.needs_image_check && !l.verified)).toBe(true);
     expect(letters.filter((l) => l.special).map((l) => l.lower)).toEqual(['ө', 'ү', 'һ']);
   });
 

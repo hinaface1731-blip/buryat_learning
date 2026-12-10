@@ -72,7 +72,9 @@
     "import:dialogues": "tsx scripts/import-dialogues.ts",
     "review:priority": "tsx scripts/review-priority.ts",
     "import:audio-words": "tsx scripts/import-audio-words.ts",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "review:sources": "tsx scripts/source-audit.ts",
+    "check:cloud": "tsx scripts/check-cloud-sync.ts"
   },
   "private": true,
   "jest": {

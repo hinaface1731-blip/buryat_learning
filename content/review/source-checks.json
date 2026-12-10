@@ -1,0 +1,2276 @@
+{
+  "checkedAt": "2026-12-10",
+  "method": "Сверка с опубликованными источниками; verified не меняется. Совпадение с источником не означает отсутствие ошибок в самом источнике.",
+  "entries": [
+    {
+      "id": "uder",
+      "kind": "word",
+      "buryat": "үдэр",
+      "russian": "день",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Burlang.Toli, бурятско-русский поиск: үдэр. Написание и значение сверены; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "khuzueuen",
+      "kind": "word",
+      "buryat": "хүзүүн",
+      "russian": "шея",
+      "status": "corrected-from-source",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "tuegsuuel",
+      "kind": "word",
+      "buryat": "түгсүүл",
+      "russian": "пень",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Burlang.Toli, бурятско-русский поиск: түгсүүл. Написание и значение сверены; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "oeoedeguy",
+      "kind": "word",
+      "buryat": "өөдэгүй",
+      "russian": "негодный",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Burlang.Toli, бурятско-русский поиск: өөдэгүй. Написание и значение сверены; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "uekhibueud",
+      "kind": "word",
+      "buryat": "үхибүүд",
+      "russian": "дети",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Burlang.Toli, бурятско-русский поиск: үхибүүд. Написание и значение сверены; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "bukhe",
+      "kind": "word",
+      "buryat": "бүхэ",
+      "russian": "сильный",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Словарная статья «бүхэ I»: крепкий, прочный; пример «бүхэ морин — сильная лошадь». Исправлено у→ү, перевод сохранён."
+    },
+    {
+      "id": "nukher",
+      "kind": "word",
+      "buryat": "нүхэр",
+      "russian": "друг",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Burlang.Toli, бурятско-русский поиск: нүхэр. Написание и значение сверены; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "khun",
+      "kind": "word",
+      "buryat": "хүн",
+      "russian": "человек",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Burlang.Toli, бурятско-русский поиск: хүн. Написание и значение сверены; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "khul",
+      "kind": "word",
+      "buryat": "хүл",
+      "russian": "нога",
+      "status": "corrected-from-source",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Burlang.Toli, бурятско-русский поиск: хүл. Написание и значение сверены; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "khemnesheguy",
+      "kind": "word",
+      "buryat": "хэмнэшэгүй",
+      "russian": "неизмеримый",
+      "status": "corrected-from-source",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "ubel",
+      "kind": "word",
+      "buryat": "үбэл",
+      "russian": "зима",
+      "status": "corrected-from-source",
+      "url": "https://nom.buryat-lang.ru/synharmonism",
+      "checkedAt": "2026-12-10",
+      "note": "Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой."
+    },
+    {
+      "id": "khuebueuen",
+      "kind": "word",
+      "buryat": "хүбүүн",
+      "russian": "мальчик",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "halkhin",
+      "kind": "word",
+      "buryat": "һалхин",
+      "russian": "ветер",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "shubuun",
+      "kind": "word",
+      "buryat": "шубуун",
+      "russian": "птица",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uhan",
+      "kind": "word",
+      "buryat": "уһан",
+      "russian": "вода",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uenen",
+      "kind": "word",
+      "buryat": "үнэн",
+      "russian": "правда",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tuelyeen",
+      "kind": "word",
+      "buryat": "түлеэн",
+      "russian": "дрова",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uezeg",
+      "kind": "word",
+      "buryat": "үзэг",
+      "russian": "буква",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "hayn",
+      "kind": "word",
+      "buryat": "һайн",
+      "russian": "хороший",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ulaan",
+      "kind": "word",
+      "buryat": "улаан",
+      "russian": "красный",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "shuluun",
+      "kind": "word",
+      "buryat": "шулуун",
+      "russian": "камень",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/sounds",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "huen",
+      "kind": "word",
+      "buryat": "һүн",
+      "russian": "молоко",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uekhibueuen",
+      "kind": "word",
+      "buryat": "үхибүүн",
+      "russian": "ребенок",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khara",
+      "kind": "word",
+      "buryat": "хара",
+      "russian": "черный",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tomo",
+      "kind": "word",
+      "buryat": "томо",
+      "russian": "большой",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "amitan",
+      "kind": "word",
+      "buryat": "амитан",
+      "russian": "животное",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ger",
+      "kind": "word",
+      "buryat": "гэр",
+      "russian": "дом",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "goyo",
+      "kind": "word",
+      "buryat": "гоё",
+      "russian": "красивый",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khuen",
+      "kind": "word",
+      "buryat": "хүн",
+      "russian": "человек",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "olon",
+      "kind": "word",
+      "buryat": "олон",
+      "russian": "много",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "huekhe",
+      "kind": "word",
+      "buryat": "һүхэ",
+      "russian": "топор",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "besheg",
+      "kind": "word",
+      "buryat": "бэшэг",
+      "russian": "письмо",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "beshekhe",
+      "kind": "word",
+      "buryat": "бэшэхэ",
+      "russian": "писать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "seseg",
+      "kind": "word",
+      "buryat": "сэсэг",
+      "russian": "цветок",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "han",
+      "kind": "word",
+      "buryat": "һан",
+      "russian": "усилит. частица при глагол",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "han-huukha",
+      "kind": "word",
+      "buryat": "һан һууха",
+      "russian": "попадать впросак",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "berkhe",
+      "kind": "word",
+      "buryat": "бэрхэ",
+      "russian": "очень хороший",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "gar",
+      "kind": "word",
+      "buryat": "гар",
+      "russian": "рука",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khayakha",
+      "kind": "word",
+      "buryat": "хаяха",
+      "russian": "бросать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "huukha",
+      "kind": "word",
+      "buryat": "һууха",
+      "russian": "сидеть",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khazhuudan",
+      "kind": "word",
+      "buryat": "хажуудань",
+      "russian": "рядом",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zun",
+      "kind": "word",
+      "buryat": "зун",
+      "russian": "лето",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zon",
+      "kind": "word",
+      "buryat": "зон",
+      "russian": "люди",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uekher",
+      "kind": "word",
+      "buryat": "үхэр",
+      "russian": "корова",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khun-shubuun",
+      "kind": "word",
+      "buryat": "хун шубуун",
+      "russian": "лебедь",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "shene",
+      "kind": "word",
+      "buryat": "шэнэ",
+      "russian": "новый",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "haakha",
+      "kind": "word",
+      "buryat": "һааха",
+      "russian": "доить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bakha",
+      "kind": "word",
+      "buryat": "баха",
+      "russian": "лягушка",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ueuerge",
+      "kind": "word",
+      "buryat": "үүргэ",
+      "russian": "роль",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "taba",
+      "kind": "word",
+      "buryat": "таба",
+      "russian": "пять",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "taabari",
+      "kind": "word",
+      "buryat": "таабари",
+      "russian": "загадка",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "shakhakha",
+      "kind": "word",
+      "buryat": "шахаха",
+      "russian": "откармливать (на убой)",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khatakha",
+      "kind": "word",
+      "buryat": "хатаха",
+      "russian": "высыхать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khataakha",
+      "kind": "word",
+      "buryat": "хатааха",
+      "russian": "сушить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bara",
+      "kind": "word",
+      "buryat": "бара",
+      "russian": "усил. частица очень",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dara",
+      "kind": "word",
+      "buryat": "дара",
+      "russian": "усилит. част. очень",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uemdekhe",
+      "kind": "word",
+      "buryat": "үмдэхэ",
+      "russian": "одевать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "daakha",
+      "kind": "word",
+      "buryat": "дааха",
+      "russian": "выполнять что-либо",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "taakha",
+      "kind": "word",
+      "buryat": "тааха",
+      "russian": "отгадывать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "gakhay",
+      "kind": "word",
+      "buryat": "гахай",
+      "russian": "свинья",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khadaahan",
+      "kind": "word",
+      "buryat": "хадааһан",
+      "russian": "гвоздь",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "modon",
+      "kind": "word",
+      "buryat": "модон",
+      "russian": "дерево",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "namag",
+      "kind": "word",
+      "buryat": "намаг",
+      "russian": "болото",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zaan",
+      "kind": "word",
+      "buryat": "заан",
+      "russian": "слон",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "barbagar",
+      "kind": "word",
+      "buryat": "барбагар",
+      "russian": "лохматый",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dalbagar",
+      "kind": "word",
+      "buryat": "далбагар",
+      "russian": "широкий",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "doro",
+      "kind": "word",
+      "buryat": "доро",
+      "russian": "внизу",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "argamzha",
+      "kind": "word",
+      "buryat": "аргамжа",
+      "russian": "веревка (из кожи)",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "hanal",
+      "kind": "word",
+      "buryat": "һанал",
+      "russian": "мнение",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bolgokho",
+      "kind": "word",
+      "buryat": "болгохо",
+      "russian": "варить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bozho-zhezhe",
+      "kind": "word",
+      "buryat": "божо (жэжэ)",
+      "russian": "маленький",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "boozho",
+      "kind": "word",
+      "buryat": "боожо",
+      "russian": "вожжи",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "boozhyn-tashuur",
+      "kind": "word",
+      "buryat": "боожын ташуур",
+      "russian": "кнут с длинной рукояткой",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "negel-onotoy-yohotoy",
+      "kind": "word",
+      "buryat": "нэгэл онотой ёһотой",
+      "russian": "должен же быть какой-то способ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ono",
+      "kind": "word",
+      "buryat": "оно",
+      "russian": "способ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "godli",
+      "kind": "word",
+      "buryat": "годли",
+      "russian": "стрела",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bayna",
+      "kind": "word",
+      "buryat": "байна",
+      "russian": "стоит",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bodol",
+      "kind": "word",
+      "buryat": "бодол",
+      "russian": "мысль",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "boodol",
+      "kind": "word",
+      "buryat": "боодол",
+      "russian": "место завязки",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "undegen",
+      "kind": "word",
+      "buryat": "ундэгэн",
+      "russian": "яйцо",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tashuur",
+      "kind": "word",
+      "buryat": "ташуур",
+      "russian": "кнут",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zurakha",
+      "kind": "word",
+      "buryat": "зураха",
+      "russian": "рисовать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khueyten-2",
+      "kind": "word",
+      "buryat": "хүйтэн",
+      "russian": "холод",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uukha",
+      "kind": "word",
+      "buryat": "ууха",
+      "russian": "пить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "yerekhe",
+      "kind": "word",
+      "buryat": "ерэхэ",
+      "russian": "приходить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "mal",
+      "kind": "word",
+      "buryat": "мал",
+      "russian": "скот",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zuurakha",
+      "kind": "word",
+      "buryat": "зуураха",
+      "russian": "замерзать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "buudakha",
+      "kind": "word",
+      "buryat": "буудаха",
+      "russian": "стрелять",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ug-garbal",
+      "kind": "word",
+      "buryat": "уг гарбал",
+      "russian": "происхождение",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "urag",
+      "kind": "word",
+      "buryat": "ураг",
+      "russian": "родственник",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uurag-tarkhi",
+      "kind": "word",
+      "buryat": "уураг тархи",
+      "russian": "мозг",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tuukha",
+      "kind": "word",
+      "buryat": "тууха",
+      "russian": "гнать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "beeley-2",
+      "kind": "word",
+      "buryat": "бээлэй",
+      "russian": "рукавицы",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "yabakha",
+      "kind": "word",
+      "buryat": "ябаха",
+      "russian": "идти",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tekhe",
+      "kind": "word",
+      "buryat": "тэхэ",
+      "russian": "козел",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "muergedeg",
+      "kind": "word",
+      "buryat": "мүргэдэг",
+      "russian": "бодающийся",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khaana",
+      "kind": "word",
+      "buryat": "хаана",
+      "russian": "где",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "eshe",
+      "kind": "word",
+      "buryat": "эшэ",
+      "russian": "ручка инструмента (топора)",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "noohon",
+      "kind": "word",
+      "buryat": "нооһон",
+      "russian": "шерсть",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "beley",
+      "kind": "word",
+      "buryat": "бэлэй",
+      "russian": "связка выражает прошедшее время",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zueuebshe",
+      "kind": "word",
+      "buryat": "зүүбшэ",
+      "russian": "подвески",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zuebshekhe",
+      "kind": "word",
+      "buryat": "зүбшэхэ",
+      "russian": "советоваться",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khuergekhe",
+      "kind": "word",
+      "buryat": "хүргэхэ",
+      "russian": "провожать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khueuerge",
+      "kind": "word",
+      "buryat": "хүүргэ",
+      "russian": "мост",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tuemer",
+      "kind": "word",
+      "buryat": "түмэр",
+      "russian": "железо",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dueuerekhe",
+      "kind": "word",
+      "buryat": "дүүрэхэ",
+      "russian": "заканчиваться",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "barikha",
+      "kind": "word",
+      "buryat": "бариха",
+      "russian": "строить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ueuerge-2",
+      "kind": "word",
+      "buryat": "үүргэ",
+      "russian": "обязанность",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "naran",
+      "kind": "word",
+      "buryat": "наран",
+      "russian": "солнце",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ezhy",
+      "kind": "word",
+      "buryat": "эжы",
+      "russian": "мать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dueuergekhe",
+      "kind": "word",
+      "buryat": "дүүргэхэ",
+      "russian": "выполнять",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "aashalkha",
+      "kind": "word",
+      "buryat": "аашалха",
+      "russian": "баловаться",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "duerekhe",
+      "kind": "word",
+      "buryat": "дүрэхэ",
+      "russian": "гореть",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uergekhe",
+      "kind": "word",
+      "buryat": "үргэхэ",
+      "russian": "поднимать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dueuerekhe-2",
+      "kind": "word",
+      "buryat": "дүүрэхэ",
+      "russian": "наполняться",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khada",
+      "kind": "word",
+      "buryat": "хада",
+      "russian": "гора",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khuda",
+      "kind": "word",
+      "buryat": "худа",
+      "russian": "сват",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khura",
+      "kind": "word",
+      "buryat": "хура",
+      "russian": "дождь",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/short-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "hueueder",
+      "kind": "word",
+      "buryat": "һүүдэр",
+      "russian": "тень",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uelen",
+      "kind": "word",
+      "buryat": "үлэн",
+      "russian": "голодный",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "oryoo",
+      "kind": "word",
+      "buryat": "орёо",
+      "russian": "сложный",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "medueuelel",
+      "kind": "word",
+      "buryat": "мэдүүлэл",
+      "russian": "предложение",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "kharyuu",
+      "kind": "word",
+      "buryat": "харюу",
+      "russian": "ответ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zan",
+      "kind": "word",
+      "buryat": "зан",
+      "russian": "нрав",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khoohon",
+      "kind": "word",
+      "buryat": "хооһон",
+      "russian": "пустой",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khalyuun",
+      "kind": "word",
+      "buryat": "халюун",
+      "russian": "выдра",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "kharuu",
+      "kind": "word",
+      "buryat": "харуу",
+      "russian": "скупой",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "kholoo",
+      "kind": "word",
+      "buryat": "холоо",
+      "russian": "натирать мозоли",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "kholyoo",
+      "kind": "word",
+      "buryat": "холёо",
+      "russian": "смешал",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khalaa",
+      "kind": "word",
+      "buryat": "халаа",
+      "russian": "подогревать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khalyaa",
+      "kind": "word",
+      "buryat": "халяа",
+      "russian": "переливаться через край посуды",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ula",
+      "kind": "word",
+      "buryat": "ула",
+      "russian": "подошва",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uula",
+      "kind": "word",
+      "buryat": "уула",
+      "russian": "гора",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ulaa",
+      "kind": "word",
+      "buryat": "улаа",
+      "russian": "подвода",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zan-2",
+      "kind": "word",
+      "buryat": "зан",
+      "russian": "нрав",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dara-2",
+      "kind": "word",
+      "buryat": "дара",
+      "russian": "давить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "daara",
+      "kind": "word",
+      "buryat": "даара",
+      "russian": "мерзнуть",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "boro",
+      "kind": "word",
+      "buryat": "боро",
+      "russian": "серый",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "boroo",
+      "kind": "word",
+      "buryat": "бороо",
+      "russian": "дождь",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "shueder",
+      "kind": "word",
+      "buryat": "шүдэр",
+      "russian": "путы",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "shueueder",
+      "kind": "word",
+      "buryat": "шүүдэр",
+      "russian": "роса",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ueuelen-2",
+      "kind": "word",
+      "buryat": "үүлэн",
+      "russian": "тучи",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/long-vowels",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "manay",
+      "kind": "word",
+      "buryat": "манай",
+      "russian": "наш",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "oy",
+      "kind": "word",
+      "buryat": "ой",
+      "russian": "лес",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "gakhayshan",
+      "kind": "word",
+      "buryat": "гахайшан",
+      "russian": "свинарь",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "albatay",
+      "kind": "word",
+      "buryat": "албатай",
+      "russian": "несущий службу",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bayra",
+      "kind": "word",
+      "buryat": "байра",
+      "russian": "помещение (свинарник)",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "zaykha",
+      "kind": "word",
+      "buryat": "зайха",
+      "russian": "бродить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dalay",
+      "kind": "word",
+      "buryat": "далай",
+      "russian": "океан",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "alkham",
+      "kind": "word",
+      "buryat": "алхам",
+      "russian": "шаг",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tolgoy",
+      "kind": "word",
+      "buryat": "толгой",
+      "russian": "голова",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "nokhoy",
+      "kind": "word",
+      "buryat": "нохой",
+      "russian": "собака",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uytan",
+      "kind": "word",
+      "buryat": "уйтан",
+      "russian": "узкий",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uymar",
+      "kind": "word",
+      "buryat": "уймар",
+      "russian": "глупый (сумасбродный)",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tuylakha",
+      "kind": "word",
+      "buryat": "туйлаха",
+      "russian": "достигать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "guykha",
+      "kind": "word",
+      "buryat": "гуйха",
+      "russian": "просить",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "kheregtey",
+      "kind": "word",
+      "buryat": "хэрэгтэй",
+      "russian": "нужный",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uragshaguey",
+      "kind": "word",
+      "buryat": "урагшагүй",
+      "russian": "неудачный (безуспешный)",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ukhaaguey",
+      "kind": "word",
+      "buryat": "ухаагүй",
+      "russian": "бестолковый (глупый)",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "taharshaguey",
+      "kind": "word",
+      "buryat": "таһаршагүй",
+      "russian": "неразрывно",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tooloshoguey",
+      "kind": "word",
+      "buryat": "тоолошогүй",
+      "russian": "неисчислимый",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "medekheguey",
+      "kind": "word",
+      "buryat": "мэдэхэгүй",
+      "russian": "не знает",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/diphthongs",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "hongino",
+      "kind": "word",
+      "buryat": "һонгино",
+      "russian": "лук",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/synharmonism",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "uebel",
+      "kind": "word",
+      "buryat": "үбэл",
+      "russian": "зима",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/synharmonism",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "dulaan",
+      "kind": "word",
+      "buryat": "дулаан",
+      "russian": "теплый",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/synharmonism",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "say",
+      "kind": "word",
+      "buryat": "сай",
+      "russian": "чай",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/synharmonism",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ueder",
+      "kind": "word",
+      "buryat": "үдэр",
+      "russian": "день",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/synharmonism",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "tonshuul",
+      "kind": "word",
+      "buryat": "тоншуул",
+      "russian": "дятел",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/synharmonism",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "nuur",
+      "kind": "word",
+      "buryat": "нуур",
+      "russian": "озеро",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/consonant-N",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khana",
+      "kind": "word",
+      "buryat": "хана",
+      "russian": "стена",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/consonant-N",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khonin",
+      "kind": "word",
+      "buryat": "хонин",
+      "russian": "овца",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/consonant-N",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "nom",
+      "kind": "word",
+      "buryat": "ном",
+      "russian": "книга",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/consonant-N",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "manan",
+      "kind": "word",
+      "buryat": "манан",
+      "russian": "туман",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/consonant-N",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ulyaahan",
+      "kind": "word",
+      "buryat": "уляаһан",
+      "russian": "осина",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "bayan",
+      "kind": "word",
+      "buryat": "баян",
+      "russian": "богатый",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "yahan",
+      "kind": "word",
+      "buryat": "яһан",
+      "russian": "кость",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khoyor",
+      "kind": "word",
+      "buryat": "хоёр",
+      "russian": "два",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ekhin",
+      "kind": "word",
+      "buryat": "эхин",
+      "russian": "начало",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "ulaykha",
+      "kind": "word",
+      "buryat": "улайха",
+      "russian": "краснеть",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "nogoon-2",
+      "kind": "word",
+      "buryat": "ногоон",
+      "russian": "трава",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "edyeen-2",
+      "kind": "word",
+      "buryat": "эдеэн",
+      "russian": "еда",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khuhan",
+      "kind": "word",
+      "buryat": "хуһан",
+      "russian": "береза",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "nabshahan",
+      "kind": "word",
+      "buryat": "набшаһан",
+      "russian": "лист",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "urgasa",
+      "kind": "word",
+      "buryat": "ургаса",
+      "russian": "урожай",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khuryaakha",
+      "kind": "word",
+      "buryat": "хуряаха",
+      "russian": "убирать",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "khuhan-2",
+      "kind": "word",
+      "buryat": "хуһан",
+      "russian": "берёза",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем."
+    },
+    {
+      "id": "amgalan-ueder",
+      "kind": "word",
+      "buryat": "Амгалан үдэр!",
+      "russian": "Добрый день!",
+      "status": "source-pair-match",
+      "url": "https://zugaa.buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение полной пары реплика—перевод."
+    },
+    {
+      "id": "yuu-honin-be",
+      "kind": "word",
+      "buryat": "Юу һонин бэ?",
+      "russian": "Какие новости?",
+      "status": "source-pair-match",
+      "url": "https://zugaa.buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение полной пары реплика—перевод."
+    },
+    {
+      "id": "bi-baha",
+      "kind": "word",
+      "buryat": "Би баһа",
+      "russian": "Я тоже.",
+      "status": "source-pair-match",
+      "url": "https://zugaa.buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Точное совпадение полной пары реплика—перевод."
+    },
+    {
+      "id": "sheree",
+      "kind": "word",
+      "buryat": "шэрээ",
+      "russian": "стол",
+      "status": "source-pair-match",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Словарная статья «шэрээ», значение 2: стол."
+    },
+    {
+      "id": "kharandaa",
+      "kind": "word",
+      "buryat": "харандаа",
+      "russian": "карандаш",
+      "status": "source-pair-match",
+      "url": "https://buryat-lang.ru/",
+      "checkedAt": "2026-12-10",
+      "note": "Словарная статья «карандаш» (русско-бурятский поиск): харандааш, харандаа."
+    },
+    {
+      "id": "letter-a",
+      "kind": "letter",
+      "buryat": "А",
+      "russian": "а",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-b",
+      "kind": "letter",
+      "buryat": "Б",
+      "russian": "бэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-v",
+      "kind": "letter",
+      "buryat": "В",
+      "russian": "вэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-g",
+      "kind": "letter",
+      "buryat": "Г",
+      "russian": "гэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-d",
+      "kind": "letter",
+      "buryat": "Д",
+      "russian": "дэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-ye",
+      "kind": "letter",
+      "buryat": "Е",
+      "russian": "е",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-yo",
+      "kind": "letter",
+      "buryat": "Ё",
+      "russian": "ё",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-zh",
+      "kind": "letter",
+      "buryat": "Ж",
+      "russian": "жэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-z",
+      "kind": "letter",
+      "buryat": "З",
+      "russian": "зэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-i",
+      "kind": "letter",
+      "buryat": "И",
+      "russian": "и",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-j",
+      "kind": "letter",
+      "buryat": "Й",
+      "russian": "богони и",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-k",
+      "kind": "letter",
+      "buryat": "К",
+      "russian": "ка",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-l",
+      "kind": "letter",
+      "buryat": "Л",
+      "russian": "лэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-m",
+      "kind": "letter",
+      "buryat": "М",
+      "russian": "мэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-n",
+      "kind": "letter",
+      "buryat": "Н",
+      "russian": "нэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-o",
+      "kind": "letter",
+      "buryat": "О",
+      "russian": "о",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-oe",
+      "kind": "letter",
+      "buryat": "Ө",
+      "russian": "өө",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-p",
+      "kind": "letter",
+      "buryat": "П",
+      "russian": "пэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-r",
+      "kind": "letter",
+      "buryat": "Р",
+      "russian": "рэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-s",
+      "kind": "letter",
+      "buryat": "С",
+      "russian": "сэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-t",
+      "kind": "letter",
+      "buryat": "Т",
+      "russian": "тэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-u",
+      "kind": "letter",
+      "buryat": "У",
+      "russian": "у",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-ue",
+      "kind": "letter",
+      "buryat": "Ү",
+      "russian": "ү",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-f",
+      "kind": "letter",
+      "buryat": "Ф",
+      "russian": "фэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-kh",
+      "kind": "letter",
+      "buryat": "Х",
+      "russian": "ха",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-h",
+      "kind": "letter",
+      "buryat": "Һ",
+      "russian": "һа",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-ts",
+      "kind": "letter",
+      "buryat": "Ц",
+      "russian": "цэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-ch",
+      "kind": "letter",
+      "buryat": "Ч",
+      "russian": "чэ",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-sh",
+      "kind": "letter",
+      "buryat": "Ш",
+      "russian": "ша",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-shch",
+      "kind": "letter",
+      "buryat": "Щ",
+      "russian": "ща",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-hard-sign",
+      "kind": "letter",
+      "buryat": "",
+      "russian": "хатуу тэмдэг",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-y",
+      "kind": "letter",
+      "buryat": "",
+      "russian": "ы",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-soft-sign",
+      "kind": "letter",
+      "buryat": "",
+      "russian": "зөөлэн тэмдэг",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-e",
+      "kind": "letter",
+      "buryat": "Э",
+      "russian": "э",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-yu",
+      "kind": "letter",
+      "buryat": "Ю",
+      "russian": "ю",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    },
+    {
+      "id": "letter-ya",
+      "kind": "letter",
+      "buryat": "Я",
+      "russian": "я",
+      "status": "source-pair-match",
+      "url": "https://nom.buryat-lang.ru/abc",
+      "checkedAt": "2026-12-10",
+      "note": "Сверены порядок, написание и название по текстовой таблице алфавита; произношение не проверялось."
+    }
+  ]
+}

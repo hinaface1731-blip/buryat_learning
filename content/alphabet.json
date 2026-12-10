@@ -12,7 +12,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-b",
@@ -27,7 +27,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-v",
@@ -42,7 +42,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-g",
@@ -57,7 +57,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-d",
@@ -72,7 +72,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-ye",
@@ -87,7 +87,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-yo",
@@ -102,7 +102,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-zh",
@@ -117,7 +117,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-z",
@@ -132,7 +132,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-i",
@@ -147,7 +147,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-j",
@@ -162,7 +162,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-k",
@@ -177,7 +177,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-l",
@@ -192,7 +192,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-m",
@@ -207,7 +207,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-n",
@@ -222,7 +222,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-o",
@@ -237,7 +237,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-oe",
@@ -252,7 +252,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-p",
@@ -267,7 +267,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-r",
@@ -282,7 +282,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-s",
@@ -297,7 +297,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-t",
@@ -312,7 +312,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-u",
@@ -327,7 +327,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-ue",
@@ -342,7 +342,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-f",
@@ -357,7 +357,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-kh",
@@ -372,7 +372,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-h",
@@ -387,7 +387,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-ts",
@@ -402,7 +402,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-ch",
@@ -417,7 +417,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-sh",
@@ -432,7 +432,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-shch",
@@ -447,7 +447,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-hard-sign",
@@ -462,7 +462,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-y",
@@ -477,7 +477,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-soft-sign",
@@ -492,7 +492,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-e",
@@ -507,7 +507,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-yu",
@@ -522,7 +522,7 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   },
   {
     "id": "letter-ya",
@@ -537,6 +537,6 @@
       "section": "§2 Алфавит"
     },
     "verified": false,
-    "needs_image_check": true
+    "needs_image_check": false
   }
 ]

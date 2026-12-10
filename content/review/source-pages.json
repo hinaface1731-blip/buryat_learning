@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://nom.buryat-lang.ru/abc",
+    "retrievedAt": "2026-12-10",
+    "sha256": "b0b2578b11e1ad87ba2babb1adb01b1a530767dd5b3bfc23195dca8d29b36cf0"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/sounds",
+    "retrievedAt": "2026-12-10",
+    "sha256": "b8d5f1f6b26d2cfe0fbf5a68ac8d0bb5bbaf309ada1a99d0e2b70ec8113d6556"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/short-vowels",
+    "retrievedAt": "2026-12-10",
+    "sha256": "04709eb2bad848e304a3c570070ab95fa4f16d2f98ca274afce6adb143e55509"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/long-vowels",
+    "retrievedAt": "2026-12-10",
+    "sha256": "8c6d13bff0375775e1dcbb39e0a166121f5d1beba3c81695cab857c149837622"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/diphthongs",
+    "retrievedAt": "2026-12-10",
+    "sha256": "bccbfa7441041c4443cb851af424d3db271208a486dfe25bdd89fe984644c8d2"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/synharmonism",
+    "retrievedAt": "2026-12-10",
+    "sha256": "eeba881e285bc0f942a8cdeaba5d0ee52d2ef90a82c5ef3b719bf8979ea60151"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/consonant-N",
+    "retrievedAt": "2026-12-10",
+    "sha256": "b29da6d9e35387e69c0454046ad801256476a3cdcccf349cf4dd553f4d7e8954"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+    "retrievedAt": "2026-12-10",
+    "sha256": "967a407ae96afdd0013bf59d4ca95c95fa9be70a72b6a133c6be3ed7d296fb50"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/consonants-table",
+    "retrievedAt": "2026-12-10",
+    "sha256": "73a9e1abbf808f43ca51f2130587156c19f234ab8753e54f27faf451815a9bb6"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/",
+    "retrievedAt": "2026-12-10",
+    "sha256": "fad2a0fcf914ef13fb900e0714c26c0072fbe67a1b389e603cb5e72e32410289"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "үдэр",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "f20b5cc053f365838c3835bd35fddd972f39c1b82a40e699c0d1d0fcb20e6d4a"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "түгсүүл",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "23378ce405a56a6f399654d89d236edc6b22e42a7f906670d13b53ab5d22666a"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "өөдэгүй",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "27c03d39128936bd39a2b5363b08b3328cbce8414269eeccff5681bd04bd4936"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "үхибүүд",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "47d120b3187b61b968385912af9ed4faee0b9126bc5271e3e73a8d66b7444c10"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "бүхэ",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "a1d15c87e5655481b29d85cb2ffe0369c8c6d320c4314f96b44d9ce86c43b47c"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "нүхэр",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "d9ba13836f030bcb505b4e58004fec51ab1ecd13db0aff262f2dcf8162d0ecd9"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "хүн",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "2d584f8a962dfdd3d5096a2cf669cf3f422268a679d7dd75c018bb78c085117e"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "хүл",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "8942be512daa764800cca39ad86b53ca5b3d8d77b9d520acbae0ed4716e7ea40"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "шэрээ",
+    "direction": "bxr2ru",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "d66328c733a5cc8eb764494056ef96f641eb415f682f71273f90721eb12eb69c"
+  },
+  {
+    "url": "https://buryat-lang.ru/",
+    "query": "карандаш",
+    "direction": "ru2bxr",
+    "retrievedAt": "2026-12-10",
+    "responseSha256": "23760d7da79da40191521367edefb162784cb13d95c44b07b8e33d85fce76aeb"
+  }
+]

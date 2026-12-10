@@ -23,6 +23,7 @@ jobs:
       - run: npm run lint
       - run: npm test -- --runInBand
       - run: npm run validate:content
+      - run: npm run review:sources
       - run: npm run build:web
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e

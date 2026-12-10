@@ -869,7 +869,7 @@
   {
     "id": "uder",
     "kind": "word",
-    "buryat": "удэр",
+    "buryat": "үдэр",
     "russian": "день",
     "alternatives": [],
     "source": {
@@ -883,13 +883,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "үдэр (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: удэр → үдэр. Burlang.Toli, бурятско-русский поиск: үдэр. Написание и значение сверены; проверка носителем остаётся открытой. https://buryat-lang.ru/",
     "origin": {
       "buryat": "удэр",
       "russian": "день"
@@ -1147,7 +1145,7 @@
   {
     "id": "khuzueuen",
     "kind": "word",
-    "buryat": "хузүүн",
+    "buryat": "хүзүүн",
     "russian": "шея",
     "alternatives": [],
     "source": {
@@ -1161,13 +1159,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "хүзүүн (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: хузүүн → хүзүүн. Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой. https://nom.buryat-lang.ru/sounds",
     "origin": {
       "buryat": "хузүүн",
       "russian": "шея"
@@ -1203,7 +1199,7 @@
   {
     "id": "tuegsuuel",
     "kind": "word",
-    "buryat": "түгсуүл",
+    "buryat": "түгсүүл",
     "russian": "пень",
     "alternatives": [],
     "source": {
@@ -1217,13 +1213,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "түгсүүл (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: түгсуүл → түгсүүл. Burlang.Toli, бурятско-русский поиск: түгсүүл. Написание и значение сверены; проверка носителем остаётся открытой. https://buryat-lang.ru/",
     "origin": {
       "buryat": "түгсуүл",
       "russian": "пень"
@@ -1351,7 +1345,7 @@
   {
     "id": "oeoedeguy",
     "kind": "word",
-    "buryat": "өөдэгуй",
+    "buryat": "өөдэгүй",
     "russian": "негодный",
     "alternatives": [
       "никчемный"
@@ -1367,13 +1361,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "өөдэгүй (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: өөдэгуй → өөдэгүй. Burlang.Toli, бурятско-русский поиск: өөдэгүй. Написание и значение сверены; проверка носителем остаётся открытой. https://buryat-lang.ru/",
     "origin": {
       "buryat": "өөдэгуй",
       "russian": "негодный, никчемный"
@@ -3325,7 +3317,7 @@
   {
     "id": "uekhibueud",
     "kind": "word",
-    "buryat": "үхибүуд",
+    "buryat": "үхибүүд",
     "russian": "дети",
     "alternatives": [],
     "source": {
@@ -3339,14 +3331,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "үхибүүд",
-      "үхибүүд (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: үхибүуд → үхибүүд. Burlang.Toli, бурятско-русский поиск: үхибүүд. Написание и значение сверены; проверка носителем остаётся открытой. https://buryat-lang.ru/",
     "origin": {
       "buryat": "үхибүуд",
       "russian": "дети"
@@ -5357,7 +5346,7 @@
   {
     "id": "bukhe",
     "kind": "word",
-    "buryat": "бухэ",
+    "buryat": "бүхэ",
     "russian": "сильный",
     "alternatives": [],
     "source": {
@@ -5371,13 +5360,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "бүхэ (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: бухэ → бүхэ. Словарная статья «бүхэ I»: крепкий, прочный; пример «бүхэ морин — сильная лошадь». Исправлено у→ү, перевод сохранён. https://buryat-lang.ru/",
     "origin": {
       "buryat": "бухэ",
       "russian": "сильный"
@@ -7681,7 +7668,7 @@
   {
     "id": "nukher",
     "kind": "word",
-    "buryat": "нухэр",
+    "buryat": "нүхэр",
     "russian": "друг",
     "alternatives": [],
     "source": {
@@ -7695,13 +7682,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "нүхэр"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: нухэр → нүхэр. Burlang.Toli, бурятско-русский поиск: нүхэр. Написание и значение сверены; проверка носителем остаётся открытой. https://buryat-lang.ru/",
     "origin": {
       "buryat": "нухэр",
       "russian": "друг"
@@ -9215,7 +9200,7 @@
   {
     "id": "khun",
     "kind": "word",
-    "buryat": "хун",
+    "buryat": "хүн",
     "russian": "человек",
     "alternatives": [],
     "source": {
@@ -9229,14 +9214,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "хүн",
-      "хүн (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: хун → хүн. Burlang.Toli, бурятско-русский поиск: хүн. Написание и значение сверены; проверка носителем остаётся открытой. https://buryat-lang.ru/",
     "origin": {
       "buryat": "хун",
       "russian": "человек"
@@ -9359,7 +9341,7 @@
   {
     "id": "khul",
     "kind": "word",
-    "buryat": "хул",
+    "buryat": "хүл",
     "russian": "нога",
     "alternatives": [],
     "source": {
@@ -9373,13 +9355,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "хүл (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: хул → хүл. Burlang.Toli, бурятско-русский поиск: хүл. Написание и значение сверены; проверка носителем остаётся открытой. https://buryat-lang.ru/",
     "origin": {
       "buryat": "хул",
       "russian": "нога"
@@ -10237,7 +10217,7 @@
   {
     "id": "khemnesheguy",
     "kind": "word",
-    "buryat": "хэмнэшэгуй",
+    "buryat": "хэмнэшэгүй",
     "russian": "неизмеримый",
     "alternatives": [],
     "source": {
@@ -10251,13 +10231,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "хэмнэшэгүй (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: хэмнэшэгуй → хэмнэшэгүй. Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой. https://nom.buryat-lang.ru/diphthongs",
     "origin": {
       "buryat": "хэмнэшэгуй",
       "russian": "неизмеримый"
@@ -10484,7 +10462,7 @@
   {
     "id": "ubel",
     "kind": "word",
-    "buryat": "убэл",
+    "buryat": "үбэл",
     "russian": "зима",
     "alternatives": [],
     "source": {
@@ -10498,14 +10476,11 @@
     "verified": false,
     "needs_review": false,
     "review_reasons": [],
-    "possible_typo": true,
-    "typo_candidates": [
-      "үбэл",
-      "үбэл (текст урока)"
-    ],
+    "possible_typo": false,
+    "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "2026-12-10: убэл → үбэл. Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой. https://nom.buryat-lang.ru/synharmonism",
     "origin": {
       "buryat": "убэл",
       "russian": "зима"
