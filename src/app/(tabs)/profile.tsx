@@ -202,11 +202,12 @@ export default function ProfileScreen() {
         </T>
       </Card>
 
+      <Button kind="secondary" title="О курсе, источниках и данных" onPress={() => router.push('/about')} />
       {SERVER_ENABLED && <Button kind="secondary" title="Аккаунт, друзья и рейтинг" onPress={() => router.push('/account')} />}
       <Button kind="secondary" title="Перенос прогресса на другое устройство" onPress={() => router.push('/backup')} />
       <Button kind="danger" title="Сбросить прогресс" onPress={confirmReset} />
       <T v="caption" color={c.textMuted}>
-        Данные хранятся только на этом устройстве.
+        {SERVER_ENABLED ? 'Прогресс хранится на устройстве; после входа в аккаунт он также синхронизируется с сервером.' : 'Прогресс хранится на этом устройстве. Сохраните резервную копию перед очисткой браузера.'}
       </T>
     </Screen>
   );

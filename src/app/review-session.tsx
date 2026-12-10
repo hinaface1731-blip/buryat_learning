@@ -6,7 +6,7 @@ import { buildReview } from '@/engine/lesson';
 import { SessionGate } from '@/features/session/SessionGate';
 import { dateKey } from '@/lib/dates';
 import { useAppStore } from '@/store/app-store';
-import { REVIEW_SESSION_KEY, useSessionStore } from '@/store/session-store';
+import { isResumableSession, REVIEW_SESSION_KEY, useSessionStore } from '@/store/session-store';
 import { Button, Screen, T } from '@/ui/components';
 
 function buildDueQueue() {
@@ -20,7 +20,7 @@ function buildDueQueue() {
 export default function ReviewSession() {
   const router = useRouter();
   // Проверка при открытии: оценки в ходе сессии не должны её закрывать.
-  const [hasWork] = useState(() => buildDueQueue().length > 0 || !!useSessionStore.getState().saved[REVIEW_SESSION_KEY]);
+  const [hasWork] = useState(() => buildDueQueue().length > 0 || isResumableSession(useSessionStore.getState().saved[REVIEW_SESSION_KEY], getCourse().stamp));
 
   if (!hasWork) {
     return (

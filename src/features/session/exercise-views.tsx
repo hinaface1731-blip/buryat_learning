@@ -44,9 +44,9 @@ function sourceLine(s: { book: string; page?: number; section?: string }): strin
 
 // Фонетика внутри фразы: особая буква объясняется там, где встретилась.
 const LETTER_TIPS: [string, string][] = [
-  ['һ', 'Һ — глубокий звук из гортани; в начале слова глухой, в середине звонкий.'],
-  ['ү', 'Ү — узкий гласный, как «у» в слове «луна».'],
-  ['ө', 'Ө — широкий гласный, близкий к русскому «о», всегда долгий.'],
+  ['һ', 'Һ и Х — разные буквы. Сравните произношение с аудиообразцом и сохраните Һ в ответе.'],
+  ['ү', 'Ү и У — разные буквы и могут различать слова. Слушайте образец; не заменяйте Ү на У.'],
+  ['ө', 'Ө и О — разные буквы. Обратите внимание на ӨӨ в слове: при вводе важно сохранить обе буквы.'],
 ];
 
 function letterTip(text: string): string | null {
@@ -661,7 +661,7 @@ export function DialogueView({ ex, answered, onResult }: ViewProps<'dialogue'>) 
 
 const styles = StyleSheet.create({
   picture: { width: '100%', height: 170 },
-  sceneArt: { width: '100%', aspectRatio: 3 / 2, borderRadius: radius.lg },
+  sceneArt: { width: '100%', aspectRatio: 3 / 2, maxHeight: 240, borderRadius: radius.lg },
   speech: { borderWidth: StyleSheet.hairlineWidth, borderRadius: radius.lg, borderBottomLeftRadius: radius.sm, padding: space.md, gap: space.xs, marginBottom: space.lg },
   bubbleRow: { flexDirection: 'row', alignItems: 'flex-end', gap: space.sm },
   bubble: { flexShrink: 1, maxWidth: '78%', borderWidth: StyleSheet.hairlineWidth, borderRadius: radius.lg, paddingVertical: space.sm, paddingHorizontal: space.md, gap: 2 },

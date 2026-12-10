@@ -18,6 +18,9 @@ import {
   type ProgressState,
 } from './logic';
 import { allQuestsDone } from './quests';
+import { z } from 'zod';
+import { progressSchema } from './progress-schema';
+import { hydrationHandler, reliableStorage } from './storage-health';
 import { useSessionStore } from './session-store';
 
 export type ThemePref = 'system' | 'light' | 'dark';
@@ -41,7 +44,7 @@ export type Settings = {
   pathView: 'map' | 'list';
 };
 
-const initialSettings: Settings = {
+export const initialSettings: Settings = {
   name: '',
   avatar: 'seal',
   onboarded: false,
@@ -53,6 +56,17 @@ const initialSettings: Settings = {
   reminderHour: null,
   pathView: 'map',
 };
+
+// Validate same-version saves too: migrate is not called for them.
+export const persistedStateSchema = z.object({
+  settings: z.object({
+    onboarded: z.boolean(), dailyGoal: z.union([z.literal(10), z.literal(20), z.literal(30), z.literal(50)]),
+    heartsEnabled: z.boolean(), theme: z.enum(['system', 'light', 'dark']),
+    showUnverified: z.boolean(), name: z.string().max(24), avatar: z.string(), sound: z.boolean(),
+    reminderHour: z.number().int().min(0).max(23).nullable().optional(), pathView: z.enum(['map', 'list']).optional(),
+  }),
+  progress: progressSchema,
+});
 
 type AppState = {
   settings: Settings;
@@ -91,12 +105,18 @@ export const useAppStore = create<AppState>()(
     {
       name: STORE_KEY,
       version: 7,
-      storage: createJSONStorage(() => AsyncStorage),
+      storage: createJSONStorage(() => reliableStorage(AsyncStorage, 'progress')),
+      onRehydrateStorage: hydrationHandler<AppState>('progress'),
+      merge: (persisted, current) => {
+        if (persisted === undefined) return current;
+        const parsed = persistedStateSchema.parse(persisted);
+        return { ...current, settings: { ...initialSettings, ...parsed.settings }, progress: parsed.progress };
+      },
       partialize: (s) => ({ settings: s.settings, progress: s.progress }),
-      // Будущие версии схемы стора мигрируются здесь; неизвестное — к значениям по умолчанию.
+      // Дополняем старые версии; неизвестные не перезаписываем значениями по умолчанию.
       migrate: (persisted, version) => {
         const p = (persisted ?? {}) as Partial<Pick<AppState, 'settings' | 'progress'>>;
-        if (version < 1) return { settings: initialSettings, progress: initialProgress(dateKey()) };
+        if (version < 1 || version > 7) throw new Error('Неподдерживаемая версия сохранения');
         const settings = { ...initialSettings, ...p.settings };
         const progress = { ...initialProgress(dateKey()), ...p.progress };
         if (version < 2) progress.goalMetDays = goalDaysFromXp(progress.xpByDate, settings.dailyGoal);

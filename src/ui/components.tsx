@@ -89,6 +89,7 @@ export function OptionButton({ label, state = 'idle', onPress, disabled, buryat 
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={label}
+        accessibilityState={{ disabled: !!disabled, selected: state === 'selected' }}
         disabled={disabled}
         onPress={onPress}
         onPressIn={motion.onPressIn}

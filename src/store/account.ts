@@ -7,6 +7,7 @@ import { supabase } from '@/lib/supabase';
 import { useAppStore } from './app-store';
 import { mergeProgress } from './merge';
 import { weekStart } from './quests';
+import { progressSchema } from './progress-schema';
 
 // Необязательный аккаунт: вход по коду из письма, синхронизация прогресса, друзья, рейтинг.
 // Все функции безопасны без сервера — просто ничего не делают.
@@ -16,24 +17,26 @@ type AccountState = { session: Session | null; syncing: boolean; lastSync: strin
 export const useAccount = create<AccountState>(() => ({ session: null, syncing: false, lastSync: null, error: null }));
 
 let started = false;
+let applyingRemote = false;
 
 /** Подписка на сессию и первая синхронизация. Вызывается один раз при запуске. */
 export function startAccount(): void {
-  if (!supabase || started) return;
+  if (!supabase || started || !useAppStore.persist.hasHydrated()) return;
   started = true;
-  void supabase.auth.getSession().then(({ data }) => {
+  void supabase.auth.getSession().then(({ data, error }) => {
+    if (error) throw error;
     useAccount.setState({ session: data.session });
     if (data.session) void syncProgress();
-  });
+  }).catch(() => useAccount.setState({ error: 'Не удалось восстановить аккаунт. Локальный прогресс доступен.' }));
   supabase.auth.onAuthStateChange((_event, session) => {
     const was = useAccount.getState().session;
     useAccount.setState({ session });
-    if (session && !was) void syncProgress();
+    if (session && session.user.id !== was?.user.id) setTimeout(() => void syncProgress(), 0);
   });
   // После каждого занятия — отправка на сервер, не чаще раза в 5 секунд.
   let timer: ReturnType<typeof setTimeout> | null = null;
   useAppStore.subscribe((s, prev) => {
-    if (s.progress === prev.progress || !useAccount.getState().session) return;
+    if (applyingRemote || s.progress === prev.progress || !useAccount.getState().session) return;
     if (timer) clearTimeout(timer);
     timer = setTimeout(() => void syncProgress(), 5000);
   });
@@ -58,14 +61,19 @@ export async function signOut(): Promise<void> {
 /** Забрать прогресс с сервера, объединить с локальным и отправить результат обратно. */
 export async function syncProgress(): Promise<void> {
   const session = useAccount.getState().session;
-  if (!supabase || !session || useAccount.getState().syncing) return;
+  if (!supabase || !session || !useAppStore.persist.hasHydrated() || useAccount.getState().syncing) return;
   useAccount.setState({ syncing: true, error: null });
   try {
     const { data, error } = await supabase.from('progress').select('data').eq('user_id', session.user.id).maybeSingle();
     if (error) throw error;
+    if (useAccount.getState().session?.user.id !== session.user.id) return;
     const local = useAppStore.getState().progress;
-    const merged = data?.data ? mergeProgress(local, data.data, dateKey()) : local;
-    if (merged !== local) useAppStore.setState({ progress: merged });
+    const remote = data?.data ? progressSchema.parse(data.data) : null;
+    const merged = remote ? mergeProgress(local, remote, dateKey()) : local;
+    if (JSON.stringify(merged) !== JSON.stringify(local)) {
+      applyingRemote = true;
+      try { useAppStore.setState({ progress: merged }); } finally { applyingRemote = false; }
+    }
     const { name, avatar } = useAppStore.getState().settings;
     const [up, prof] = await Promise.all([
       supabase.from('progress').upsert({ user_id: session.user.id, data: merged, updated_at: new Date().toISOString() }),

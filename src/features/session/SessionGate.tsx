@@ -8,7 +8,7 @@ import type { Exercise } from '@/engine/types';
 import { dateKey } from '@/lib/dates';
 import { useAppStore } from '@/store/app-store';
 import { heartsToday } from '@/store/logic';
-import { useSessionStore } from '@/store/session-store';
+import { isResumableSession, useSessionStore } from '@/store/session-store';
 import { Button, Screen, T } from '@/ui/components';
 import { CharacterPose } from '@/ui/Character';
 import { Mascot } from '@/ui/Mascot';
@@ -25,7 +25,7 @@ export function SessionGate({ sessionKey, kind, lessonId, title, skill, build, o
   const router = useRouter();
   const [saved] = useState(() => {
     const s = useSessionStore.getState().saved[sessionKey];
-    return s && s.stamp === getCourse().stamp ? s : null;
+    return isResumableSession(s, getCourse().stamp) ? s : null;
   });
   const [mode, setMode] = useState<Mode>(() => {
     const { settings, progress } = useAppStore.getState();

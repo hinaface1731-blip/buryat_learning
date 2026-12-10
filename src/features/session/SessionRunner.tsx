@@ -17,7 +17,7 @@ import { useLastResult } from '@/store/last-result';
 import { heartsToday, MASTERY_THRESHOLD } from '@/store/logic';
 import { useSessionStore } from '@/store/session-store';
 import { CharacterPose, type PoseId } from '@/ui/Character';
-import { Button, ProgressBar, Row, T } from '@/ui/components';
+import { Button, ProgressBar, Row, Screen, T } from '@/ui/components';
 import { Mascot, type MascotMood } from '@/ui/Mascot';
 import { Appear } from '@/ui/motion';
 import { fonts, space, useTheme } from '@/ui/theme';
@@ -141,7 +141,13 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
     if (key === 'Escape') close();
   });
 
-  if (!ex) return null;
+  if (!ex) return (
+    <Screen>
+      <T v="heading">Сейчас нечего повторять</T>
+      <T muted>Материал обновился или занятие уже закончено. Выберите следующий урок или тренировку.</T>
+      <Button title="На главную" onPress={() => router.replace('/')} />
+    </Screen>
+  );
   const answered = pending !== null;
   const viewProps = { answered, onResult, courseForms: pools.courseForms };
   const result = pending?.feedback.result;

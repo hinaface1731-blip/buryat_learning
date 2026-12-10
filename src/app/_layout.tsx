@@ -15,11 +15,13 @@ import { Platform, StyleSheet, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { useHydrated } from '@/store/app-store';
+import { useStorageHealth } from '@/store/storage-health';
+import { StartupStatus, StorageWarning } from '@/features/storage/StorageStatus';
 import { useTheme } from '@/ui/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 initReminders();
-startAccount();
+
 
 const swap = (uri: number) => ({ uri, display: FontDisplay.SWAP });
 const FONTS = {
@@ -33,15 +35,19 @@ export default function RootLayout() {
   // Noto Sans корректно рисует Ү ү Ө ө Һ һ на всех платформах.
   const [fontsLoaded, fontError] = useFonts(FONTS);
   const hydrated = useHydrated();
+  const phases = useStorageHealth((s) => s.phases);
+  const failed = phases.progress === 'error' || phases.sessions === 'error';
   const { c, scheme } = useTheme();
   // В вебе не ждём шрифты: сначала текст запасным шрифтом, Noto Sans подменит его после загрузки.
   const ready = hydrated && (Platform.OS === 'web' || fontsLoaded || !!fontError);
 
   useEffect(() => {
-    if (ready) SplashScreen.hideAsync().catch(() => {});
-  }, [ready]);
+    if (ready || failed) SplashScreen.hideAsync().catch(() => {});
+  }, [ready, failed]);
 
-  if (!ready) return null;
+  useEffect(() => { if (hydrated) startAccount(); }, [hydrated]);
+
+  if (!ready) return <StartupStatus failed={failed} />;
 
   return (
     <SafeAreaProvider>
@@ -49,6 +55,7 @@ export default function RootLayout() {
       {/* В вебе на широком экране приложение занимает центральную колонку, как на телефоне. */}
       <View style={[styles.frame, { backgroundColor: c.bg }]}>
         <View style={[styles.column, Platform.OS === 'web' && { borderColor: c.border, borderLeftWidth: 1, borderRightWidth: 1 }]}>
+          <StorageWarning />
           <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.bg } }}>
             <Stack.Screen name="(tabs)" />
             <Stack.Screen name="onboarding" options={{ gestureEnabled: false }} />

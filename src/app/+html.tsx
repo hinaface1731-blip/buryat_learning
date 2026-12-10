@@ -11,6 +11,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
     <html lang="ru" {...htmlAttributes}>
       <head>
         <meta charSet="utf-8" />
+        <title>Бурятский язык — учимся говорить</title>
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
         <meta name="description" content="Бурятский язык с нуля: короткие уроки, серия дней, интервальные повторения." />

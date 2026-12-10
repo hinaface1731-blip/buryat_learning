@@ -26,3 +26,13 @@ export function nextLessonId(units: Unit[], completed: Completed): string | null
   }
   return null;
 }
+
+/** Offer consolidation without blocking the learner from opening new lessons. */
+export function weakLessonId(units: Unit[], completed: Completed): string | null {
+  for (const unit of units.filter((u) => !u.locked)) {
+    for (const lesson of unit.lessons) {
+      if (completed[lesson.id] && completed[lesson.id].bestAccuracy < MASTERY_THRESHOLD) return lesson.id;
+    }
+  }
+  return null;
+}

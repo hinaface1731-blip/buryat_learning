@@ -39,6 +39,7 @@
     "zustand": "^5.0.16"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@types/jest": "^30.0.0",
     "@types/react": "~19.3.0",
     "eslint": "^9.39.5",
@@ -70,14 +71,16 @@
     "deploy": "node scripts/deploy-pages.js",
     "import:dialogues": "tsx scripts/import-dialogues.ts",
     "review:priority": "tsx scripts/review-priority.ts",
-    "import:audio-words": "tsx scripts/import-audio-words.ts"
+    "import:audio-words": "tsx scripts/import-audio-words.ts",
+    "test:e2e": "playwright test"
   },
   "private": true,
   "jest": {
     "preset": "jest-expo",
     "testPathIgnorePatterns": [
       "/node_modules/",
-      "/content/sources/"
+      "/content/sources/",
+      "/e2e/"
     ]
   }
 }

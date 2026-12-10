@@ -5,7 +5,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { getCourse, reviewableDueIds } from '@/content/course';
 import type { Unit } from '@/content/schema';
-import { lessonStatus, nextLessonId, type LessonStatus } from '@/features/path/lesson-status';
+import { lessonStatus, nextLessonId, weakLessonId, type LessonStatus } from '@/features/path/lesson-status';
 import { EventBanner, QuestsCard } from '@/features/path/QuestsCard';
 import { WorldMap } from '@/features/world/WorldMap';
 import { currentPlaceId, placeStates } from '@/features/world/world';
@@ -42,12 +42,14 @@ export default function PathScreen() {
   const saved = useSessionStore((s) => s.saved);
   const today = dateKey();
   const xpToday = progress.xpByDate[today] ?? 0;
-  const due = reviewableDueIds(progress.cards, today).length;
+  const due = reviewableDueIds(progress.cards, today, Number.MAX_SAFE_INTEGER).length;
   const units = content.course.units;
   const open = units.filter((u) => !u.locked);
   const later = units.filter((u) => u.locked);
   const resumeId = latestSavedLesson(saved, stamp);
   const next = resumeId ?? nextLessonId(units, progress.completedLessons);
+  const weak = weakLessonId(units, progress.completedLessons);
+  const nextLesson = units.flatMap((u) => u.lessons).find((l) => l.id === next);
   const currentUnit = open.find((u) => u.lessons.some((l) => l.id === next))?.id ?? null;
   const [expanded, setExpanded] = useState<string | null>(null);
   const shownUnit = expanded ?? currentUnit;
@@ -81,9 +83,18 @@ export default function PathScreen() {
           </T>
         </Row>
         <ProgressBar value={xpToday / goal} color={xpToday >= goal ? c.success : c.primary} />
+        {nextLesson?.skill && <T muted>{nextLesson.skill}</T>}
         {next && <Button title={resumeId ? 'Продолжить урок' : 'Следующий шаг'} onPress={() => router.push(`/lesson/${next}`)} style={{ marginTop: space.sm }} />}
         {due > 0 && <Button kind="secondary" title={`Повторить: ${words(due)}`} onPress={() => router.push('/review-session')} />}
       </Card>
+
+      {weak && (
+        <Card>
+          <T v="heading">Закрепим трудное</T>
+          <T muted>Один из пройденных уроков ещё требует практики. Повторите его — новые главы остаются доступны.</T>
+          <Button kind="secondary" title="Закрепить урок" onPress={() => router.push(`/lesson/${weak}`)} />
+        </Card>
+      )}
 
       <EventBanner today={today} />
       <QuestsCard today={today} />

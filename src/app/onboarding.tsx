@@ -27,7 +27,7 @@ export default function Onboarding() {
   return (
     <Screen scroll>
       <View style={{ gap: space.sm, marginTop: space.lg }}>
-        <Image source={ART['scene-baikal']} style={{ width: '100%', aspectRatio: 3 / 2, borderRadius: radius.lg }} contentFit="cover" loading="eager" accessible={false} />
+        <Image source={ART['scene-baikal']} style={{ width: '100%', aspectRatio: 3 / 2, maxHeight: 220, borderRadius: radius.lg }} contentFit="cover" loading="eager" accessible={false} />
         <T v="title">Бурятский язык</T>
         <T muted>
           Курс для взрослых, которые начинают с нуля. Литературный бурятский (на основе хоринского диалекта). Короткие уроки, повторение по интервалам, без спешки.
