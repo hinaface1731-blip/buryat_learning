@@ -4,11 +4,11 @@ import { useRouter } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { ART } from '@/ui/art';
-import { Card, ProgressBar, Row, T } from '@/ui/components';
+import { Button, Card, ProgressBar, Row, T } from '@/ui/components';
 import { Mascot } from '@/ui/Mascot';
 import { radius, space, useTheme } from '@/ui/theme';
 
-import type { PlaceState } from './world';
+import { PLACES, type PlaceState } from './world';
 
 // Учебный маршрут: порядок остановок не выдаётся за географическую карту.
 export function WorldMap({ states, current }: { states: PlaceState[]; current: string | null }) {
@@ -56,6 +56,10 @@ export function WorldMap({ states, current }: { states: PlaceState[]; current: s
           </View>
         );
       })}
+      {PLACES.filter(place => !states.some(state => state.place.id === place.id)).map(place =>
+        <Button key={place.id} kind="secondary" title={`О месте · ${place.title}`}
+          onPress={() => router.push({ pathname: '/place/[id]', params: { id: place.id } })} />
+      )}
     </View>
   );
 }

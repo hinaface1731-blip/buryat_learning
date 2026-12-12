@@ -30,6 +30,7 @@ export default function PracticeTab() {
     .filter((card) => card.due > today)
     .sort((a, b) => (a.due < b.due ? -1 : 1))[0];
 
+  const [alphabet, showAlphabet] = useState(false);
   const [more, toggle] = useState(false);
   const sections: Section[] = [
     { title: 'Слова', hint: 'Короткая тренировка без ожидания повторения. Выбрать тему можно в словаре.', icon: 'albums-outline', href: '/practice/words' },
@@ -49,6 +50,19 @@ export default function PracticeTab() {
       </Card>
       <Button kind="secondary" title={more ? 'Скрыть тренировки' : 'Другие тренировки'} onPress={() => toggle(!more)} />
       {more && <>
+      <Button kind="ghost" title={alphabet ? 'Скрыть алфавит' : 'Алфавит и названия букв'} onPress={() => showAlphabet(!alphabet)} />
+      {alphabet && <Card style={{ gap: space.sm }}>
+        <T v="heading">Бурятский алфавит</T>
+        <T muted>Ү, Ө и Һ — самостоятельные буквы. Удвоенные гласные, например аа в «Баярлаа!», обозначают долготу.</T>
+        <View style={styles.grid}>
+          {content.letters.map(letter => (
+            <View key={letter.id} style={{ width: '29%', gap: space.xs }}>
+              <T v="heading" color={letter.special ? c.primary : c.text}>{letter.upper} {letter.lower}</T>
+              <T muted>{letter.name}</T>
+            </View>
+          ))}
+        </View>
+      </Card>}
       <View style={styles.grid}>
         {sections.filter(s => !s.disabled).map((s) => (
           <Pressable

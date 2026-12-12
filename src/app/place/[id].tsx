@@ -24,9 +24,11 @@ export default function PlaceScreen() {
   const router = useRouter();
   const { id } = useLocalSearchParams<{ id: string }>();
   const completed = useAppStore((s) => s.progress.completedLessons);
-  const state = placeStates(pathFor(completed).units, completed).find((s) => s.place.id === id);
+  const path = pathFor(completed);
+  const place = PLACES.find(p => p.id === id);
+  const state = placeStates(path.units, completed).find(s => s.place.id === id);
   const back = () => (router.canGoBack() ? router.back() : router.replace('/'));
-  if (!state) {
+  if (!place) {
     return (
       <Screen>
         <T>Место не найдено.</T>
@@ -34,7 +36,7 @@ export default function PlaceScreen() {
       </Screen>
     );
   }
-  const { place, units, done, total, mastered, nextLesson } = state;
+  const { units, done, total, mastered, nextLesson } = state ?? { units: [], done: 0, total: 0, mastered: 0, nextLesson: null };
   return (
     <Screen scroll>
       <Row style={{ justifyContent: 'space-between' }}>
@@ -51,7 +53,7 @@ export default function PlaceScreen() {
         </Row>
       </View>
       <T>{place.intro}</T>
-      {nextLesson && pathFor(completed).allowed(nextLesson) && <Button title={done === total ? mastered === total ? 'Повторить урок' : 'Закрепить материал' : done ? 'Продолжить обучение' : 'Начать обучение'} onPress={() => router.push({ pathname: '/lesson/[id]', params: { id: nextLesson } })} />}
+      {nextLesson && path.allowed(nextLesson) && <Button title={done === total ? mastered === total ? 'Повторить урок' : 'Закрепить материал' : done ? 'Продолжить обучение' : 'Начать обучение'} onPress={() => router.push({ pathname: '/lesson/[id]', params: { id: nextLesson } })} />}
       <Card>
         <T v="label">Это интересно</T>
         {place.facts.map((f) => (
@@ -61,6 +63,7 @@ export default function PlaceScreen() {
           </Row>
         ))}
       </Card>
+      {!state ? <Button title="К урокам" onPress={() => router.replace('/')} /> : <>
       <Row style={{ justifyContent: 'space-between' }}>
         <T v="heading">Задания места</T>
         <T v="label" muted>
@@ -75,7 +78,7 @@ export default function PlaceScreen() {
             {unit.title}
           </T>
           {unit.lessons.map((lesson, i) => {
-            const status = !pathFor(completed).allowed(lesson.id) ? "locked" : lessonStatus(unit, i, completed);
+            const status = !path.allowed(lesson.id) ? "locked" : lessonStatus(unit, i, completed);
             return (
               <Pressable
                 key={lesson.id}
@@ -91,6 +94,7 @@ export default function PlaceScreen() {
           })}
         </Card>
       ))}
+      </>}
     </Screen>
   );
 }

@@ -189,9 +189,20 @@ test('completed course offers practice, the dictionary finds a phrase', async ({
   await expect(page.getByText('Курс завершён!')).toBeVisible();
   await page.getByText('Открыть повторение').click();
   await page.getByText('Другие тренировки').click();
+  await page.getByText('Алфавит и названия букв').click();
+  for (const pair of ['Ү ү', 'Ө ө', 'Һ һ']) await expect(page.getByText(pair, { exact: true })).toBeVisible();
+  await page.getByText('Скрыть алфавит').click();
   await page.getByRole('button', { name: /^Слова\./ }).click();
   await expect(page.getByRole('button', { name: 'Закрыть урок' })).toBeVisible();
   await page.goto('dictionary');
   await page.getByLabel('Поиск по словарю').fill('Баярлаа');
   await expect(page.getByText('Спасибо!', { exact: true }).first()).toBeVisible();
+});
+
+test('legacy cultural stops without beta chapters remain readable', async ({ page }) => {
+  for (const id of ['ivolga', 'steppe', 'tunka']) {
+    await page.goto('place/' + id);
+    await expect(page.getByText('Это интересно')).toBeVisible();
+    await expect(page.getByText('К урокам')).toBeVisible();
+  }
 });
