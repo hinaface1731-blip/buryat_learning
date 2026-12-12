@@ -54,3 +54,7 @@ assets/audio/urok-*.mp3
 # Рабочие файлы конвейера аудиоуроков (расшифровки, проверочные клипы)
 .audio-work/
 .env
+
+# Browser test output
+/test-results/
+/playwright-report/

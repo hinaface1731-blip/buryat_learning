@@ -8,7 +8,15 @@ import { vowelRowOf } from './vowels';
 // Генераторы упражнений. Каждый берёт данные только из пулов курса и возвращает null,
 // если для упражнения не хватает данных (нет аудио, нет перевода, мало дистракторов).
 
+// Replies that can serve the same purpose in a scene must not compete as wrong answers.
+const intent: Record<string, string> = {
+  'sayn-bayna': 'hello', 'amgalan-ueder': 'hello',
+  'khen-gezhe-nereteysh': 'name', 'shinii-nereshni-khen-be': 'name',
+  bayartay: 'bye', 'uulzataraa-bayartay': 'bye',
+};
+
 const meaningsOverlap = (a: StudyItem, b: StudyItem) => {
+  if (intent[a.id] && intent[a.id] === intent[b.id]) return true;
   const set = new Set(a.accepted.map(normalizeAnswer));
   return b.accepted.some((m) => set.has(normalizeAnswer(m)));
 };
@@ -24,10 +32,11 @@ export function pickDistractors(target: StudyItem, pools: StudyItem[][], n: numb
       pool.filter((it) => it.kind === target.kind && it.id !== target.id && !meaningsOverlap(it, target) && !sameBuryat(it, target)),
       rng,
     );
-    for (const c of candidates) {
+    const lengthGap = (it: StudyItem) => Math.abs(it[field].split(/\s+/).length - target[field].split(/\s+/).length);
+    for (const c of candidates.sort((a, b) => lengthGap(a) - lengthGap(b))) {
       if (chosen.length >= n) return chosen;
       const k = normalizeAnswer(c[field]);
-      if (used.has(k)) continue;
+      if (used.has(k) || chosen.some(d => meaningsOverlap(d, c) || sameBuryat(d, c))) continue;
       used.add(k);
       chosen.push(c);
     }
@@ -64,7 +73,7 @@ export function matchPairs(items: StudyItem[], rng: Rng, stage: Stage): Exercise
   const picked: StudyItem[] = [];
   for (const it of shuffle(items, rng)) {
     if (picked.length >= 5) break;
-    if (picked.some((p) => sameBuryat(p, it) || normalizeAnswer(p.russian) === normalizeAnswer(it.russian))) continue;
+    if (picked.some((p) => sameBuryat(p, it) || meaningsOverlap(p, it) || normalizeAnswer(p.russian) === normalizeAnswer(it.russian))) continue;
     picked.push(it);
   }
   if (picked.length < 3) return null;

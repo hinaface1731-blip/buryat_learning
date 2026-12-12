@@ -13,6 +13,7 @@ const card = z.object({
 
 // Старые выгрузки дополняются пустой историей новых функций; неверные поля отклоняются целиком.
 export const progressSchema = z.object({
+  xpEvents: z.record(day, z.record(id, count)).optional(),
   xpByDate: z.record(day, count),
   cards: z.record(id, card),
   completedLessons: z.record(id, z.object({ bestAccuracy: z.number().min(0).max(1), lastCompleted: day })).default({}),

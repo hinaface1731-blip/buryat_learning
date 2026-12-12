@@ -11,6 +11,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
     <html lang="ru" {...htmlAttributes}>
       <head>
         <meta charSet="utf-8" />
+        <title>Бурятский язык — учимся говорить</title>
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
         <meta name="description" content="Бурятский язык с нуля: короткие уроки, серия дней, интервальные повторения." />
@@ -36,5 +37,9 @@ export default function Root({ children }: { children: React.ReactNode }) {
 // Фон до загрузки JS — без белой вспышки в тёмной теме.
 const BACKGROUND = `
 body { background-color: #F5F1E8; }
+:focus-visible { outline: 3px solid #167ba5 !important; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}
 @media (prefers-color-scheme: dark) { body { background-color: #0E181E; } }
 `;

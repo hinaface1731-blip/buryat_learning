@@ -1,8 +1,4 @@
-// Импорт по начертаниям: корневой модуль тянет в сборку все 18 файлов шрифта.
-import { NotoSans_400Regular } from '@expo-google-fonts/noto-sans/400Regular';
-import { NotoSans_500Medium } from '@expo-google-fonts/noto-sans/500Medium';
-import { NotoSans_600SemiBold } from '@expo-google-fonts/noto-sans/600SemiBold';
-import { NotoSans_700Bold } from '@expo-google-fonts/noto-sans/700Bold';
+// Cyrillic and Latin subsets, regenerated with scripts/subset-fonts.py.
 import { FontDisplay, useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 
@@ -15,33 +11,47 @@ import { Platform, StyleSheet, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { useHydrated } from '@/store/app-store';
+import { useStorageHealth } from '@/store/storage-health';
+import { StartupStatus, StorageWarning } from '@/features/storage/StorageStatus';
 import { useTheme } from '@/ui/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 initReminders();
-startAccount();
+
 
 const swap = (uri: number) => ({ uri, display: FontDisplay.SWAP });
 const FONTS = {
-  NotoSans_400Regular: swap(NotoSans_400Regular),
-  NotoSans_500Medium: swap(NotoSans_500Medium),
-  NotoSans_600SemiBold: swap(NotoSans_600SemiBold),
-  NotoSans_700Bold: swap(NotoSans_700Bold),
+  NotoSans_400Regular: swap(require('../../assets/fonts/NotoSans_400Regular.ttf')),
+  NotoSans_500Medium: swap(require('../../assets/fonts/NotoSans_500Medium.ttf')),
+  NotoSans_600SemiBold: swap(require('../../assets/fonts/NotoSans_600SemiBold.ttf')),
+  NotoSans_700Bold: swap(require('../../assets/fonts/NotoSans_700Bold.ttf')),
 };
 
 export default function RootLayout() {
   // Noto Sans корректно рисует Ү ү Ө ө Һ һ на всех платформах.
   const [fontsLoaded, fontError] = useFonts(FONTS);
   const hydrated = useHydrated();
+  const phases = useStorageHealth((s) => s.phases);
+  const failed = phases.progress === 'error' || phases.sessions === 'error';
   const { c, scheme } = useTheme();
   // В вебе не ждём шрифты: сначала текст запасным шрифтом, Noto Sans подменит его после загрузки.
   const ready = hydrated && (Platform.OS === 'web' || fontsLoaded || !!fontError);
 
   useEffect(() => {
-    if (ready) SplashScreen.hideAsync().catch(() => {});
+    if (ready || failed) SplashScreen.hideAsync().catch(() => {});
+  }, [ready, failed]);
+
+  useEffect(() => { if (hydrated) startAccount(); }, [hydrated]);
+
+  useEffect(() => {
+    if (ready && Platform.OS === 'web' && !__DEV__ && 'serviceWorker' in navigator) {
+      void navigator.serviceWorker.register('/buryat_learning/offline.js').catch(() => {
+        // Online use remains available when browser storage is restricted.
+      });
+    }
   }, [ready]);
 
-  if (!ready) return null;
+  if (!ready) return <StartupStatus failed={failed} />;
 
   return (
     <SafeAreaProvider>
@@ -49,6 +59,7 @@ export default function RootLayout() {
       {/* В вебе на широком экране приложение занимает центральную колонку, как на телефоне. */}
       <View style={[styles.frame, { backgroundColor: c.bg }]}>
         <View style={[styles.column, Platform.OS === 'web' && { borderColor: c.border, borderLeftWidth: 1, borderRightWidth: 1 }]}>
+          <StorageWarning />
           <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.bg } }}>
             <Stack.Screen name="(tabs)" />
             <Stack.Screen name="onboarding" options={{ gestureEnabled: false }} />

@@ -8,7 +8,7 @@ import { Button, Card, ProgressBar, Row, T } from '@/ui/components';
 import { Mascot } from '@/ui/Mascot';
 import { radius, space, useTheme } from '@/ui/theme';
 
-import type { PlaceState } from './world';
+import { PLACES, type PlaceState } from './world';
 
 // Учебный маршрут: порядок остановок не выдаётся за географическую карту.
 export function WorldMap({ states, current }: { states: PlaceState[]; current: string | null }) {
@@ -21,7 +21,7 @@ export function WorldMap({ states, current }: { states: PlaceState[]; current: s
     <View style={styles.route}>
       <Card>
         <Row gap={space.md}>
-          <Mascot mood={mastered === total && total > 0 ? 'happy' : 'wave'} size={64} />
+          <Mascot mood="home" size={64} />
           <View style={styles.text}>
             <T v="heading">Путешествие по Бурятии</T>
             <T v="caption" muted>От первых слов до разговора. Выберите остановку и продолжайте в своём темпе.</T>
@@ -30,10 +30,9 @@ export function WorldMap({ states, current }: { states: PlaceState[]; current: s
         <T v="label">Пройдено {done} из {total} · освоено {mastered}</T>
         <ProgressBar value={total ? mastered / total : 0} />
       </Card>
-      {states.map(({ place, units, done, total, mastered, nextLesson }, index) => {
+      {states.map(({ place, units, done, total, mastered }, index) => {
         const here = place.id === current;
         const finished = mastered === total;
-        const action = done === total ? (finished ? 'Повторить урок' : 'Закрепить материал') : done > 0 ? 'Продолжить' : 'Начать';
         return (
           <View key={place.id} style={styles.stop}>
             <View style={styles.rail}>
@@ -53,11 +52,14 @@ export function WorldMap({ states, current }: { states: PlaceState[]; current: s
                   <ProgressBar value={mastered / total} color={finished ? c.success : c.primary} />
                 </View>
               </Pressable>
-              {nextLesson && <View style={styles.action}><Button kind={here ? 'primary' : 'secondary'} title={action} accessibilityLabel={action + ': ' + place.title} onPress={() => router.push({ pathname: '/lesson/[id]', params: { id: nextLesson } })} /></View>}
             </View>
           </View>
         );
       })}
+      {PLACES.filter(place => !states.some(state => state.place.id === place.id)).map(place =>
+        <Button key={place.id} kind="secondary" title={`О месте · ${place.title}`}
+          onPress={() => router.push({ pathname: '/place/[id]', params: { id: place.id } })} />
+      )}
     </View>
   );
 }

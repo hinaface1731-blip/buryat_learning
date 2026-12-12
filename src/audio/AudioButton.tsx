@@ -4,16 +4,20 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { fonts, radius, useTheme } from '@/ui/theme';
 
-import { audioIndex } from './audioIndex';
+import { audioIndex as checked } from './approved';
+import { audioIndex as samples } from './audioIndex';
+
+// Unreviewed samples are manual playback only, never a grading key.
+export const hasSample = (id: string) => checked[id] !== undefined || samples[id] !== undefined;
 
 // Медленно — как «черепаха» в Duolingo: та же запись, темп ниже. 'high' сохраняет высоту голоса (в вебе без него голос «плывёт» вниз).
 const SLOW_RATE = 0.65;
 
 /** Кнопка прослушивания. Если записи нет — ничего не рисует (TTS не используется). */
 export function AudioButton({ id, size = 'md', autoPlay = false, slow = false }: { id: string; size?: 'md' | 'lg'; autoPlay?: boolean; slow?: boolean }) {
-  const source = audioIndex[id];
+  const source = checked[id] ?? samples[id];
   if (source === undefined) return null;
-  return <AudioButtonInner source={source} size={size} autoPlay={autoPlay} slow={slow} />;
+  return <AudioButtonInner source={source} size={size} autoPlay={autoPlay && checked[id] !== undefined} slow={slow} />;
 }
 
 function AudioButtonInner({ source, size, autoPlay, slow }: { source: number; size: 'md' | 'lg'; autoPlay: boolean; slow: boolean }) {

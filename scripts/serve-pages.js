@@ -1,7 +1,7 @@
 // Локальная проверка сборки так, как её отдаёт GitHub Pages: dist/ под /buryat_learning/,
 // путь без расширения → .html, остальное → 404.html. (expo serve отдаёт сайт с корня и с baseUrl не работает.)
 //
-//   npm run serve:web   → http://localhost:8081/buryat_learning/
+//   npm run serve:web   → http://localhost:3000/buryat_learning/
 
 const fs = require('node:fs');
 const http = require('node:http');
@@ -9,7 +9,7 @@ const path = require('node:path');
 
 const DIST = path.resolve(__dirname, '..', 'dist');
 const BASE = '/buryat_learning';
-const PORT = Number(process.env.PORT ?? 8081);
+const PORT = Number(process.env.PORT ?? 3000);
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript',
@@ -17,6 +17,8 @@ const TYPES = {
   '.png': 'image/png',
   '.webp': 'image/webp',
   '.ttf': 'font/ttf',
+  '.m4a': 'audio/mp4',
+  '.mp3': 'audio/mpeg',
   '.ico': 'image/x-icon',
 };
 

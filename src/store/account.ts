@@ -7,6 +7,10 @@ import { supabase } from '@/lib/supabase';
 import { useAppStore } from './app-store';
 import { mergeProgress } from './merge';
 import { weekStart } from './quests';
+import { exchange } from './cloud-progress';
+import { initialProgress } from './logic';
+import { useSessionStore } from './session-store';
+import { useLastResult } from './last-result';
 
 // Необязательный аккаунт: вход по коду из письма, синхронизация прогресса, друзья, рейтинг.
 // Все функции безопасны без сервера — просто ничего не делают.
@@ -16,25 +20,51 @@ type AccountState = { session: Session | null; syncing: boolean; lastSync: strin
 export const useAccount = create<AccountState>(() => ({ session: null, syncing: false, lastSync: null, error: null }));
 
 let started = false;
+let applyingRemote = false;
 
-/** Подписка на сессию и первая синхронизация. Вызывается один раз при запуске. */
-export function startAccount(): void {
-  if (!supabase || started) return;
-  started = true;
-  void supabase.auth.getSession().then(({ data }) => {
-    useAccount.setState({ session: data.session });
-    if (data.session) void syncProgress();
-  });
-  supabase.auth.onAuthStateChange((_event, session) => {
-    const was = useAccount.getState().session;
+let generation = 0;
+let timer: ReturnType<typeof setTimeout> | undefined;
+let pending = false;
+
+export function changeSession(session: Session | null) {
+  const id = session?.user.id;
+  const state = useAppStore.getState();
+  if (state.owner === id && useAccount.getState().session?.user.id === id) {
     useAccount.setState({ session });
-    if (session && !was) void syncProgress();
-  });
-  // После каждого занятия — отправка на сервер, не чаще раза в 5 секунд.
-  let timer: ReturnType<typeof setTimeout> | null = null;
+    return;
+  }
+  generation++;
+  clearTimeout(timer);
+  pending = false;
+  useAccount.setState({ session, syncing: false, lastSync: null, error: null });
+  if (state.owner !== id) {
+    const accounts = { ...state.accounts };
+    if (state.owner) {
+      accounts[state.owner] = { progress: state.progress, name: state.settings.name, avatar: state.settings.avatar };
+      useSessionStore.getState().clearAll();
+      useLastResult.setState({ result: null });
+    }
+    const saved = id ? accounts[id] : undefined;
+    if (id) delete accounts[id];
+    const local = state.owner ? initialProgress(dateKey()) : state.progress;
+    const progress = saved ? mergeProgress(local, saved.progress, dateKey()) : local;
+    const name = saved?.name ?? (state.owner ? '' : state.settings.name);
+    const avatar = saved?.avatar ?? (state.owner ? 'seal' : state.settings.avatar);
+    applyingRemote = true;
+    try { useAppStore.setState({ owner: id, accounts, progress, settings: { ...state.settings, name, avatar } }); }
+    finally { applyingRemote = false; }
+  }
+  if (id) timer = setTimeout(() => void syncProgress(), 0);
+}
+
+export function startAccount(): void {
+  if (!supabase || started || !useAppStore.persist.hasHydrated()) return;
+  started = true;
+  supabase.auth.onAuthStateChange((_event, session) => changeSession(session));
+  if (typeof window !== 'undefined') window.addEventListener?.('online', () => void syncProgress());
   useAppStore.subscribe((s, prev) => {
-    if (s.progress === prev.progress || !useAccount.getState().session) return;
-    if (timer) clearTimeout(timer);
+    if (applyingRemote || s.progress === prev.progress || !useAccount.getState().session) return;
+    clearTimeout(timer);
     timer = setTimeout(() => void syncProgress(), 5000);
   });
 }
@@ -52,31 +82,40 @@ export async function verifyCode(email: string, token: string): Promise<string |
 }
 
 export async function signOut(): Promise<void> {
-  await supabase?.auth.signOut();
+  const result = await supabase?.auth.signOut({ scope: 'local' });
+  if (result?.error) useAccount.setState({ error: 'Не удалось выйти. Проверьте сеть и повторите.' });
 }
 
 /** Забрать прогресс с сервера, объединить с локальным и отправить результат обратно. */
 export async function syncProgress(): Promise<void> {
   const session = useAccount.getState().session;
-  if (!supabase || !session || useAccount.getState().syncing) return;
+  if (!supabase || !session || !useAppStore.persist.hasHydrated()) return;
+  if (useAccount.getState().syncing) { pending = true; return; }
+  const token = generation;
+  const id = session.user.id;
+  const local = () => {
+    if (token !== generation || useAppStore.getState().owner !== id) throw new Error('Session changed');
+    return useAppStore.getState().progress;
+  };
   useAccount.setState({ syncing: true, error: null });
   try {
-    const { data, error } = await supabase.from('progress').select('data').eq('user_id', session.user.id).maybeSingle();
-    if (error) throw error;
-    const local = useAppStore.getState().progress;
-    const merged = data?.data ? mergeProgress(local, data.data, dateKey()) : local;
-    if (merged !== local) useAppStore.setState({ progress: merged });
+    const merged = await exchange(supabase, id, local, dateKey());
+    const progress = mergeProgress(local(), merged, dateKey());
+    applyingRemote = true;
+    try { useAppStore.setState({ progress }); } finally { applyingRemote = false; }
     const { name, avatar } = useAppStore.getState().settings;
-    const [up, prof] = await Promise.all([
-      supabase.from('progress').upsert({ user_id: session.user.id, data: merged, updated_at: new Date().toISOString() }),
-      supabase.from('profiles').update({ name: name.trim().slice(0, 24), avatar }).eq('id', session.user.id),
-    ]);
-    if (up.error || prof.error) throw up.error ?? prof.error;
-    useAccount.setState({ lastSync: new Date().toISOString() });
+    if (name.trim()) {
+      const profile = await supabase.from('profiles').update({ name: name.trim().slice(0, 24), avatar }).eq('id', id);
+      if (profile.error) throw profile.error;
+    }
+    if (token === generation) useAccount.setState({ lastSync: new Date().toISOString() });
   } catch {
-    useAccount.setState({ error: 'Синхронизация не удалась — попробуем позже.' });
+    if (token === generation) useAccount.setState({ error: 'Изменения остались на устройстве. Проверьте сеть и нажмите «Синхронизировать».' });
   } finally {
-    useAccount.setState({ syncing: false });
+    if (token === generation) {
+      useAccount.setState({ syncing: false });
+      if (pending) { pending = false; void syncProgress(); }
+    }
   }
 }
 

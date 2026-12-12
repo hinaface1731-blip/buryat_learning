@@ -4,6 +4,8 @@ import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Alert, Platform, Pressable, StyleSheet, Switch, TextInput, View } from 'react-native';
 
+import { pathFor } from '@/features/path/beta';
+import { useAccount } from '@/store/account';
 import { getCourse } from '@/content/course';
 import { cancelReminder, REMINDERS_SUPPORTED, scheduleReminder } from '@/lib/reminders';
 import { SERVER_ENABLED } from '@/lib/supabase';
@@ -40,7 +42,9 @@ export default function ProfileScreen() {
   };
   const { content } = getCourse();
   const unverified = content.words.filter((w) => !w.verified && !w.excluded).length;
-  const achievements = achievementsOf(progress, content.course.units);
+  const signedIn = useAccount(s => !!s.session);
+  const achievements = achievementsOf(progress, pathFor(progress.completedLessons).units)
+    .filter(a => a.unlocked || !['listen-5', 'event-1', 'quests-7'].includes(a.id));
   const unlocked = achievements.filter((a) => a.unlocked).length;
   const [picking, setPicking] = useState(false);
   const since = Object.keys(progress.xpByDate).sort()[0];
@@ -52,7 +56,7 @@ export default function ProfileScreen() {
   ];
 
   const confirmReset = () => {
-    const msg = 'Удалить весь прогресс: XP, серию, пройденные уроки и карточки повторения? Настройки сохранятся.';
+    const msg = 'Удалить гостевой прогресс на устройстве — XP, серию, пройденные уроки и карточки повторения? Настройки сохранятся.';
     if (Platform.OS === 'web') {
       if (globalThis.confirm?.(msg)) reset();
       return;
@@ -121,20 +125,6 @@ export default function ProfileScreen() {
         ))}
       </View>
 
-      <View style={{ gap: space.sm }}>
-        <Row style={{ justifyContent: 'space-between' }}>
-          <T v="heading">Достижения</T>
-          <T v="label" muted>
-            {unlocked} из {achievements.length}
-          </T>
-        </Row>
-        <View style={styles.achievementGrid}>
-          {achievements.map((a) => (
-            <AchievementTile key={a.id} achievement={a} />
-          ))}
-        </View>
-      </View>
-
       <T v="title" style={{ marginTop: space.md }}>
         Настройки
       </T>
@@ -198,15 +188,30 @@ export default function ProfileScreen() {
       <Card>
         <T v="label">Источники</T>
         <T v="caption" muted>
-          «Учебник бурятского языка» (уроки 1–4 и введение), разговорник Burlang.Zugaa, часть фраз — машинный перевод; справочно — «Грамматика бурятского языка. Фонетика и морфология» (1962). Записи слов — из аудиоуроков (радио «Буряад FM» и детский курс). Лицензия источников не подтверждена. Все слова и фразы ждут сверки с носителем языка.
+          «Учебник бурятского языка» (уроки 1–4 и введение), разговорник Burlang.Zugaa, часть фраз — машинный перевод; справочно — «Грамматика бурятского языка. Фонетика и морфология» (1962). Короткие записи из «Буряад FM» и детского аудиокурса доступны для ознакомления. Лицензия источников не подтверждена. Все слова и фразы ждут сверки с носителем языка.
         </T>
       </Card>
 
-      {SERVER_ENABLED && <Button kind="secondary" title="Аккаунт, друзья и рейтинг" onPress={() => router.push('/account')} />}
+      <Button kind="secondary" title="О курсе, источниках и данных" onPress={() => router.push('/about')} />
+      {SERVER_ENABLED && <Button kind="secondary" title="Аккаунт и синхронизация" onPress={() => router.push('/account')} />}
       <Button kind="secondary" title="Перенос прогресса на другое устройство" onPress={() => router.push('/backup')} />
-      <Button kind="danger" title="Сбросить прогресс" onPress={confirmReset} />
+      <View style={{ gap: space.sm }}>
+        <Row style={{ justifyContent: 'space-between' }}>
+          <T v="heading">Достижения</T>
+          <T v="label" muted>
+            {unlocked} из {achievements.length}
+          </T>
+        </Row>
+        <View style={styles.achievementGrid}>
+          {achievements.map((a) => (
+            <AchievementTile key={a.id} achievement={a} />
+          ))}
+        </View>
+      </View>
+
+      {!signedIn && <Button kind="danger" title="Сбросить прогресс на устройстве" onPress={confirmReset} />}
       <T v="caption" color={c.textMuted}>
-        Данные хранятся только на этом устройстве.
+        {SERVER_ENABLED ? 'Прогресс хранится на устройстве; после входа в аккаунт он также синхронизируется с сервером.' : 'Прогресс хранится на этом устройстве. Сохраните резервную копию перед очисткой браузера.'}
       </T>
     </Screen>
   );

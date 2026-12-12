@@ -4,7 +4,7 @@ import { initialProgress, type ProgressState } from './logic';
 import { progressSchema } from './progress-schema';
 
 // Слияние прогресса двух устройств (синхронизация, импорт из файла). Ничего не теряется:
-// XP по дням и сделанное — по максимуму, карточка повторения — та, что повторяли позже.
+// старые XP по максимуму, новые по уникальным начислениям, карточка повторения — та, что повторяли позже.
 
 const later = <T extends string | null | undefined>(a: T, b: T) => ((a ?? '') >= (b ?? '') ? a : b);
 
@@ -23,8 +23,16 @@ export function mergeProgress(a: ProgressState, b: ProgressState, today: string)
   const base = initialProgress(today);
   const x = { ...base, ...a };
   const y = { ...base, ...b };
+  const xpByDate = mergeRecord(x.xpByDate, y.xpByDate, Math.max);
+  const xpEvents = mergeRecord(x.xpEvents ?? {}, y.xpEvents ?? {}, (p, q) => mergeRecord(p, q, Math.max));
+  const sum = (entries?: Record<string, number>) => Object.values(entries ?? {}).reduce((n, value) => n + value, 0);
+  for (const [day, events] of Object.entries(xpEvents)) {
+    const legacy = (p: ProgressState) => (p.xpByDate[day] ?? 0) - sum(p.xpEvents?.[day]);
+    xpByDate[day] = Math.max(0, legacy(x), legacy(y)) + sum(events);
+  }
   return {
-    xpByDate: mergeRecord(x.xpByDate, y.xpByDate, Math.max),
+    xpByDate,
+    ...(x.xpEvents || y.xpEvents ? { xpEvents } : {}),
     goalMetDays: { ...x.goalMetDays, ...y.goalMetDays },
     completedLessons: mergeRecord(x.completedLessons, y.completedLessons, (p, q) => ({ bestAccuracy: Math.max(p.bestAccuracy, q.bestAccuracy), lastCompleted: later(p.lastCompleted, q.lastCompleted) })),
     cards: mergeRecord(x.cards, y.cards, newerCard),

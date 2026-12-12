@@ -11,6 +11,7 @@ export const HEARTS_PER_DAY = 5;
 export const MASTERY_THRESHOLD = 0.7;
 
 export type ProgressState = {
+  xpEvents?: Record<DateKey, Record<string, number>>;
   xpByDate: Record<DateKey, number>;
   /** Дни, когда цель была выполнена — по цели того дня; смена цели прошлое не меняет. */
   goalMetDays: Record<DateKey, true>;
@@ -61,6 +62,7 @@ export function addXp(state: ProgressState, xp: number, today: DateKey, goal: nu
   const total = (state.xpByDate[today] ?? 0) + xp;
   return {
     ...state,
+    xpEvents: { ...state.xpEvents, [today]: { ...state.xpEvents?.[today], [Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)]: xp } },
     xpByDate: { ...state.xpByDate, [today]: total },
     goalMetDays: total >= goal ? { ...state.goalMetDays, [today]: true } : state.goalMetDays,
   };

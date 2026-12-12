@@ -1,0 +1,156 @@
+﻿lesson,goal,scene,role,id,text,meaning,acceptedRu,source,url,sourceCheck,register,dialect,nativeReview,clipSeconds,speaker,rights,reviewer,decision
+route-l1,здороваться,"Вы — Баир. Навстречу идёт Сэсэг, поздоровайтесь с ней.",partner,sayn-bayna,Сайн байна!,Здравствуйте!,,zugaa,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l1,здороваться,"Вы — Баир. Навстречу идёт Сэсэг, поздоровайтесь с ней.",learner,sayn-bayna,Сайн байна!,Здравствуйте!,,zugaa,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l1,здороваться,"Вы — Баир. Навстречу идёт Сэсэг, поздоровайтесь с ней.",partner,hayn-bayna-guet,Һайн байна гүт?,Как поживаете?,,zugaa,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l1,здороваться,"Вы — Баир. Навстречу идёт Сэсэг, поздоровайтесь с ней.",learner,hayn-hayn-daa,"Һайн, һайн даа!","Хорошо, спасибо.",,zugaa,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l1,здороваться,"Вы — Баир. Навстречу идёт Сэсэг, поздоровайтесь с ней.",card,amgalan-ueder,Амгалан үдэр!,Добрый день!,,zugaa,https://zugaa.buryat-lang.ru/,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+route-l2,спрашивать о новостях,Вы давно не видели Сэсэг.,partner,taniiye-ueniney-kharaagueyb,Таниие үнинэй хараагүйб,Давно вас не видела.,,zugaa,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l2,спрашивать о новостях,Вы давно не видели Сэсэг.,learner,bi-baha,Би баһа,Я тоже.,,zugaa,https://zugaa.buryat-lang.ru/,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+route-l2,спрашивать о новостях,Вы давно не видели Сэсэг.,learner,yuu-honin-be,Юу һонин бэ?,Какие новости?,,zugaa,https://zugaa.buryat-lang.ru/,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+route-l3,благодарить и прощаться,Разговор закончен: поблагодарите Сэсэг и попрощайтесь.,learner,bayarlaa,Баярлаа!,Спасибо!,,translator,,not-reviewed,уточнить,литературный — проверить,pending,0.82,,,,hold
+route-l3,благодарить и прощаться,Разговор закончен: поблагодарите Сэсэг и попрощайтесь.,partner,bayartay,Баяртай!,До свидания!,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l3,благодарить и прощаться,Разговор закончен: поблагодарите Сэсэг и попрощайтесь.,learner,uulzataraa-bayartay,Уулзатараа баяртай!,До встречи!,,translator,,not-reviewed,уточнить,литературный — проверить,pending,1.76,,,,hold
+route-l4,представляться,Вас знакомят с Сэсэг.,partner,bi-seseg-gezhe-nereteyb,Би Сэсэг гэжэ нэрэтэйб.,Меня зовут Сэсэг.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l4,представляться,Вас знакомят с Сэсэг.,learner,bi-bair-gezhe-nereteyb,Би Баир гэжэ нэрэтэйб.,Меня зовут Баир.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l4,представляться,Вас знакомят с Сэсэг.,partner,tanilsahandaa-bayartay-baynab,Танилсаһандаа баяртай байнаб.,Рад познакомиться.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l5,спрашивать имя,Вы встретили нового человека.,learner,khen-gezhe-nereteysh,Хэн гэжэ нэрэтэйш?,Как тебя зовут?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l5,спрашивать имя,Вы встретили нового человека.,partner,bi-seseg-gezhe-nereteyb,Би Сэсэг гэжэ нэрэтэйб.,Меня зовут Сэсэг.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l5,спрашивать имя,Вы встретили нового человека.,partner,shinii-nereshni-khen-be,Шинии нэрэшни хэн бэ?,Как твоё имя?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l5,спрашивать имя,Вы встретили нового человека.,learner,bi-bair-gezhe-nereteyb,Би Баир гэжэ нэрэтэйб.,Меня зовут Баир.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l6,рассказывать о себе,Сэсэг спрашивает о вас.,partner,shi-khaanakhimshi,Ши хаанахимши?,Откуда ты?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l6,рассказывать о себе,Сэсэг спрашивает о вас.,learner,bi-ulaan-uedehoeoe-yereeb,Би Улаан-Үдэһөө ерээб.,Я из Улан-Удэ.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l6,рассказывать о себе,Сэсэг спрашивает о вас.,learner,bi-ulaan-uedede-azhahuudagbi,Би Улаан-Үдэдэ ажаһуудагби.,Я живу в Улан-Удэ.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l6,рассказывать о себе,Сэсэг спрашивает о вас.,card,bi-moskvahaa-yereeb,Би Москваһаа ерээб.,Я из Москвы.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l7,называть близких,Вы показываете Сэсэг семейное фото.,learner,ene-minii-ezhy,Энэ минии эжы.,Это моя мать.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l7,называть близких,Вы показываете Сэсэг семейное фото.,learner,ene-minii-aba,Энэ минии аба.,Это мой отец.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l7,называть близких,Вы показываете Сэсэг семейное фото.,card,ene-minii-akha,Энэ минии аха.,Это мой старший брат.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l7,называть близких,Вы показываете Сэсэг семейное фото.,card,ene-minii-dueue-basagan,Энэ минии дүү басаган.,Это моя младшая сестра.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l8,рассказывать о семье,Сэсэг спрашивает о вашей семье.,partner,ta-olon-ger-bueletey-guet,Та олон гэр бүлэтэй гүт?,У вас большая семья?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l8,рассказывать о семье,Сэсэг спрашивает о вашей семье.,learner,bi-yekhe-ger-bueleteyb,Би ехэ гэр бүлэтэйб.,У меня большая семья.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l8,рассказывать о семье,Сэсэг спрашивает о вашей семье.,learner,bi-akhatayb,Би ахатайб.,У меня есть брат.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l8,рассказывать о семье,Сэсэг спрашивает о вашей семье.,card,bi-egesheteyb,Би эгэшэтэйб.,У меня есть сестра.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l9,заказывать чай,Вы с Сэсэг зашли в кафе выпить чаю.,partner,say-uukha-duratay-guet,Сай ууха дуратай гүт?,Хотите чаю?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l9,заказывать чай,Вы с Сэсэг зашли в кафе выпить чаю.,learner,tiime-bayarlaab,"Тиимэ, баярлааб.","Да, спасибо.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l9,заказывать чай,Вы с Сэсэг зашли в кафе выпить чаю.,learner,namda-nege-say-uegyt-daa,Намда нэгэ сай үгыт даа.,"Дайте мне чаю, пожалуйста.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l9,заказывать чай,Вы с Сэсэг зашли в кафе выпить чаю.,learner,khedy-senteyb,Хэды сэнтэйб?,Сколько это стоит?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l9,заказывать чай,Вы с Сэсэг зашли в кафе выпить чаю.,card,yekhe-amtatay,Ехэ амтатай.,Очень вкусно.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",partner,sayn-bayna,Сайн байна!,Здравствуйте!,,zugaa,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",learner,sayn-bayna,Сайн байна!,Здравствуйте!,,zugaa,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",learner,khen-gezhe-nereteysh,Хэн гэжэ нэрэтэйш?,Как тебя зовут?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",partner,bi-seseg-gezhe-nereteyb,Би Сэсэг гэжэ нэрэтэйб.,Меня зовут Сэсэг.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",learner,bi-bair-gezhe-nereteyb,Би Баир гэжэ нэрэтэйб.,Меня зовут Баир.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",partner,say-uukha-duratay-guet,Сай ууха дуратай гүт?,Хотите чаю?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",learner,tiime-bayarlaab,"Тиимэ, баярлааб.","Да, спасибо.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",partner,uegloeoeder-uulzaya,Үглөөдэр уулзая.,Увидимся завтра.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+route-l10,вести короткий разговор,"Весь разговор целиком: вы встретили Сэсэг, познакомились и попрощались.",learner,uulzataraa-bayartay,Уулзатараа баяртай!,До встречи!,,translator,,not-reviewed,уточнить,литературный — проверить,pending,1.76,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,partner,ene-khen-be,Энэ хэн бэ?,Кто это?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,learner,ene-minii-khuebueuen,Энэ минии хүбүүн.,Это мой сын.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,partner,ene-khen-be,Энэ хэн бэ?,Кто это?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,learner,ene-minii-hamgan,Энэ минии һамган.,Это моя жена.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,card,hamgan,һамган,жена,женщина | женский,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,card,khuebueuen-2,хүбүүн,сын,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,card,ezhy,эжы,мать,,bxr-textbook,https://nom.buryat-lang.ru/short-vowels,source-pair-match,уточнить,литературный — проверить,pending,1.46,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,card,aba,аба,отец,папа,temslov,,not-reviewed,уточнить,литературный — проверить,pending,0.98,,,,hold
+t-semya-l1,называть близких,Вы показываете Сэсэг семейное фото.,card,akha,аха,старший брат,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,partner,uekhibueuedtey-guet,Үхибүүдтэй гүт?,У вас есть дети?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,learner,bi-basagatayb,Би басагатайб.,У меня есть дочь.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,partner,ene-khen-be,Энэ хэн бэ?,Кто это?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,learner,ene-minii-khuegshen-ezhy,Энэ минии хүгшэн эжы.,Это моя бабушка.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,card,egeshe,эгэшэ,старшая сестра,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,card,dueue-khuebueuen,дүү хүбүүн,младший брат,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,1.0,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,card,dueue-basagan,дүү басаган,младшая сестра,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,card,basagan,басаган,дочь,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,card,khuegshen-aba,хүгшэн аба,дедушка,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,card,khuegshen-ezhy,хүгшэн эжы,бабушка,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-semya-l2,рассказывать о родных,Сэсэг спрашивает о ваших детях и родителях.,card,uebgen-2,үбгэн,муж,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,partner,yuu-uukhabshi,Юу уухабши?,Что ты будешь пить?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,learner,bi-huetey-say-uukha-hanaatayb,Би һүтэй сай ууха һанаатайб.,Я хочу чай с молоком.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,learner,namda-uha-uegyt-daa,Намда уһа үгыт даа.,"Дайте воды, пожалуйста.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,card,huen,һүн,молоко,,bxr-textbook,https://nom.buryat-lang.ru/short-vowels,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,card,hongino,һонгино,лук,,bxr-textbook,https://nom.buryat-lang.ru/synharmonism,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,card,uhan,уһан,вода,,bxr-textbook,https://nom.buryat-lang.ru/sounds,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,card,say,сай,чай,,bxr-textbook,https://nom.buryat-lang.ru/synharmonism,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l1,выбирать напиток,Вы с Сэсэг зашли в кафе.,card,buuza,бууза,позы,буузы,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,partner,shuelen-amtatay-gue,Шүлэн амтатай гү?,Суп вкусный?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,learner,shueleniin-yekhe-amtatay,Шүлэниинь ехэ амтатай.,Суп очень вкусный.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,learner,namda-khileeme-uegyt-daa,Намда хилээмэ үгыт даа.,"Дайте хлеба, пожалуйста.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,card,khileemen,хилээмэн,хлеб,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,card,myakhan,мяхан,мясо,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,1.0,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,card,shuelen,шүлэн,суп,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,card,tohon,тоһон,масло,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,1.1,,,,hold
+t-eda-l2,просить за столом,Вы с Сэсэг обедаете.,card,dabhan,дабһан,соль,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l3,рассказывать о покупках,Вы вернулись из магазина и встретили Сэсэг.,partner,bi-alimda-duratayb,Би алимда дуратайб.,Я люблю яблоки.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l3,рассказывать о покупках,Вы вернулись из магазина и встретили Сэсэг.,learner,bi-khartaabkha-khudaldazha-abaab,Би хартаабха худалдажа абааб.,Я купил картофель.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l3,рассказывать о покупках,Вы вернулись из магазина и встретили Сэсэг.,learner,bi-uendege-khudaldazha-abaab,Би үндэгэ худалдажа абааб.,Я купил яйца.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l3,рассказывать о покупках,Вы вернулись из магазина и встретили Сэсэг.,card,khartaabkha,хартаабха,картофель,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l3,рассказывать о покупках,Вы вернулись из магазина и встретили Сэсэг.,card,uendegen,үндэгэн,яйцо,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-eda-l3,рассказывать о покупках,Вы вернулись из магазина и встретили Сэсэг.,card,alima,алима,яблоко,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,partner,ene-tanay-ger-gue,Энэ танай гэр гү?,Это ваш дом?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,learner,tiime-ene-minii-ger,"Тиимэ, энэ минии гэр.","Да, это мой дом.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,learner,minii-ger-yekhe,Минии гэр ехэ.,Мой дом большой.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,card,ueueden,үүдэн,дверь,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,1.38,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,card,ger,гэр,дом,,bxr-textbook,https://nom.buryat-lang.ru/short-vowels,source-pair-match,уточнить,литературный — проверить,pending,0.84,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,card,ayaga,аяга,чашка,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,card,sonkho,сонхо,окно,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,1.16,,,,hold
+t-dom-l1,показывать свой дом,Сэсэг пришла к вам в гости.,card,stul,стул,стул,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l2,спрашивать о вещах в доме,Сэсэг помогает накрыть на стол.,partner,ayaga-khaanab,Аяга хаанаб?,Где чашка?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l2,спрашивать о вещах в доме,Сэсэг помогает накрыть на стол.,learner,stol-deere-ayaga,Стол дээрэ аяга.,Чашка на столе.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l2,спрашивать о вещах в доме,Сэсэг помогает накрыть на стол.,card,khalbaga,халбага,ложка,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l2,спрашивать о вещах в доме,Сэсэг помогает накрыть на стол.,card,tuempen,түмпэн,миска,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l2,спрашивать о вещах в доме,Сэсэг помогает накрыть на стол.,card,khibes,хибэс,ковёр,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l2,спрашивать о вещах в доме,Сэсэг помогает накрыть на стол.,card,dere,дэрэ,подушка,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l2,спрашивать о вещах в доме,Сэсэг помогает накрыть на стол.,card,khuenzhel,хүнжэл,одеяло,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l3,рассказывать о комнате,Сэсэг спрашивает о вашей комнате.,partner,tahag-soo-yuun-baynab,Таһаг соо юун байнаб?,Что в комнате?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l3,рассказывать о комнате,Сэсэг спрашивает о вашей комнате.,learner,tahag-soo-stol-bii,Таһаг соо стол бии.,В комнате есть стол.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l3,рассказывать о комнате,Сэсэг спрашивает о вашей комнате.,learner,tahag-dulaan-bayna,Таһаг дулаан байна.,В комнате тепло.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l3,рассказывать о комнате,Сэсэг спрашивает о вашей комнате.,card,gal,гал,огонь,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-dom-l3,рассказывать о комнате,Сэсэг спрашивает о вашей комнате.,card,khana,хана,стена,,temslov,https://nom.buryat-lang.ru/consonant-N,source-pair-match,уточнить,литературный — проверить,pending,0.72,,,,hold
+t-dom-l3,рассказывать о комнате,Сэсэг спрашивает о вашей комнате.,card,sheree,шэрээ,стол,,translator,https://buryat-lang.ru/,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l1,рассказывать о питомце,Сэсэг видит вас на прогулке с собакой.,partner,shi-nokhoytoy-guesh,Ши нохойтой гүш?,У тебя есть собака?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l1,рассказывать о питомце,Сэсэг видит вас на прогулке с собакой.,learner,tiime-bi-nokhoytoyb,"Тиимэ, би нохойтойб.","Да, у меня есть собака.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l1,рассказывать о питомце,Сэсэг видит вас на прогулке с собакой.,card,takhyaa,тахяа,курица,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l1,рассказывать о питомце,Сэсэг видит вас на прогулке с собакой.,card,uenyeen,үнеэн,корова,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,2.02,,,,hold
+t-zhivotnye-l1,рассказывать о питомце,Сэсэг видит вас на прогулке с собакой.,card,gakhay,гахай,свинья,,bxr-textbook,https://nom.buryat-lang.ru/short-vowels,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l1,рассказывать о питомце,Сэсэг видит вас на прогулке с собакой.,card,nokhoy,нохой,собака,,bxr-textbook,https://nom.buryat-lang.ru/diphthongs,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l1,рассказывать о питомце,Сэсэг видит вас на прогулке с собакой.,card,miisgey,миисгэй,кошка,котенок,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,1.54,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,partner,ene-morin-gue,Энэ морин гү?,Это лошадь?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,learner,tiime-morin-geeshe,"Тиимэ, морин гээшэ.","Да, это лошадь.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,partner,ene-khen-be,Энэ хэн бэ?,Кто это?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,learner,ene-khonin-geeshe,Энэ хонин гээшэ.,Это овца.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,card,morin,морин,конь,лошадь,temslov,,not-reviewed,уточнить,литературный — проверить,pending,1.08,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,card,khonin,хонин,овца,,temslov,https://nom.buryat-lang.ru/consonant-N,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,card,yamaan,ямаан,коза,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,1.9,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,card,bukha,буха,бык,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-zhivotnye-l2,называть животных,Вы с Сэсэг идёте мимо фермы.,card,temeen,тэмээн,верблюд,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,partner,yamar-goyo-nuur-geesheb,Ямар гоё нуур гээшэб!,Какое красивое озеро!,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,learner,nuur-yekhe,Нуур ехэ.,Озеро большое.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,partner,yamar-haykhan-oy-geesheb,Ямар һайхан ой гээшэб!,Какой красивый лес!,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,learner,naran-dulaan-bayna,Наран дулаан байна.,Солнце тёплое.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,card,halkhin,һалхин,ветер,,bxr-textbook,https://nom.buryat-lang.ru/sounds,source-pair-match,уточнить,литературный — проверить,pending,1.12,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,card,oy,ой,лес,,bxr-textbook,https://nom.buryat-lang.ru/diphthongs,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,card,nuur,нуур,озеро,,bxr-textbook,https://nom.buryat-lang.ru/consonant-N,source-pair-match,уточнить,литературный — проверить,pending,0.98,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,card,naran,наран,солнце,,bxr-textbook,https://nom.buryat-lang.ru/short-vowels,source-pair-match,уточнить,литературный — проверить,pending,0.92,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,card,sahan,саһан,снег,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,1.28,,,,hold
+t-priroda-l1,описывать природу,Вы с Сэсэг гуляете у Байкала.,card,khuhan-2,хуһан,берёза,,bxr-textbook,https://nom.buryat-lang.ru/vowels-in-notes,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,partner,ene-tanay-nom-gue,Энэ танай ном гү?,Это ваша книга?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,learner,tiime-ene-minii-nom,"Тиимэ, энэ минии ном.","Да, это моя книга.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,learner,minii-debter-khaanab,Минии дэбтэр хаанаб?,Где моя тетрадь?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,card,hurguuli,һургуули,школа,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,card,uege,үгэ,слово,,bxr-textbook,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,card,beshekhe,бэшэхэ,писать,,bxr-textbook,https://nom.buryat-lang.ru/short-vowels,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,card,nom,ном,книга,,temslov,https://nom.buryat-lang.ru/consonant-N,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l1,собирать вещи в школу,Вы с Сэсэг собираетесь на занятия.,card,debter,дэбтэр,тетрадь,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,partner,shi-hurguuli-oshono-guesh,Ши һургуули ошоно гүш?,Ты идёшь в школу?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,learner,tiime-bi-hurguuli-oshokhob,"Тиимэ, би һургуули ошохоб.","Да, я иду в школу.",,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,learner,tanay-bagsha-khen-be,Танай багша хэн бэ?,Кто ваш учитель?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,card,sueuemkhe,сүүмхэ,сумка,рюкзак,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,card,bagsha,багша,учитель,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,card,huragsha,һурагша,ученик,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,card,sambar,самбар,доска,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l2,рассказывать о школе,Вы встретили Сэсэг по дороге.,card,shugam,шугам,линейка,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l3,"говорить, что вы делаете",Сэсэг заглянула к вам на урок.,partner,yuu-khezhe-baynash,Юу хэжэ байнаш?,Что ты делаешь?,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l3,"говорить, что вы делаете",Сэсэг заглянула к вам на урок.,learner,bi-nom-unshazha-baynab,Би ном уншажа байнаб.,Я читаю книгу.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l3,"говорить, что вы делаете",Сэсэг заглянула к вам на урок.,learner,bi-nege-uege-besheneb,Би нэгэ үгэ бэшэнэб.,Я пишу слово.,,translator,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l3,"говорить, что вы делаете",Сэсэг заглянула к вам на урок.,card,khesheel,хэшээл,урок,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l3,"говорить, что вы делаете",Сэсэг заглянула к вам на урок.,card,unshakha,уншаха,читать,,temslov,,not-reviewed,уточнить,литературный — проверить,pending,,,,,hold
+t-shkola-l3,"говорить, что вы делаете",Сэсэг заглянула к вам на урок.,card,kharandaa,харандаа,карандаш,,translator,https://buryat-lang.ru/,source-pair-match,уточнить,литературный — проверить,pending,,,,,hold

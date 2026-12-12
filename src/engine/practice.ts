@@ -29,7 +29,7 @@ export const SECTION_TITLES: Record<PracticeSection, string> = {
 
 export const PRACTICE_SIZE = 10;
 
-export type PracticeOptions = { hasAudio: (id: string) => boolean; cards: Record<string, Card>; seed: number };
+export type PracticeOptions = { hasSample?: (id: string) => boolean; hasAudio: (id: string) => boolean; cards: Record<string, Card>; seed: number };
 
 const notNull = <T>(x: T | null): x is T => x !== null;
 
@@ -132,7 +132,7 @@ export function buildWords(content: Content, pools: Pools, opts: PracticeOptions
   const candidates = content.words.filter((w) => {
     if (w.excluded || !pools.itemById.has(w.id)) return false;
     if (ids && !ids.has(w.id)) return false;
-    if (selection.collection === 'audio' && !opts.hasAudio(w.id)) return false;
+    if (selection.collection === 'audio' && !(opts.hasSample ?? opts.hasAudio)(w.id)) return false;
     if (selection.learnedOnly && (opts.cards[w.id]?.reps ?? 0) < 2) return false;
     return !q || [w.buryat, w.russian, ...w.alternatives].some((s) => normalizeAnswer(s).includes(q) || degrade(normalizeAnswer(s)).includes(dq));
   });

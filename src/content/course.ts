@@ -1,9 +1,10 @@
-import { audioIndex } from '@/audio/audioIndex';
+import conversations from '../../content/conversations.json';
+import { audioIndex } from '@/audio/approved';
 import { buildPools, type Pools } from '@/engine/pool';
 import { seedFrom } from '@/engine/rng';
 import { dueIds, type Card } from '@/srs/sm2';
 
-import { getContent, type Content } from './load';
+import { getContent, rawContent, type Content } from './load';
 
 // Курс загружается и проверяется схемами один раз за запуск.
 
@@ -20,7 +21,7 @@ let course: Course | null = null;
 export function getCourse(): Course {
   if (!course) {
     const content = getContent();
-    const stamp = String(seedFrom(JSON.stringify([content.course, content.words.map((w) => [w.id, w.buryat, w.russian])])));
+    const stamp = contentStamp(rawContent, Object.keys(audioIndex), conversations);
     course = { content, pools: buildPools(content), hasAudio: (id) => id in audioIndex, stamp };
   }
   return course;
@@ -44,4 +45,9 @@ export function reviewableDueIds(cards: Record<string, Card>, today: string, lim
     if (pools.itemById.has(id) || (s && s.translation !== null && !s.excluded)) known[id] = card;
   }
   return dueIds(known, today, limit);
+}
+
+/** Include every field embedded in saved exercises, plus available audio and conversations. */
+export function contentStamp(content: unknown, audioIds: string[], conversations: unknown): string {
+  return `v2-${seedFrom(JSON.stringify([content, [...audioIds].sort(), conversations]))}`;
 }

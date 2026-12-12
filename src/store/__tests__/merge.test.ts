@@ -1,4 +1,4 @@
-import { initialProgress } from '../logic';
+import { addXp, initialProgress } from '../logic';
 import { exportProgress, mergeProgress, parseProgressFile } from '../merge';
 
 const today = '2026-11-12';
@@ -56,4 +56,15 @@ describe('Валидация резервных копий', () => {
     const old = { xpByDate: {}, cards: {}, hearts: { count: 5, date: today } };
     expect(parseProgressFile('\uFEFF' + file(old))).toEqual({ progress: initialProgress(today) });
   });
+});
+
+it('counts independent awards once across retries, legacy saves and backup import', () => {
+  const legacy = { ...initialProgress(today), xpByDate: { [today]: 11 } };
+  const a = addXp(legacy, 10, today, 20);
+  const b = addXp(legacy, 15, today, 20);
+  const merged = mergeProgress(a, b, today);
+  expect(merged.xpByDate[today]).toBe(36);
+  const backup = parseProgressFile(exportProgress(merged));
+  if ('error' in backup) throw new Error(backup.error);
+  expect(mergeProgress(backup.progress, a, today)).toEqual(merged);
 });

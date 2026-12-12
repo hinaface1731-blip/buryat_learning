@@ -1,3 +1,5 @@
+import { pathFor } from '@/features/path/beta';
+import { useAppStore } from '@/store/app-store';
 import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { useEffect } from 'react';
@@ -29,6 +31,7 @@ export default function ResultScreen() {
   const { c } = useTheme();
   const result = useLastResult((s) => s.result);
   const { pools, content } = getCourse();
+  const { next } = pathFor(useAppStore(s => s.progress.completedLessons));
   const rewarded = !!result?.chapter || !!result?.achievements.length;
 
   const finished = !!result && !result.outOfHearts;
@@ -117,8 +120,11 @@ export default function ResultScreen() {
       ) : (
         <T muted>Без ошибок.</T>
       )}
-      {mistakes.length > 0 && !result.mastered && <Button title="Закрепить ошибки" onPress={() => router.replace('/review-session')} />}
-      <Button kind={mistakes.length > 0 && !result.mastered ? 'secondary' : 'primary'} title="Дальше" onPress={() => router.replace('/')} />
+      {mistakes.length > 0 && <Button title="Повторить ошибки" kind="secondary" onPress={() => router.replace({ pathname: '/review-session', params: { mistakes: '1' } })} />}
+      {!next && <T v="heading">Все главы бета-курса пройдены!</T>}
+      {result.outOfHearts || !next ? <Button title="К тренировкам" onPress={() => router.replace('/practice')} /> :
+        <Button title={`Следующий урок · ${next.title}`} onPress={() => router.replace({ pathname: '/lesson/[id]', params: { id: next.id } })} />}
+      <Button kind="ghost" title="К главам" onPress={() => router.replace('/')} />
     </Screen>
   );
 }

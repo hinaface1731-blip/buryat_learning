@@ -3,12 +3,13 @@ import { useRef, useState, type ComponentRef } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { SERVER_ENABLED } from '@/lib/supabase';
 import { askTutor, useAccount, type ChatTurn } from '@/store/account';
 import { BuryatKeysBar, insertAt } from '@/ui/BuryatKeysBar';
 import { CharacterFace } from '@/ui/Character';
 import { Button, Row, Screen, T } from '@/ui/components';
 import { fonts, radius, space, useTheme } from '@/ui/theme';
+
+const SERVER_ENABLED = false;
 
 // ИИ-собеседник: свободный разговор на бурятском с поправками. Ответы генерирует модель —
 // они могут быть неточными, поэтому экран это прямо говорит.
@@ -31,7 +32,7 @@ export default function ChatScreen() {
     return (
       <Screen>
         <T v="title">ИИ-собеседник</T>
-        <T muted>{SERVER_ENABLED ? 'Чтобы поговорить, войдите в аккаунт: так мы ограничиваем расходы на модель.' : 'Сервер для этой сборки не настроен.'}</T>
+        <T muted>{SERVER_ENABLED ? 'Чтобы поговорить, войдите в аккаунт: так мы ограничиваем расходы на модель.' : 'ИИ-собеседник пока недоступен в бете.'}</T>
         {SERVER_ENABLED && <Button title="Войти" onPress={() => router.push('/account')} />}
         <Button kind="ghost" title="Назад" onPress={back} />
       </Screen>

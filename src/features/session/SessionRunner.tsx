@@ -3,7 +3,7 @@ import * as Haptics from 'expo-haptics';
 import { playSfx } from '@/audio/sfx';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { getCourse } from '@/content/course';
@@ -17,7 +17,7 @@ import { useLastResult } from '@/store/last-result';
 import { heartsToday, MASTERY_THRESHOLD } from '@/store/logic';
 import { useSessionStore } from '@/store/session-store';
 import { CharacterPose, type PoseId } from '@/ui/Character';
-import { Button, ProgressBar, Row, T } from '@/ui/components';
+import { Button, ProgressBar, Row, Screen, T } from '@/ui/components';
 import { Mascot, type MascotMood } from '@/ui/Mascot';
 import { Appear } from '@/ui/motion';
 import { fonts, space, useTheme } from '@/ui/theme';
@@ -67,6 +67,7 @@ const FEEDBACK_POSE: Record<Feedback['result'], PoseId> = { correct: 'bair-wave'
 
 export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKey, practice, skill, onComplete }: Props) {
   const { c } = useTheme();
+  const { width } = useWindowDimensions();
   const router = useRouter();
   const { pools, stamp } = getCourse();
   const [session, setSession] = useState(() => initial ?? startSession(queue));
@@ -141,7 +142,13 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
     if (key === 'Escape') close();
   });
 
-  if (!ex) return null;
+  if (!ex) return (
+    <Screen>
+      <T v="heading">Сейчас нечего повторять</T>
+      <T muted>Материал обновился или занятие уже закончено. Выберите следующий урок или тренировку.</T>
+      <Button title="На главную" onPress={() => router.replace('/')} />
+    </Screen>
+  );
   const answered = pending !== null;
   const viewProps = { answered, onResult, courseForms: pools.courseForms };
   const result = pending?.feedback.result;
@@ -177,7 +184,7 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
             </Appear>
           )}
           {canContinue && <Button title="Дальше" onPress={next} />}
-          {Platform.OS === 'web' && (
+          {Platform.OS === 'web' && width >= 640 && (
             <T v="caption" muted style={{ textAlign: 'center' }}>
               {[canContinue ? 'Enter — дальше' : ex.type === 'spell_word' ? 'Буквы — с клавиатуры, Enter — проверить' : ex.type === 'speak_repeat' ? null : 'Клавиши 1–4 — выбор ответа', 'Esc — выйти, прогресс сохранится'].filter(Boolean).join(' · ')}
             </T>

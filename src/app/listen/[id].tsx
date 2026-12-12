@@ -5,12 +5,12 @@ import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { lessonIndex } from '@/audio/lessonIndex';
+import { lessonIndex } from '@/audio/approved';
 import { AUDIO_LESSONS, COURSE_TITLE, findAudioLesson, formatTime, segmentAt, type AudioLesson } from '@/content/audio-lessons';
 import { getCourse } from '@/content/course';
 import { useAppStore } from '@/store/app-store';
 import { LISTEN_XP } from '@/store/logic';
-import { ProgressBar, Row, Screen, T } from '@/ui/components';
+import { Button, ProgressBar, Row, Screen, T } from '@/ui/components';
 import { fonts, radius, space, useTheme } from '@/ui/theme';
 
 /** Веб (output: static): страница на каждый аудиоурок. */
@@ -20,12 +20,13 @@ export async function generateStaticParams(): Promise<{ id: string }[]> {
 
 export default function ListenScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const router = useRouter();
   const lesson = findAudioLesson(id);
   const source = lesson ? lessonIndex[lesson.id] : undefined;
   if (!lesson || source === undefined) {
     return (
       <Screen>
-        <T>Аудиоурок не найден.</T>
+        <T>Запись ждёт проверки.</T><Button title="К повторению" onPress={() => router.replace('/practice')} />
       </Screen>
     );
   }
