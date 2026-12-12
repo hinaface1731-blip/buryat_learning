@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { fonts, radius, useTheme } from '@/ui/theme';
 
-import { audioIndex } from './audioIndex';
+import { audioIndex } from './approved';
 
 // Медленно — как «черепаха» в Duolingo: та же запись, темп ниже. 'high' сохраняет высоту голоса (в вебе без него голос «плывёт» вниз).
 const SLOW_RATE = 0.65;

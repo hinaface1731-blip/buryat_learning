@@ -1,10 +1,8 @@
-import { Redirect } from 'expo-router';
 import { Tabs } from 'expo-router/js-tabs';
 import { SymbolView, type SymbolViewProps } from 'expo-symbols';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Platform, type ColorValue } from 'react-native';
 
-import { useAppStore } from '@/store/app-store';
 import { fonts, useTheme } from '@/ui/theme';
 
 // SF Symbols на iOS, Ionicons в вебе и на Android.
@@ -16,8 +14,6 @@ type IoniconName = keyof typeof Ionicons.glyphMap;
 
 export default function TabsLayout() {
   const { c } = useTheme();
-  const onboarded = useAppStore((s) => s.settings.onboarded);
-  if (!onboarded) return <Redirect href="/onboarding" />;
 
   return (
     <Tabs
@@ -30,8 +26,8 @@ export default function TabsLayout() {
         tabBarLabelStyle: { fontFamily: fonts.medium, fontSize: 11 },
         sceneStyle: { backgroundColor: c.bg },
       }}>
-      <Tabs.Screen name="index" options={{ title: 'Путь', tabBarIcon: ({ color }) => <TabIcon name="map" fallback="map-outline" color={color} /> }} />
-      <Tabs.Screen name="practice" options={{ title: 'Практикум', tabBarIcon: ({ color }) => <TabIcon name="dumbbell" fallback="barbell-outline" color={color} /> }} />
+      <Tabs.Screen name="index" options={{ title: "Учиться", tabBarIcon: ({ color }) => <TabIcon name="map" fallback="map-outline" color={color} /> }} />
+      <Tabs.Screen name="practice" options={{ title: 'Повторение', tabBarIcon: ({ color }) => <TabIcon name="dumbbell" fallback="barbell-outline" color={color} /> }} />
       <Tabs.Screen name="dictionary" options={{ title: 'Словарь', tabBarIcon: ({ color }) => <TabIcon name="character.book.closed" fallback="book-outline" color={color} /> }} />
       <Tabs.Screen name="profile" options={{ title: 'Профиль', tabBarIcon: ({ color }) => <TabIcon name="person.crop.circle" fallback="person-circle-outline" color={color} /> }} />
     </Tabs>

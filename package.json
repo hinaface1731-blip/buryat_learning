@@ -65,7 +65,7 @@
     "audio:index": "tsx scripts/build-audio-index.ts",
     "audio:checklist": "tsx scripts/audio-checklist.ts",
     "audio:cut": "tsx scripts/cut-audio.ts",
-    "build:web": "expo export -p web",
+    "build:web": "expo export -p web && node scripts/offline.js",
     "serve:web": "node scripts/serve-pages.js",
     "predeploy": "npm run build:web && node -e \"require('fs').copyFileSync('dist/+not-found.html','dist/404.html')\"",
     "deploy": "node scripts/deploy-pages.js",

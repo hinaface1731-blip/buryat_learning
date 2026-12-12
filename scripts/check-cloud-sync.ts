@@ -1,11 +1,11 @@
 // Real Supabase probe. No mocks, no service_role key, no production user data.
-// Test writes require two dedicated accounts without an existing progress row.
+// Test writes require two dedicated accounts with empty or smoke-only progress.
 import assert from 'node:assert/strict';
 
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
-import { initialProgress } from '../src/store/logic';
-import { mergeProgress } from '../src/store/merge';
+import { addXp, initialProgress } from '../src/store/logic';
+import { exchange } from '../src/store/cloud-progress';
 import { progressSchema } from '../src/store/progress-schema';
 
 async function main() {
@@ -48,30 +48,38 @@ async function main() {
   const other = await login(b, 'B');
   assert.notEqual(id, other, 'RLS test needs different users');
   for (const [c, userId] of [[a1, id], [b, other]] as const) {
-    const result = await c.from('progress').select('user_id').eq('user_id', userId);
+    const result = await c.from('progress').select('data').eq('user_id', userId);
     assert(!result.error, 'Cannot read own progress table; verify migrations');
-    assert.equal(result.data?.length, 0, 'Use empty dedicated test accounts; existing progress will not be overwritten');
+    if (result.data?.length) {
+      const old = progressSchema.parse(result.data[0].data);
+      assert((Object.keys(old.completedLessons).length || !Object.keys(old.xpByDate).length) && Object.keys(old.completedLessons).every(k => /^cloud-smoke-/.test(k)) && !Object.keys(old.cards).length, 'Only isolated smoke accounts allowed');
+    }
     const profile = await c.from('profiles').select('id').eq('id', userId);
     assert(!profile.error && profile.data?.length === 1, 'Registration trigger did not create an own profile');
   }
   const today = new Date().toISOString().slice(0, 10);
   const marker = `cloud-smoke-${Date.now()}`;
-  const first = { ...initialProgress(today), completedLessons: { [marker]: { bestAccuracy: 1, lastCompleted: today } }, xpByDate: { [today]: 10 } };
-  const inserted = await a1.from('progress').insert({ user_id: id, data: first });
-  assert(!inserted.error, 'Device A insert failed');
-  console.log(`Created dedicated test progress with marker ${marker}; it is retained for inspection.`);
-  const read = await a2.from('progress').select('data').eq('user_id', id).single();
-  assert(!read.error, 'Device B read failed');
-  assert.deepEqual(progressSchema.parse(read.data?.data), first);
-  const second = { ...initialProgress(today), completedLessons: { [`${marker}-second`]: { bestAccuracy: 0.8, lastCompleted: today } }, xpByDate: { [today]: 20 } };
-  const merged = mergeProgress(second, progressSchema.parse(read.data?.data), today);
-  const uploaded = await a2.from('progress').upsert({ user_id: id, data: merged, updated_at: new Date().toISOString() });
-  assert(!uploaded.error, 'Device B upsert failed');
-  const returned = await a1.from('progress').select('data').eq('user_id', id).single();
-  assert(!returned.error, 'Device A read-back failed');
-  assert.deepEqual(progressSchema.parse(returned.data?.data), merged);
-  assert.equal(Object.keys(merged.completedLessons).length, 2);
-  console.log('PASS: two independent clients read, merge, write, read back identical progress');
+  const before = await a1.from('progress').select('data').eq('user_id', id).maybeSingle();
+  assert(!before.error);
+  const xp = before.data?.data.xpByDate[today] ?? 0;
+  const device = (suffix: string, amount: number) => addXp({ ...initialProgress(today),
+    completedLessons: { [marker + suffix]: { bestAccuracy: 1, lastCompleted: today } } }, amount, today, 20);
+  const first = device('-first', 10), second = device('-second', 15);
+  let arrivals = 0, retries = 0;
+  let release!: () => void;
+  const ready = new Promise<void>(resolve => { release = resolve; });
+  async function barrier(attempt: number) {
+    if (attempt) { retries++; return; }
+    if (++arrivals === 2) release();
+    await ready;
+  }
+  await Promise.all([exchange(a1, id, () => first, today, barrier), exchange(a2, id, () => second, today, barrier)]);
+  const check = await a1.from('progress').select('data').eq('user_id', id).single();
+  const merged = progressSchema.parse(check.data?.data);
+  assert(retries > 0 && merged.completedLessons[marker + '-first'] && merged.completedLessons[marker + '-second'], 'Lost concurrent lesson');
+  assert.equal(merged.xpByDate[today], xp + 25);
+  await exchange(a2, id, () => second, today);
+  console.log('PASS: concurrent clients, conflict retry, both lessons retained, +10 and +15 XP');
   for (const c of [b, anonymous]) {
     const hidden = await c.from('progress').select('data').eq('user_id', id);
     assert(hidden.error || hidden.data?.length === 0, 'FAIL: another identity can read test progress');
@@ -87,11 +95,11 @@ async function main() {
   const ownRpc = await a1.rpc('weekly_leaderboard', { week_start: today });
   assert(!ownRpc.error, 'Authenticated leaderboard RPC failed');
   console.log('PASS: leaderboard RPC is callable by authenticated users only');
-  console.log('PASS: real cloud data-path test. OTP email delivery, UI/offline retry and simultaneous-write conflicts require separate checks.');
+  console.log('PASS: real cloud data-path test. OTP email delivery, UI/offline retry require separate checks.');
 }
 
 main().catch((error: unknown) => {
   // Do not dump sessions, passwords, keys or raw service responses.
-  console.error(error instanceof assert.AssertionError ? error.message : 'Cloud probe failed (network or service error); no credentials logged.');
+  console.error(error instanceof assert.AssertionError ? 'Assertion failed: ' + error.operator : 'Cloud probe failed (network or service error); no credentials logged.');
   process.exitCode = 1;
 });

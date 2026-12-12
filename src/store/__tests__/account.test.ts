@@ -1,6 +1,6 @@
 import { supabase } from '@/lib/supabase';
 import { dateKey } from '@/lib/dates';
-import { startAccount, syncProgress, useAccount } from '../account';
+import { changeSession, startAccount, syncProgress, useAccount } from '../account';
 import { useAppStore } from '../app-store';
 import { initialProgress } from '../logic';
 jest.mock('@react-native-async-storage/async-storage', () => jest.requireActual('@react-native-async-storage/async-storage/jest/async-storage-mock'));
@@ -12,16 +12,16 @@ jest.mock('@/lib/supabase', () => ({ supabase: {
 beforeAll(async () => { await useAppStore.persist.rehydrate(); startAccount(); await Promise.resolve(); });
 beforeEach(() => {
   jest.useFakeTimers();
-  useAppStore.setState({ progress: initialProgress(dateKey()) });
+  useAppStore.setState({ owner: 'test-user', progress: initialProgress(dateKey()) });
   useAccount.setState({ session: { user: { id: 'test-user' } } as never, syncing: false, error: null });
 });
 afterEach(() => { jest.clearAllTimers(); jest.useRealTimers(); });
 
 function server(data: unknown) {
-  const read = jest.fn().mockResolvedValue({ data: { data }, error: null });
-  const upsert = jest.fn().mockResolvedValue({ error: null });
+  const read = jest.fn().mockResolvedValue({ data: { data, updated_at: new Date().toISOString() }, error: null });
+  const upsert = jest.fn().mockResolvedValue({ data: [{}], error: null });
   jest.mocked(supabase!.from).mockReturnValue({ select: () => ({ eq: () => ({ maybeSingle: read }) }), upsert,
-    update: () => ({ eq: () => Promise.resolve({ error: null }) }) } as never);
+    update: () => ({ eq: () => ({ eq: () => ({ select: upsert }) }) }) } as never);
   return { read, upsert };
 }
 
@@ -41,4 +41,13 @@ it('rejects invalid server data without replacing or uploading local progress', 
   expect(useAppStore.getState().progress).toBe(original);
   expect(api.upsert).not.toHaveBeenCalled();
   expect(useAccount.getState().error).toBeTruthy();
+});
+
+it('keeps pending progress separate across logout and a second login', () => {
+  useAppStore.setState({ progress: { ...initialProgress(dateKey()), xpByDate: { [dateKey()]: 25 } } });
+  changeSession(null);
+  changeSession({ user: { id: 'other' } } as never);
+  expect(useAppStore.getState().progress.xpByDate).toEqual({});
+  changeSession({ user: { id: 'test-user' } } as never);
+  expect(useAppStore.getState().progress.xpByDate[dateKey()]).toBe(25);
 });

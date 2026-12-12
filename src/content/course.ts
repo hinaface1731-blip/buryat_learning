@@ -1,5 +1,5 @@
 import conversations from '../../content/conversations.json';
-import { audioIndex } from '@/audio/audioIndex';
+import { audioIndex } from '@/audio/approved';
 import { buildPools, type Pools } from '@/engine/pool';
 import { seedFrom } from '@/engine/rng';
 import { dueIds, type Card } from '@/srs/sm2';

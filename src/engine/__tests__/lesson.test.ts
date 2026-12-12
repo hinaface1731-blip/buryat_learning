@@ -53,10 +53,19 @@ describe('buildLesson на реальном курсе', () => {
     expect(ex.some((e) => e.type === 'build_sentence')).toBe(true);
   });
 
-  it('в уроках не печатают с нуля: однословную реплику собирают из букв', () => {
+  it('самостоятельный ввод касается только знакомого материала', () => {
+    const known = new Set<string>();
+    let recalls = 0;
     for (const l of allLessons) {
-      for (const seed of [1, 2, 3]) expect(typesOf(buildLesson(l.id, content, pools, { hasAudio: noAudio, seed })).has('type_answer')).toBe(false);
+      for (const ex of buildLesson(l.id, content, pools, { hasAudio: noAudio, seed: 1 })) {
+        if (ex.type === 'type_answer') {
+          expect(known.has(ex.item.id)).toBe(true);
+          recalls++;
+        }
+      }
+      l.wordIds.forEach(id => known.add(id));
     }
+    expect(recalls).toBeGreaterThan(0);
     const thanks = [...pools.itemById.values()].find((it) => normalizeAnswer(it.buryat) === 'баярлаа');
     if (!thanks) throw new Error('нет «Баярлаа»');
     const ex = spellWord(thanks, [pools.courseItems], createRng(5), 'application');
@@ -272,4 +281,16 @@ describe('vowelRowOf (таблица стр. 5, правило урока 5)', (
     expect(vowelRowOf('ёһо', content.vowelRows)).toBe('back'); // о решает
     expect(vowelRowOf('модон һаба', content.vowelRows)).toBeNull();
   });
+});
+
+it('не противопоставляет два уместных приветствия', () => {
+  for (let seed = 1; seed <= 20; seed++) {
+    const queue = buildLesson('route-l1', content, pools, { hasAudio: noAudio, seed });
+    for (const ex of queue) {
+      if (ex.type === 'multiple_choice' && ex.item.id === 'sayn-bayna') {
+        expect(ex.options).not.toContain('Добрый день!');
+        expect(ex.options).not.toContain('Амгалан үдэр!');
+      }
+    }
+  }
 });

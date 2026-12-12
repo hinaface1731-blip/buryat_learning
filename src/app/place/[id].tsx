@@ -1,9 +1,10 @@
+import { pathFor } from '@/features/path/beta';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image } from 'expo-image';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { getCourse } from '@/content/course';
+
 import { lessonStatus } from '@/features/path/lesson-status';
 import { PLACES, placeStates } from '@/features/world/world';
 import { useAppStore } from '@/store/app-store';
@@ -23,7 +24,7 @@ export default function PlaceScreen() {
   const router = useRouter();
   const { id } = useLocalSearchParams<{ id: string }>();
   const completed = useAppStore((s) => s.progress.completedLessons);
-  const state = placeStates(getCourse().content.course.units, completed).find((s) => s.place.id === id);
+  const state = placeStates(pathFor(completed).units, completed).find((s) => s.place.id === id);
   const back = () => (router.canGoBack() ? router.back() : router.replace('/'));
   if (!state) {
     return (
@@ -50,7 +51,7 @@ export default function PlaceScreen() {
         </Row>
       </View>
       <T>{place.intro}</T>
-      {nextLesson && <Button title={done === total ? mastered === total ? 'Повторить урок' : 'Закрепить материал' : done ? 'Продолжить обучение' : 'Начать обучение'} onPress={() => router.push({ pathname: '/lesson/[id]', params: { id: nextLesson } })} />}
+      {nextLesson && pathFor(completed).allowed(nextLesson) && <Button title={done === total ? mastered === total ? 'Повторить урок' : 'Закрепить материал' : done ? 'Продолжить обучение' : 'Начать обучение'} onPress={() => router.push({ pathname: '/lesson/[id]', params: { id: nextLesson } })} />}
       <Card>
         <T v="label">Это интересно</T>
         {place.facts.map((f) => (
@@ -74,7 +75,7 @@ export default function PlaceScreen() {
             {unit.title}
           </T>
           {unit.lessons.map((lesson, i) => {
-            const status = lessonStatus(unit, i, completed);
+            const status = !pathFor(completed).allowed(lesson.id) ? "locked" : lessonStatus(unit, i, completed);
             return (
               <Pressable
                 key={lesson.id}

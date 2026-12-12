@@ -49,7 +49,7 @@ export default function DictionaryScreen() {
     const units = content.course.units
       .filter((u) => !u.locked && u.lessons.some((l) => l.wordIds.length > 0))
       .map((u) => ({ id: u.id, title: u.title, ids: new Set(u.lessons.flatMap((l) => l.wordIds)) }));
-    return [{ id: 'audio', title: 'С записью', ids: new Set(content.words.filter((w) => !w.excluded && hasAudio(w.id)).map((w) => w.id)) }, ...units];
+    return [{ id: 'audio', title: 'С записью', ids: new Set(content.words.filter((w) => !w.excluded && hasAudio(w.id)).map((w) => w.id)) }, ...units].filter(group => group.ids.size > 0);
   }, []);
   const learned = (ids: Set<string>) => [...ids].filter((id) => (cards[id]?.reps ?? 0) >= LEARNED_REPS).length;
   const active = collections.find((x) => x.id === collection);

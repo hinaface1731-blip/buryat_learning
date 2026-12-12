@@ -66,9 +66,13 @@ export const persistedStateSchema = z.object({
     reminderHour: z.number().int().min(0).max(23).nullable().optional(), pathView: z.enum(['map', 'list']).optional(),
   }),
   progress: progressSchema,
+  owner: z.string().optional(),
+  accounts: z.record(z.string(), z.object({ progress: progressSchema, name: z.string(), avatar: z.string() })).optional(),
 });
 
 type AppState = {
+  owner?: string;
+  accounts?: Record<string, { progress: ProgressState; name: string; avatar: string }>;
   settings: Settings;
   progress: ProgressState;
   updateSettings: (patch: Partial<Settings>) => void;
@@ -110,9 +114,9 @@ export const useAppStore = create<AppState>()(
       merge: (persisted, current) => {
         if (persisted === undefined) return current;
         const parsed = persistedStateSchema.parse(persisted);
-        return { ...current, settings: { ...initialSettings, ...parsed.settings }, progress: parsed.progress };
+        return { ...current, owner: parsed.owner, accounts: parsed.accounts, settings: { ...initialSettings, ...parsed.settings }, progress: parsed.progress };
       },
-      partialize: (s) => ({ settings: s.settings, progress: s.progress }),
+      partialize: (s) => ({ settings: s.settings, progress: s.progress, owner: s.owner, accounts: s.accounts }),
       // Дополняем старые версии; неизвестные не перезаписываем значениями по умолчанию.
       migrate: (persisted, version) => {
         const p = (persisted ?? {}) as Partial<Pick<AppState, 'settings' | 'progress'>>;

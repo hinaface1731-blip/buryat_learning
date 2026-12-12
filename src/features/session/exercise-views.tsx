@@ -44,13 +44,15 @@ function sourceLine(s: { book: string; page?: number; section?: string }): strin
 
 // Фонетика внутри фразы: особая буква объясняется там, где встретилась.
 const LETTER_TIPS: [string, string][] = [
-  ['һ', 'Һ и Х — разные буквы. Сравните произношение с аудиообразцом и сохраните Һ в ответе.'],
-  ['ү', 'Ү и У — разные буквы и могут различать слова. Слушайте образец; не заменяйте Ү на У.'],
-  ['ө', 'Ө и О — разные буквы. Обратите внимание на ӨӨ в слове: при вводе важно сохранить обе буквы.'],
+  ['һ', 'Һ и Х — разные буквы. Сохраните Һ в ответе, даже если на клавиатуре привычнее Х.'],
+  ['ү', 'Ү и У — разные буквы и могут различать слова. Для Ү используйте кнопку над полем ответа.'],
+  ['ө', 'Ө и О — разные буквы. При вводе сохраните поперечную черту в Ө.'],
 ];
 
 function letterTip(text: string): string | null {
   const lower = text.toLowerCase();
+  const long = lower.match(/([аэиоуүө])\1/u);
+  if (long) return `В «${text}» сочетание ${long[0]} обозначает долгий гласный. Сохраните обе буквы.`;
   return LETTER_TIPS.find(([ch]) => lower.includes(ch))?.[1] ?? null;
 }
 
@@ -98,6 +100,15 @@ export function NoteView({ ex }: { ex: Extract<Exercise, { type: 'note' }> }) {
   );
 }
 
+const USAGE: Record<string, string> = {
+  'hayn-bayna-guet': 'Здесь обращаются на «вы». Обратите внимание на гүт в конце вопроса.',
+  'khen-gezhe-nereteysh': 'Собеседники перешли на «ты». В этой сцене спрашиваем имя у ровесника.',
+  'shinii-nereshni-khen-be': 'Ещё один способ спросить имя. Шинии соответствует русскому «твоё».',
+  'ene-minii-akha': 'Аха — старший брат. При рассказе о семье учитывайте возраст родственника.',
+  'ene-minii-dueue-basagan': 'В этой фразе речь именно о младшей сестре.',
+  'namda-nege-say-uegyt-daa': 'Это просьба за столом. Запомните её целиком, включая заключительное даа.',
+};
+
 const OPENING_INVITE: Record<SceneOpening['speaker'], string> = {
   seseg: 'Так говорит Сэсэг. Запомните: скоро ваша очередь отвечать.',
   bair: 'Это ваша реплика. Скоро скажете её Сэсэг сами.',
@@ -130,6 +141,7 @@ function PhraseIntro({ item, opening }: { item: StudyItem; opening: SceneOpening
       <T v="label" color={c.primary}>
         {OPENING_INVITE[opening.speaker]}
       </T>
+      {USAGE[item.id] && <T>{USAGE[item.id]}</T>}
       {tip && (
         <T v="caption" muted>
           {tip}
@@ -186,7 +198,8 @@ export function MultipleChoiceView({ ex, answered, onResult }: ViewProps<'multip
     if (answered) return;
     setPicked(o);
     const ok = buryatOptions ? normalizeAnswer(o) === normalizeAnswer(ex.answer) : checkRussian(o, [ex.answer]) === 'correct';
-    onResult(one(ex.item.id, ok ? 'correct' : 'wrong'), { result: ok ? 'correct' : 'wrong', correctAnswer: ex.answer });
+    const detail = ok ? undefined : `Запомните пару «${ex.item.buryat}» — «${ex.item.russian}». После занятия можно повторить ошибки.`;
+    onResult(one(ex.item.id, ok ? 'correct' : 'wrong'), { result: ok ? 'correct' : 'wrong', correctAnswer: ex.answer, detail });
   };
   useOptionKeys(ex.options, pick, answered);
   const state = (o: string): OptionState => {
@@ -285,7 +298,7 @@ export function TypeAnswerView({ ex, answered, onResult, courseForms }: ViewProp
   };
   return (
     <View style={{ gap: space.lg }}>
-      <T muted>Напишите по-бурятски</T>
+      <T muted>Вспомните написание из урока</T>
       <T v="heading">{ex.prompt}</T>
       <UnverifiedBadge verified={ex.item.verified} />
       <TextInput
@@ -306,8 +319,9 @@ export function TypeAnswerView({ ex, answered, onResult, courseForms }: ViewProp
         accessibilityLabel="Поле ответа"
         style={[styles.input, { color: c.text, borderColor: c.border, backgroundColor: c.surface }]}
       />
-      <BuryatKeysBar nativeID={inputId} onKey={onKey} />
+      {!answered && <BuryatKeysBar nativeID={inputId} onKey={onKey} />}
       {!answered && <Button title="Проверить" onPress={submit} disabled={!value.trim()} />}
+      {!answered && <Button kind="ghost" title="Не помню" onPress={() => onResult(one(ex.item.id, 'wrong'), { result: 'wrong', correctAnswer: ex.answers[0], detail: 'Прочитайте вслух и попробуйте ещё раз после занятия.' })} />}
     </View>
   );
 }

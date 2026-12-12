@@ -1,9 +1,11 @@
-import { useLocalSearchParams } from 'expo-router';
+import { pathFor } from '@/features/path/beta';
+import { useAppStore } from '@/store/app-store';
+import { useRouter, useLocalSearchParams } from 'expo-router';
 
 import { findLesson, getCourse } from '@/content/course';
 import { buildLesson } from '@/engine/lesson';
 import { SessionGate } from '@/features/session/SessionGate';
-import { Screen, T } from '@/ui/components';
+import { Button, Screen, T } from '@/ui/components';
 
 /** Веб (output: static): по HTML-странице на каждый урок курса. */
 export async function generateStaticParams(): Promise<{ id: string }[]> {
@@ -14,10 +16,13 @@ export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const found = findLesson(id);
 
-  if (!found) {
+  const router = useRouter();
+  const path = pathFor(useAppStore(s => s.progress.completedLessons));
+  if (!found || !path.allowed(id)) {
     return (
       <Screen>
-        <T>Урок не найден.</T>
+        <T>{!found ? 'Урок не найден.' : path.lessons.includes(found.lesson) ? 'Сначала завершите предыдущие уроки.' : 'Материал за пределами бета-курса.'}</T>
+        <Button title="К урокам" onPress={() => router.replace('/')} />
       </Screen>
     );
   }

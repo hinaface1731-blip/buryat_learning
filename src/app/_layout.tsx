@@ -1,8 +1,4 @@
-// Импорт по начертаниям: корневой модуль тянет в сборку все 18 файлов шрифта.
-import { NotoSans_400Regular } from '@expo-google-fonts/noto-sans/400Regular';
-import { NotoSans_500Medium } from '@expo-google-fonts/noto-sans/500Medium';
-import { NotoSans_600SemiBold } from '@expo-google-fonts/noto-sans/600SemiBold';
-import { NotoSans_700Bold } from '@expo-google-fonts/noto-sans/700Bold';
+// Cyrillic and Latin subsets, regenerated with scripts/subset-fonts.py.
 import { FontDisplay, useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 
@@ -25,10 +21,10 @@ initReminders();
 
 const swap = (uri: number) => ({ uri, display: FontDisplay.SWAP });
 const FONTS = {
-  NotoSans_400Regular: swap(NotoSans_400Regular),
-  NotoSans_500Medium: swap(NotoSans_500Medium),
-  NotoSans_600SemiBold: swap(NotoSans_600SemiBold),
-  NotoSans_700Bold: swap(NotoSans_700Bold),
+  NotoSans_400Regular: swap(require('../../assets/fonts/NotoSans_400Regular.ttf')),
+  NotoSans_500Medium: swap(require('../../assets/fonts/NotoSans_500Medium.ttf')),
+  NotoSans_600SemiBold: swap(require('../../assets/fonts/NotoSans_600SemiBold.ttf')),
+  NotoSans_700Bold: swap(require('../../assets/fonts/NotoSans_700Bold.ttf')),
 };
 
 export default function RootLayout() {
@@ -46,6 +42,14 @@ export default function RootLayout() {
   }, [ready, failed]);
 
   useEffect(() => { if (hydrated) startAccount(); }, [hydrated]);
+
+  useEffect(() => {
+    if (ready && Platform.OS === 'web' && !__DEV__ && 'serviceWorker' in navigator) {
+      void navigator.serviceWorker.register('/buryat_learning/offline.js').catch(() => {
+        // Online use remains available when browser storage is restricted.
+      });
+    }
+  }, [ready]);
 
   if (!ready) return <StartupStatus failed={failed} />;
 

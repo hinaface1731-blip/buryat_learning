@@ -2,14 +2,13 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter, type Href } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { AUDIO_LESSONS, COURSE_TITLE, type AudioLesson } from '@/content/audio-lessons';
 import { getConversations } from '@/content/conversations';
-import { SERVER_ENABLED } from '@/lib/supabase';
 import { getCourse, reviewableDueIds } from '@/content/course';
 import { weakIds } from '@/engine/practice';
 import { dateKey } from '@/lib/dates';
 import { useAppStore } from '@/store/app-store';
-import { Card, Row, Screen, T } from '@/ui/components';
+import { useState } from "react";
+import { Button, Card, Row, Screen, T } from '@/ui/components';
 import { words } from '@/ui/labels';
 import { fonts, radius, space, useTheme } from '@/ui/theme';
 
@@ -21,7 +20,6 @@ export default function PracticeTab() {
   const { c } = useTheme();
   const router = useRouter();
   const cards = useAppStore((s) => s.progress.cards);
-  const listened = useAppStore((s) => s.progress.listened);
   const { content, pools, hasAudio } = getCourse();
   const today = dateKey();
   const due = reviewableDueIds(cards, today, 1000).length;
@@ -32,16 +30,9 @@ export default function PracticeTab() {
     .filter((card) => card.due > today)
     .sort((a, b) => (a.due < b.due ? -1 : 1))[0];
 
+  const [more, toggle] = useState(false);
   const sections: Section[] = [
     { title: 'Слова', hint: 'Короткая тренировка без ожидания повторения. Выбрать тему можно в словаре.', icon: 'albums-outline', href: '/practice/words' },
-    {
-      title: 'Слова',
-      hint: due > 0 ? `К повторению: ${words(due)}` : total === 0 ? 'Пройдите первый урок' : upcoming ? `Всё повторено, следующее — ${upcoming.due}` : 'Всё повторено',
-      icon: 'repeat-outline',
-      href: '/review-session',
-      badge: due > 0 ? String(due) : undefined,
-      disabled: due === 0,
-    },
     { title: 'Аудирование', hint: `Слушать и узнавать: ${words(audioWords)} с записью`, icon: 'headset-outline', href: '/practice/listening', disabled: audioWords < 4 },
     { title: 'Произношение', hint: 'Послушать, записать себя, сравнить', icon: 'mic-outline', href: '/practice/speaking', disabled: audioWords === 0 },
     { title: 'Грамматика', hint: 'Правило, минимальные пары, ряды гласных', icon: 'school-outline', href: '/practice/grammar' },
@@ -50,10 +41,16 @@ export default function PracticeTab() {
 
   return (
     <Screen scroll>
-      <T v="title">Практикум</T>
-      <T muted>Тренировки по направлениям. Урок они не засчитывают, но ответы идут в повторение и приносят XP.</T>
+      <T v="title">Повторение</T>
+      <Card style={{gap: space.md}}>
+        <T v="heading">{due ? words(due) : total ? 'На сегодня всё' : 'Карточек пока нет'}</T>
+        <T muted>{due ? 'Вспомните перевод до того, как откроете ответ.' : upcoming ? 'Следующее повторение — ' + upcoming.due : 'После урока слова появятся здесь, когда придёт время их повторить.'}</T>
+        <Button title={due ? 'Повторить сейчас' : 'К урокам'} onPress={() => router.push(due ? '/review-session' : '/')} />
+      </Card>
+      <Button kind="secondary" title={more ? 'Скрыть тренировки' : 'Другие тренировки'} onPress={() => toggle(!more)} />
+      {more && <>
       <View style={styles.grid}>
-        {sections.map((s) => (
+        {sections.filter(s => !s.disabled).map((s) => (
           <Pressable
             key={s.title}
             accessibilityRole="button"
@@ -73,7 +70,7 @@ export default function PracticeTab() {
               )}
             </Row>
             <T v="heading">{s.title}</T>
-            <T v="caption" muted numberOfLines={2}>
+            <T v="caption" muted>
               {s.hint}
             </T>
           </Pressable>
@@ -86,18 +83,6 @@ export default function PracticeTab() {
       <T v="caption" muted>
         Сэсэг говорит — вы отвечаете. Ошибку объяснит нерпа, в конце — оценка.
       </T>
-      {SERVER_ENABLED && (
-        <Pressable
-          accessibilityRole="button"
-          onPress={() => router.push('/chat')}
-          style={({ pressed }) => [styles.talk, { backgroundColor: c.surface, borderColor: c.accent, opacity: pressed ? 0.8 : 1 }]}>
-          <Ionicons name="sparkles-outline" size={22} color={c.accent} />
-          <T v="label">Свободный разговор с ИИ</T>
-          <T v="caption" muted>
-            Пишите по-бурятски — Сэсэг ответит и поправит ошибки. Нужен вход в аккаунт.
-          </T>
-        </Pressable>
-      )}
       <View style={styles.grid}>
         {getConversations().map((conv) => (
           <Pressable
@@ -108,40 +93,13 @@ export default function PracticeTab() {
             style={({ pressed }) => [styles.talk, { backgroundColor: c.surface, borderColor: c.border, opacity: pressed ? 0.8 : 1 }]}>
             <Ionicons name="chatbubble-ellipses-outline" size={22} color={c.accent} />
             <T v="label">{conv.title}</T>
-            <T v="caption" muted numberOfLines={2}>
+            <T v="caption" muted>
               {conv.scene}
             </T>
           </Pressable>
         ))}
       </View>
 
-      <T v="heading" style={{ marginTop: space.md }}>
-        Аудиоуроки
-      </T>
-      <T v="caption" muted>
-        Уроки целиком: слушайте, повторяйте вслух, перематывайте к нужной фразе. Прослушано: {Object.keys(listened).length} из {AUDIO_LESSONS.length}.
-      </T>
-      {(['burfm', 'kids'] as AudioLesson['course'][]).map((course) => (
-        <Card key={course} style={{ gap: 0, paddingVertical: space.xs }}>
-          <T v="label" muted style={{ paddingTop: space.sm }}>
-            {COURSE_TITLE[course]}
-          </T>
-          {AUDIO_LESSONS.filter((l) => l.course === course).map((l) => (
-            <Pressable
-              key={l.id}
-              accessibilityRole="button"
-              accessibilityLabel={`${l.title}${listened[l.id] ? ', прослушан' : ''}`}
-              onPress={() => router.push({ pathname: '/listen/[id]', params: { id: l.id } })}
-              style={({ pressed }) => [styles.row, { borderTopWidth: StyleSheet.hairlineWidth, borderColor: c.border, opacity: pressed ? 0.7 : 1 }]}>
-              <Ionicons name={listened[l.id] ? 'checkmark-circle' : 'play-circle-outline'} size={22} color={listened[l.id] ? c.success : c.primary} />
-              <T style={{ flex: 1 }}>
-                {l.n}. {l.title}
-              </T>
-              <Ionicons name="chevron-forward" size={18} color={c.textMuted} />
-            </Pressable>
-          ))}
-        </Card>
-      ))}
 
       <T v="heading" style={{ marginTop: space.md }}>
         Сцены из уроков
@@ -169,6 +127,7 @@ export default function PracticeTab() {
           </Pressable>
         ))}
       </Card>
+      </>}
     </Screen>
   );
 }
