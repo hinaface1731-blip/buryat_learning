@@ -46,7 +46,7 @@ export default function PathScreen() {
           <T v="label" color={c.primary}>{review ? 'Сегодня' : chapter?.title ?? 'Все главы пройдены'}</T>
           <T v="title">{review ? 'Вспомним слова' : current?.title ?? 'Курс завершён!'}</T>
         </View>
-        <Mascot mood={count ? 'happy' : 'wave'} size={86} />
+        <Mascot mood="home" size={86} />
       </Row>
       <T>{review ? `Карточек на занятие — ${due}. После них продолжим курс.` : current?.id === 'route-l1' ? 'На встрече с Сэсэг научимся здороваться и отвечать на приветствие.' : current ? `Задача — ${current.skill}.` : 'Закрепите слова в разговорных сценах или повторите любимый урок.'}</T>
       <Button title={review ? 'Повторить сейчас' : resume ? 'Продолжить урок' : !current ? 'Открыть повторение' : count ? 'Следующий урок' : 'Начать'} onPress={() => review ? router.push('/review-session') : current ? open(current.id) : router.push('/practice')} />

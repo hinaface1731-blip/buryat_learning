@@ -1,14 +1,14 @@
 import { Image } from 'expo-image';
 
 // Нерпа-талисман. Настроение выбирается по ситуации:
-// explain — инструкции, wave — приветствие, read — новое правило, happy — верный ответ,
+// explain — инструкции, home — главная, read — новое правило, happy — верный ответ,
 // star — урок освоен, think — подсказка и сложный вопрос, support — ошибка, попробовать снова.
 
-export type MascotMood = 'explain' | 'wave' | 'read' | 'happy' | 'star' | 'think' | 'support';
+export type MascotMood = 'explain' | 'home' | 'read' | 'happy' | 'star' | 'think' | 'support';
 
 const SOURCES: Record<MascotMood, number> = {
   explain: require('../../assets/mascot/explain.webp'),
-  wave: require('../../assets/art/mascot-scarf.webp'),
+  home: require('../../assets/mascot/home.webp'),
   read: require('../../assets/art/mascot-book.webp'),
   happy: require('../../assets/mascot/happy.webp'),
   star: require('../../assets/art/mascot-star.webp'),

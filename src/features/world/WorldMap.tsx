@@ -21,7 +21,7 @@ export function WorldMap({ states, current }: { states: PlaceState[]; current: s
     <View style={styles.route}>
       <Card>
         <Row gap={space.md}>
-          <Mascot mood={mastered === total && total > 0 ? 'happy' : 'wave'} size={64} />
+          <Mascot mood="home" size={64} />
           <View style={styles.text}>
             <T v="heading">Путешествие по Бурятии</T>
             <T v="caption" muted>От первых слов до разговора. Выберите остановку и продолжайте в своём темпе.</T>
