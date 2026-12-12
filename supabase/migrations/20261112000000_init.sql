@@ -77,5 +77,6 @@ language sql security definer set search_path = '' stable as $$
   order by xp desc;
 $$;
 
-revoke execute on function public.add_friend(text) from anon;
-revoke execute on function public.weekly_leaderboard(date) from anon;
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+revoke execute on function public.add_friend(text) from public, anon;
+revoke execute on function public.weekly_leaderboard(date) from public, anon;
