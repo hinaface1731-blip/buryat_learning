@@ -1,6 +1,7 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useState } from 'react';
 
+import { hasSample } from '@/audio/AudioButton';
 import { getConversations } from '@/content/conversations';
 import { getCourse } from '@/content/course';
 import { buildWords, buildDialogue, buildGrammar, buildListening, buildMistakes, buildSpeaking, buildTalk, buildEvent, SECTION_TITLES } from '@/engine/practice';
@@ -18,7 +19,7 @@ export async function generateStaticParams(): Promise<{ section: string }[]> {
 
 function build(section: string, dialogueId?: string, selection: { collection?: string; query?: string; learnedOnly?: boolean } = {}): Exercise[] {
   const { content, pools, hasAudio } = getCourse();
-  const opts = { hasAudio, cards: useAppStore.getState().progress.cards, seed: Date.now() >>> 0 };
+  const opts = { hasAudio, hasSample, cards: useAppStore.getState().progress.cards, seed: Date.now() >>> 0 };
   switch (section) {
     case 'words':
       return buildWords(content, pools, opts, selection);

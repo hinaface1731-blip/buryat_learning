@@ -2,6 +2,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter, type Href } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
 
+import { AudioButton, hasSample } from '@/audio/AudioButton';
 import { getConversations } from '@/content/conversations';
 import { getCourse, reviewableDueIds } from '@/content/course';
 import { weakIds } from '@/engine/practice';
@@ -30,6 +31,12 @@ export default function PracticeTab() {
     .filter((card) => card.due > today)
     .sort((a, b) => (a.due < b.due ? -1 : 1))[0];
 
+  const [clip, setClip] = useState(0);
+  const samples = content.course.units.flatMap(unit => unit.lessons)
+    .flatMap(lesson => lesson.wordIds).filter(hasSample);
+  const ids = Array.from(new Set([...samples, ...content.words.map(w => w.id).filter(hasSample)]))
+    .filter(id => !content.wordById.get(id)?.excluded);
+  const word = content.wordById.get(ids[clip]);
   const [alphabet, showAlphabet] = useState(false);
   const [more, toggle] = useState(false);
   const sections: Section[] = [
@@ -48,6 +55,17 @@ export default function PracticeTab() {
         <T muted>{due ? 'Вспомните перевод до того, как откроете ответ.' : upcoming ? 'Следующее повторение — ' + upcoming.due : 'После урока слова появятся здесь, когда придёт время их повторить.'}</T>
         <Button title={due ? 'Повторить сейчас' : 'К урокам'} onPress={() => router.push(due ? '/review-session' : '/')} />
       </Card>
+      {word && <Card style={{ gap: space.sm }}>
+        <T v="label" color={c.primary}>Послушайте и повторите · {clip + 1}/{ids.length}</T>
+        <T v="heading">{word.buryat}</T>
+        <T>{word.russian}</T>
+        <AudioButton key={word.id} id={word.id} size="lg" slow />
+        <T v="caption" muted>Пробная запись. Повторите вслух в своём темпе, без оценки.</T>
+        <Row>
+          <View style={{ flex: 1 }}><Button kind="ghost" title="Назад" onPress={() => setClip((clip + ids.length - 1) % ids.length)} /></View>
+          <View style={{ flex: 1 }}><Button kind="secondary" title="Дальше" onPress={() => setClip((clip + 1) % ids.length)} /></View>
+        </Row>
+      </Card>}
       <Button kind="secondary" title={more ? 'Скрыть тренировки' : 'Другие тренировки'} onPress={() => toggle(!more)} />
       {more && <>
       <Button kind="ghost" title={alphabet ? 'Скрыть алфавит' : 'Алфавит и названия букв'} onPress={() => showAlphabet(!alphabet)} />

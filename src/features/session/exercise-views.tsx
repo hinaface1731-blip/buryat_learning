@@ -3,7 +3,8 @@ import { Image } from 'expo-image';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { AudioButton } from '@/audio/AudioButton';
+import { SynthesisLink } from '@/audio/SynthesisLink';
+import { AudioButton, hasSample } from '@/audio/AudioButton';
 import { playSfx } from '@/audio/sfx';
 import type { VowelRowId } from '@/content/schema';
 import { checkBuryat, checkRussian, normalizeAnswer } from '@/engine/check';
@@ -141,6 +142,10 @@ function PhraseIntro({ item, opening }: { item: StudyItem; opening: SceneOpening
       <T v="label" color={c.primary}>
         {OPENING_INVITE[opening.speaker]}
       </T>
+      <View>
+        <SynthesisLink id={item.id} phrase={item.buryat} />
+        {!hasSample(item.id) && <T v="caption" muted>Нажмите динамик у бурятского текста в Переводчике. Голос синтезирован.</T>}
+      </View>
       {USAGE[item.id] && <T>{USAGE[item.id]}</T>}
       {tip && (
         <T v="caption" muted>
@@ -170,6 +175,7 @@ export function IntroView({ ex }: { ex: Extract<Exercise, { type: 'intro' }> }) 
         <AudioButton id={item.id} autoPlay />
       </Row>
       <T v="heading">{item.kind === 'letter' ? `называется «${item.russian}»` : item.russian}</T>
+      {item.kind === 'word' && <SynthesisLink id={item.id} phrase={item.buryat} />}
       {extra.length > 0 && <T muted>также: {extra.join(', ')}</T>}
       {item.kind === 'word' && letterTip(item.buryat) && <T muted>{letterTip(item.buryat)}</T>}
       <T v="caption" muted>

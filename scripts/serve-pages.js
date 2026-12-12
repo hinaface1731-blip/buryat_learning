@@ -17,6 +17,8 @@ const TYPES = {
   '.png': 'image/png',
   '.webp': 'image/webp',
   '.ttf': 'font/ttf',
+  '.m4a': 'audio/mp4',
+  '.mp3': 'audio/mpeg',
   '.ico': 'image/x-icon',
 };
 

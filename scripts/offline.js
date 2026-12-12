@@ -4,7 +4,7 @@ const { createHash } = require('node:crypto');
 
 const files = readdirSync('dist', { recursive: true })
   .map(path => path.replaceAll('\\', '/'))
-  .filter(path => /\.(js|ttf|webp|png|mp3)$/.test(path) || path === 'index.html')
+  .filter(path => /\.(js|ttf|webp|png|mp3|m4a)$/.test(path) || path === 'index.html')
   .sort();
 const hash = createHash('sha256');
 for (const file of files) hash.update(file).update(readFileSync('dist/' + file));

@@ -3,7 +3,8 @@ import { useMemo, useState } from 'react';
 import { FlatList, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { AudioButton } from '@/audio/AudioButton';
+import { SynthesisLink } from '@/audio/SynthesisLink';
+import { AudioButton, hasSample } from '@/audio/AudioButton';
 import { getCourse } from '@/content/course';
 import { useAppStore } from '@/store/app-store';
 import type { Word } from '@/content/schema';
@@ -45,11 +46,11 @@ export default function DictionaryScreen() {
   const cards = useAppStore((s) => s.progress.cards);
   // Коллекции — главы курса со словами (кроме алфавита) и отдельно всё, у чего есть запись.
   const collections = useMemo<Collection[]>(() => {
-    const { content, hasAudio } = getCourse();
+    const { content } = getCourse();
     const units = content.course.units
       .filter((u) => !u.locked && u.lessons.some((l) => l.wordIds.length > 0))
       .map((u) => ({ id: u.id, title: u.title, ids: new Set(u.lessons.flatMap((l) => l.wordIds)) }));
-    return [{ id: 'audio', title: 'С записью', ids: new Set(content.words.filter((w) => !w.excluded && hasAudio(w.id)).map((w) => w.id)) }, ...units].filter(group => group.ids.size > 0);
+    return [{ id: 'audio', title: 'С записью', ids: new Set(content.words.filter((w) => !w.excluded && hasSample(w.id)).map((w) => w.id)) }, ...units].filter(group => group.ids.size > 0);
   }, []);
   const learned = (ids: Set<string>) => [...ids].filter((id) => (cards[id]?.reps ?? 0) >= LEARNED_REPS).length;
   const active = collections.find((x) => x.id === collection);
@@ -128,6 +129,7 @@ export default function DictionaryScreen() {
             );
           })}
         </ScrollView>
+        {active?.id === 'audio' && <T v="caption" muted>Пробные записи. Сверка произношения продолжается.</T>}
         <Row style={{ flexWrap: 'wrap' }}>
           <Pressable accessibilityRole="checkbox" accessibilityState={{ checked: learnedOnly }} onPress={() => setLearnedOnly(!learnedOnly)} style={[styles.chip, { borderColor: learnedOnly ? c.primary : c.border, backgroundColor: c.surface, minHeight: 44, justifyContent: 'center' }]}>
             <T v="label">{learnedOnly ? '✓ ' : ''}Только освоенные</T>
@@ -157,6 +159,7 @@ export default function DictionaryScreen() {
               <T v="caption" muted>
                 {source(word)}
               </T>
+              <SynthesisLink id={word.id} phrase={word.buryat} />
               <Row gap={space.xs} style={{ flexWrap: 'wrap' }}>
                 <UnverifiedBadge verified={word.verified} />
                 {showUnverified && word.possible_typo && !word.verified && <UnverifiedBadge verified={false} label="возможна опечатка в книге" />}

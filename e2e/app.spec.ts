@@ -206,3 +206,16 @@ test('legacy cultural stops without beta chapters remain readable', async ({ pag
     await expect(page.getByText('К урокам')).toBeVisible();
   }
 });
+
+test('audio samples and external synthesis stay separate from grading', async ({ page }) => {
+  await page.goto('practice');
+  await expect(page.getByText('Баярлаа!', { exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Прослушать медленно' })).toBeVisible();
+  await page.getByRole('button', { name: 'Дальше', exact: true }).click();
+  await expect(page.getByText('Уулзатараа баяртай!', { exact: true })).toBeVisible();
+  await page.goto('lesson/route-l1');
+  const link = page.getByRole('link', { name: /Послушать в Яндексе/ });
+  await expect(link).toHaveAttribute('href', 'https://translate.yandex.ru/?source_lang=bua&target_lang=ru&text=' + encodeURIComponent('Сайн байна!'));
+  await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+  await expect(page.getByRole('button', { name: 'Прослушать', exact: true })).toHaveCount(0);
+});

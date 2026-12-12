@@ -52,7 +52,7 @@ export default function PathScreen() {
       <Button title={review ? 'Повторить сейчас' : resume ? 'Продолжить урок' : !current ? 'Открыть повторение' : count ? 'Следующий урок' : 'Начать'} onPress={() => review ? router.push('/review-session') : current ? open(current.id) : router.push('/practice')} />
     </Card>
     {stale && <T muted>Задания обновились. Этот урок начнётся заново, пройденные уроки и баллы сохранены.</T>}
-    <T v="caption" muted>Тексты ждут редакторской сверки. Пока учимся без озвучки.</T>
+    <T v="caption" muted>Тексты и озвучка проходят сверку. Записи есть у части слов. Найдите их в словаре по фильтру «С записью».</T>
     <T v="heading">Главы</T>
     <T v="caption" muted>Открываются по порядку. Знак ↻ означает, что урок можно пройти ещё раз.</T>
     {units.map((u, i) => {
