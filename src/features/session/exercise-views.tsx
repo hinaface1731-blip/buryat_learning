@@ -1,10 +1,12 @@
 import { RecordingPresets, requestRecordingPermissionsAsync, setAudioModeAsync, useAudioPlayer, useAudioRecorder, useAudioRecorderState } from 'expo-audio';
 import { Image } from 'expo-image';
 import { useMemo, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
 
+import { Baikal } from '@/ui/Baikal';
+import { Phrase } from '@/ui/Phrase';
 import { SynthesisLink } from '@/audio/SynthesisLink';
-import { AudioButton, hasSample } from '@/audio/AudioButton';
+import { AudioButton } from '@/audio/AudioButton';
 import { playSfx } from '@/audio/sfx';
 import type { VowelRowId } from '@/content/schema';
 import { checkBuryat, checkRussian, normalizeAnswer } from '@/engine/check';
@@ -21,6 +23,7 @@ import { optionIndex, useWebKeys } from '@/ui/useWebKeys';
 
 export type Feedback = { result: Outcome['result']; correctAnswer?: string; /** Конкретная причина ошибки. */ detail?: string };
 export type ViewProps<K extends Exercise['type']> = {
+  onHelp?: () => void;
   ex: Extract<Exercise, { type: K }>;
   answered: boolean;
   onResult: (o: Outcome, f: Feedback) => void;
@@ -69,7 +72,7 @@ export function PictureChoiceView({ ex, answered, onResult }: ViewProps<'picture
   return (
     <View style={{ gap: space.lg }}>
       <T muted>Как это по-бурятски?</T>
-      <Image source={ART[ex.image]} style={styles.picture} contentFit="contain" loading="eager" accessible={false} />
+      <Image source={ART[ex.image]} style={styles.picture} contentFit="contain" loading="eager" accessibilityLabel={ex.item.russian} accessible />
       <UnverifiedBadge verified={ex.item.verified} />
       <View style={{ gap: space.sm }}>
         {ex.options.map((o) => (
@@ -119,40 +122,26 @@ const OPENING_INVITE: Record<SceneOpening['speaker'], string> = {
 function PhraseIntro({ item, opening }: { item: StudyItem; opening: SceneOpening }) {
   const { c } = useTheme();
   const tip = letterTip(item.buryat);
+  const { width, fontScale } = useWindowDimensions();
+  const wide = width >= 820 && fontScale < 1.4;
   return (
-    <View style={{ gap: space.md }}>
-      {opening.art && <Image source={ART[opening.art]} style={styles.sceneArt} contentFit="cover" loading="eager" accessible={false} />}
-      {opening.scene && <T muted>{opening.scene}</T>}
-      <Row gap={space.sm} style={{ alignItems: 'flex-end' }}>
-        <Appear kind="pop">
-          <CharacterFigure id={opening.speaker} height={opening.art ? 130 : 190} />
-        </Appear>
-        <Appear delay={120} style={{ flex: 1 }}>
-          <View style={[styles.speech, { backgroundColor: c.surface, borderColor: c.border }]}>
-            <Row gap={space.sm} style={{ flexWrap: 'wrap' }}>
-              <T v="buryat" selectable style={{ flexShrink: 1 }}>
-                {item.buryat}
-              </T>
-              <AudioButton id={item.id} autoPlay />
-            </Row>
-            <T muted>{item.russian}</T>
-          </View>
-        </Appear>
-      </Row>
-      <T v="label" color={c.primary}>
-        {OPENING_INVITE[opening.speaker]}
-      </T>
-      <View>
-        <SynthesisLink id={item.id} phrase={item.buryat} />
-        {!hasSample(item.id) && <T v="caption" muted>Нажмите динамик у бурятского текста в Переводчике. Голос синтезирован.</T>}
+    <View style={{ flexDirection: wide ? 'row' : 'column', gap: wide ? 44 : 15, alignItems: wide ? 'center' : 'stretch' }}>
+      <View style={wide && { flex: 1 }}>
+        <Baikal><Phrase item={item} bubble /></Baikal>
       </View>
-      {USAGE[item.id] && <T>{USAGE[item.id]}</T>}
-      {tip && (
-        <T v="caption" muted>
-          {tip}
-        </T>
-      )}
-      <UnverifiedBadge verified={item.verified} />
+      <View style={{ ...(wide && { flex: 1 }), gap: space.sm }}>
+        <T v="caption" color={c.hint}>Нажмите на слово, чтобы открыть перевод</T>
+        <Row>
+          <T v="title" style={{ flex: 1 }}>{item.russian}</T>
+          <AudioButton id={item.id} autoPlay />
+        </Row>
+        {opening.scene && <T muted>{opening.scene}</T>}
+        <T v="label" color={c.primary}>{OPENING_INVITE[opening.speaker]}</T>
+        {USAGE[item.id] && <T>{USAGE[item.id]}</T>}
+        {tip && <T v="caption" muted>{tip}</T>}
+        <SynthesisLink id={item.id} phrase={item.buryat} />
+        <UnverifiedBadge verified={item.verified} />
+      </View>
     </View>
   );
 }
@@ -167,11 +156,9 @@ export function IntroView({ ex }: { ex: Extract<Exercise, { type: 'intro' }> }) 
       <T v="caption" muted>
         {item.kind === 'letter' ? 'Новая буква' : 'Новое слово'}
       </T>
-      {item.kind === 'word' && item.word.image && <Image source={ART[item.word.image]} style={styles.picture} contentFit="contain" loading="eager" accessible={false} />}
+      {item.kind === 'word' && item.word.image && <Image source={ART[item.word.image]} style={styles.picture} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />}
       <Row gap={space.lg}>
-        <T v="buryatLarge" selectable>
-          {item.buryat}
-        </T>
+        <View style={{ flexShrink: 1 }}><Phrase item={item} /></View>
         <AudioButton id={item.id} autoPlay />
       </Row>
       <T v="heading">{item.kind === 'letter' ? `называется «${item.russian}»` : item.russian}</T>
@@ -186,7 +173,10 @@ export function IntroView({ ex }: { ex: Extract<Exercise, { type: 'intro' }> }) 
   );
 }
 
-export function MultipleChoiceView({ ex, answered, onResult }: ViewProps<'multiple_choice'>) {
+export function MultipleChoiceView({ ex, answered, onResult, onHelp }: ViewProps<'multiple_choice'>) {
+  const { width, height, fontScale } = useWindowDimensions();
+  const { c } = useTheme();
+  const wide = width >= 820 && fontScale < 1.4;
   const [picked, setPicked] = useState<string | null>(null);
   const buryatOptions = ex.direction === 'ru-bur';
   const isPhrase = ex.item.kind === 'word' && ex.item.word.tags.includes('phrase');
@@ -213,21 +203,25 @@ export function MultipleChoiceView({ ex, answered, onResult }: ViewProps<'multip
     if (o === ex.answer) return 'correct';
     return o === picked ? 'wrong' : 'dim';
   };
+  const prompt = buryatOptions
+    ? <T v="heading" color="#193650" style={{ textAlign: 'center', paddingVertical: 5 }}>{ex.prompt}</T>
+    : <Phrase key={ex.key} item={ex.item} bubble onHelp={answered ? undefined : onHelp} />;
   return (
-    <View style={{ gap: space.lg }}>
-      <T muted>{question}</T>
-      <Row gap={space.md}>
-        {isPhrase && <CharacterFace id={buryatOptions ? 'bair' : 'seseg'} size={48} />}
-        <T v={buryatOptions || isPhrase ? 'heading' : 'buryatLarge'} style={{ flexShrink: 1, ...(isPhrase && !buryatOptions ? { fontSize: 24, lineHeight: 31 } : null) }}>
-          {ex.prompt}
-        </T>
-        {!buryatOptions && <AudioButton id={ex.item.id} />}
-      </Row>
-      <UnverifiedBadge verified={ex.item.verified} />
-      <View style={{ gap: space.sm }}>
+    <View style={{ flexDirection: wide ? 'row' : 'column', gap: wide ? 44 : 14, alignItems: wide ? 'center' : 'stretch' }}>
+      <View style={wide && { flex: 1 }}>
+        {wide || (height >= 700 && ex.options.length <= 4) ? <Baikal compact>{prompt}</Baikal> :
+          <View style={{ padding: 8, alignItems:'center', backgroundColor:'#FFFFFF', borderRadius:18, borderWidth:2, borderColor:c.border }}>{prompt}</View>}
+      </View>
+      <View style={{ ...(wide && { flex: 1 }), gap: 12 }}>
+        <Row>
+          <T v={wide ? 'title' : 'heading'} style={{flex:1}}>{question}</T>
+          {!buryatOptions && <AudioButton id={ex.item.id} />}
+        </Row>
+        <UnverifiedBadge verified={ex.item.verified} />
         {ex.options.map((o) => (
           <OptionButton key={o} label={o} buryat={buryatOptions} state={state(o)} onPress={() => pick(o)} disabled={answered} />
         ))}
+        {!buryatOptions && !answered && <T v="caption" color={c.hint}>Нажмите на слово для подсказки</T>}
       </View>
     </View>
   );
@@ -572,12 +566,16 @@ export function BuildSentenceView({ ex, answered, onResult }: ViewProps<'build_s
       <UnverifiedBadge verified={ex.sentence.verified} />
       <View style={styles.wrap}>
         {chosen.map((i) => (
-          <OptionButton key={`c${i}`} label={ex.tokens[i]} buryat state="selected" disabled={answered} onPress={() => setChosen(chosen.filter((x) => x !== i))} />
+          <Appear key={`c${i}`} kind="pop">
+            <OptionButton label={ex.tokens[i]} buryat state="selected" disabled={answered} onPress={() => setChosen(chosen.filter((x) => x !== i))} />
+          </Appear>
         ))}
       </View>
       <View style={styles.wrap}>
         {ex.tokens.map((t, i) =>
-          chosen.includes(i) ? null : <OptionButton key={`t${i}`} label={t} buryat disabled={answered} onPress={() => pickTile(i)} />,
+          <View key={`t${i}`} style={{ opacity: chosen.includes(i) ? 0.3 : 1 }}>
+            <OptionButton label={t} buryat disabled={answered || chosen.includes(i)} onPress={() => pickTile(i)} />
+          </View>,
         )}
       </View>
       {!answered && <Button title="Проверить" onPress={submit} disabled={chosen.length !== ex.tokens.length} />}
@@ -630,7 +628,7 @@ export function DialogueView({ ex, answered, onResult }: ViewProps<'dialogue'>) 
       {/* В начале сцены — иллюстрация, дальше место нужно репликам. */}
       {shown.length <= 1 &&
         (ex.art ? (
-          <Image source={ART[ex.art]} style={styles.sceneArt} contentFit="cover" loading="eager" accessible={false} />
+          <Image source={ART[ex.art]} style={styles.sceneArt} contentFit="cover" loading="eager" accessibilityLabel="" accessible={false} />
         ) : (
           <Row style={{ justifyContent: 'center' }} gap={space.xl}>
             <CharacterFigure id="seseg" />
@@ -644,9 +642,7 @@ export function DialogueView({ ex, answered, onResult }: ViewProps<'dialogue'>) 
             <Appear key={i} style={[styles.bubbleRow, { justifyContent: partner ? 'flex-start' : 'flex-end' }]}>
               {partner && <CharacterFace id="seseg" />}
               <View style={[styles.bubble, { backgroundColor: partner ? c.surface : c.surfaceAlt, borderColor: c.border }]}>
-                <T v="label" style={{ fontSize: 18, lineHeight: 24 }}>
-                  {line.item.buryat}
-                </T>
+                <Phrase item={line.item} />
                 <T v="caption" muted>
                   {line.item.russian}
                 </T>

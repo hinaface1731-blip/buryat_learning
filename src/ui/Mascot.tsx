@@ -18,5 +18,5 @@ const SOURCES: Record<MascotMood, number> = {
 
 /** Украшение: текст рядом уже передаёт смысл, поэтому скрыто от VoiceOver. */
 export function Mascot({ mood, size = 96 }: { mood: MascotMood; size?: number }) {
-  return <Image source={SOURCES[mood]} style={{ width: size, height: size }} contentFit="contain" loading="eager" accessible={false} />;
+  return <Image source={SOURCES[mood]} style={{ width: size, height: size }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />;
 }

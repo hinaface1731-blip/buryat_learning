@@ -8,6 +8,7 @@ export type LastResult = {
   lessonId?: string;
   title: string;
   accuracy: number;
+  first?: { correct: number; answered: number; assisted: number; recovered: number };
   xp: number;
   /** id единиц с ошибками — уйдут в «Повторение». */
   mistakes: string[];

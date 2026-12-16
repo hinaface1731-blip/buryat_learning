@@ -3,7 +3,7 @@ import { useColorScheme } from 'react-native';
 import { useAppStore } from '@/store/app-store';
 
 // Палитра «степь и Байкал»: светлый ковыль, глубокая байкальская синева, охра степи.
-// Спокойная, без детской яркости.
+// Смысловые цвета общие для курса, словаря и практики.
 
 export type Palette = {
   bg: string;
@@ -21,53 +21,56 @@ export type Palette = {
   errorBg: string;
   warning: string;
   warningBg: string;
+  hint: string;
+  hintBg: string;
+  edge: string;
 };
 
 export const light: Palette = {
-  bg: '#F5F1E8',
-  surface: '#FFFDF8',
-  surfaceAlt: '#ECE6D8',
-  text: '#1C2830',
-  textMuted: '#5B6670',
-  border: '#DDD5C4',
-  primary: '#1E6A86',
+  bg: '#F8FBFD', hint: '#7435BE', hintBg: '#F2E9FF', edge: '#005E63',
+  surface: '#FFFFFF',
+  surfaceAlt: '#EAF3F7',
+  text: '#193650',
+  textMuted: '#516B80',
+  border: '#DCE7ED',
+  primary: '#00797D',
   onPrimary: '#FFFFFF',
-  accent: '#865715',
+  accent: '#915600',
   success: '#25683F',
   successBg: '#E3F0E6',
-  error: '#B0463A',
+  error: '#AD3C2E',
   errorBg: '#F6E3E0',
-  warning: '#9A6A14',
+  warning: '#855111',
   warningBg: '#F7EBD5',
 };
 
 export const dark: Palette = {
-  bg: '#0E181E',
-  surface: '#16232B',
-  surfaceAlt: '#1E2E38',
-  text: '#E8E4DA',
-  textMuted: '#9AA6AE',
-  border: '#2A3B46',
-  primary: '#5AA9C8',
+  bg: '#0D1D2B', hint: '#D5B4FF', hintBg: '#362454', edge: '#268C89',
+  surface: '#152B3D',
+  surfaceAlt: '#1D394D',
+  text: '#F2F9FF',
+  textMuted: '#B0C7DB',
+  border: '#34526A',
+  primary: '#58DBCF',
   onPrimary: '#0E181E',
   accent: '#D9A04A',
   success: '#62B47E',
   successBg: '#17301F',
-  error: '#E07A6C',
+  error: '#FF978A',
   errorBg: '#3A1F1C',
   warning: '#D9A04A',
   warningBg: '#33291A',
 };
 
 export const fonts = {
-  regular: 'NotoSans_400Regular',
-  medium: 'NotoSans_500Medium',
-  semibold: 'NotoSans_600SemiBold',
-  bold: 'NotoSans_700Bold',
+  regular: 'Nunito600',
+  medium: 'Nunito750',
+  semibold: 'Nunito850',
+  bold: 'Nunito950',
 } as const;
 
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
-export const radius = { sm: 8, md: 12, lg: 16 } as const;
+export const radius = { sm: 11, md: 16, lg: 23 } as const;
 
 export function useTheme(): { c: Palette; scheme: 'light' | 'dark' } {
   const system = useColorScheme();

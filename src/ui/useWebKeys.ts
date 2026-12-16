@@ -17,6 +17,7 @@ export function useWebKeys(handler: (key: string) => void, enabled = true): void
       const target = e.target as HTMLElement | null;
       const typing = target?.tagName === 'INPUT' || target?.tagName === 'TEXTAREA';
       if (typing && e.key !== 'Enter') return;
+      if (e.key === 'Enter' && target?.closest('button:not(:disabled),a,[role="button"]:not([aria-disabled="true"])')) return;
       ref.current(e.key);
     };
     window.addEventListener('keydown', onKey);

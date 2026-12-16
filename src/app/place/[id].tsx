@@ -42,7 +42,7 @@ export default function PlaceScreen() {
       <Row style={{ justifyContent: 'space-between' }}>
         <Button kind="ghost" title="← Маршрут" onPress={back} />
       </Row>
-      {ART[place.art] && <Image source={ART[place.art]} style={styles.art} contentFit="cover" loading="eager" accessible={false} />}
+      {ART[place.art] && <Image source={ART[place.art]} style={styles.art} contentFit="cover" loading="eager" accessibilityLabel="" accessible={false} />}
       <View style={{ gap: 2 }}>
         <T v="title">{place.title}</T>
         <Row gap={space.sm} style={{ alignItems: 'center' }}>

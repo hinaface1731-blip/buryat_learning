@@ -81,7 +81,7 @@ export function ConversationView({ ex, answered, onResult }: ViewProps<'conversa
     <View style={{ gap: space.md }}>
       <T v="heading">{conv.title}</T>
       <T muted>{conv.scene}</T>
-      {bubbles.length <= 1 && conv.art && ART[conv.art] && <Image source={ART[conv.art]} style={styles.art} contentFit="cover" loading="eager" accessible={false} />}
+      {bubbles.length <= 1 && conv.art && ART[conv.art] && <Image source={ART[conv.art]} style={styles.art} contentFit="cover" loading="eager" accessibilityLabel="" accessible={false} />}
       <View style={{ gap: space.sm }}>
         {bubbles.map((b, i) => {
           const seseg = b.who === 'seseg';

@@ -22,7 +22,8 @@ function build(section: string, dialogueId?: string, selection: { collection?: s
   const opts = { hasAudio, hasSample, cards: useAppStore.getState().progress.cards, seed: Date.now() >>> 0 };
   switch (section) {
     case 'words':
-      return buildWords(content, pools, opts, selection);
+      return buildWords(content, pools, opts, { ...selection,
+        bookmarks: useAppStore.getState().settings.bookmarks?.[useAppStore.getState().owner ?? 'guest'] });
     case 'listening':
       return buildListening(pools, opts);
     case 'speaking':

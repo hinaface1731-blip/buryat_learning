@@ -11,7 +11,7 @@ export function SynthesisLink({ id, phrase }: { id: string; phrase: string }) {
   const [failed, setFailed] = useState(false);
   if (hasSample(id)) return null;
   const url = 'https://translate.yandex.ru/?source_lang=bua&target_lang=ru&text=' + encodeURIComponent(phrase);
-  const label = 'Послушать в Яндексе ↗';
+  const label = 'Послушать в Яндексе · синтез речи ↗';
   const title = <T v="label" color={c.primary}>{label}</T>;
   return (
     <View style={{ minHeight: 44, justifyContent: 'center' }}>

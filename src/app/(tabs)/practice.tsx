@@ -1,3 +1,4 @@
+import { Baikal } from '@/ui/Baikal';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter, type Href } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
@@ -50,6 +51,7 @@ export default function PracticeTab() {
   return (
     <Screen scroll>
       <T v="title">Повторение</T>
+      <Baikal compact />
       <Card style={{gap: space.md}}>
         <T v="heading">{due ? words(due) : total ? 'На сегодня всё' : 'Карточек пока нет'}</T>
         <T muted>{due ? 'Вспомните перевод до того, как откроете ответ.' : upcoming ? 'Следующее повторение — ' + upcoming.due : 'После урока слова появятся здесь, когда придёт время их повторить.'}</T>

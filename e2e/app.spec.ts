@@ -160,7 +160,7 @@ test('old progress, stale draft, dark theme, export and import', async ({ page }
     'buryat-mvp/sessions': JSON.stringify({ version: 1, state: { saved: { 'route-l2': { stamp: 'old', session: {}, savedAt: 1 } } } }),
   });
   await page.goto('./');
-  await expect(page.getByText('Спроси о новостях', { exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Спроси о новостях', exact: true })).toBeVisible();
   await expect(page.getByText(/Задания обновились/)).toBeVisible();
   await page.goto('lesson/t-eda-l1');
   await expect(page.getByRole('button', { name: 'Закрыть урок' })).toBeVisible();
@@ -218,4 +218,23 @@ test('audio samples and external synthesis stay separate from grading', async ({
   await expect(link).toHaveAttribute('href', 'https://translate.yandex.ru/?source_lang=bua&target_lang=ru&text=' + encodeURIComponent('Сайн байна!'));
   await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
   await expect(page.getByRole('button', { name: 'Прослушать', exact: true })).toHaveCount(0);
+});
+
+test('a learner can bookmark a contextual hint and retain it across reloads', async ({ page }) => {
+  await page.goto('./');
+  const tap = (name: string) => page.getByRole('button', { name, exact: true }).first().click();
+  await tap('Поздоровайся');
+  await tap('Дальше');
+  await tap('Сайн · показать перевод');
+  await expect(page.getByText('Вся фраза · Здравствуйте!')).toBeVisible();
+  await tap('В закладки · Сайн байна!');
+  await page.reload();
+  await tap('Продолжить');
+  await tap('Здравствуйте!');
+  await expect(page.getByText('Верно с подсказкой')).toBeVisible();
+  await page.goto('dictionary');
+  await page.getByRole('button', { name: /^Закладки/ }).click();
+  await expect(page.getByRole('button', { name: 'Убрать из закладок · Сайн байна!' })).toBeVisible();
+  await tap('Тренировать · 1 слово');
+  await expect(page.getByRole('button', { name: 'Закрыть урок' })).toBeVisible();
 });

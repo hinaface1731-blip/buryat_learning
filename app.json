@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Бурятский",
+    "name": "Сайн!",
     "slug": "buryat-duolingo",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,7 +9,7 @@
     "userInterfaceStyle": "automatic",
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#009CD2",
+        "backgroundColor": "#F8FBFD",
         "foregroundImage": "./assets/images/android-icon-foreground.png"
       },
       "predictiveBackGestureEnabled": false
@@ -23,7 +23,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#009CD2",
+          "backgroundColor": "#F8FBFD",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200
         }

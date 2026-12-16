@@ -68,7 +68,7 @@ export function EventBanner({ today }: { today: string }) {
   return (
     <Card style={{ borderColor: c.accent, borderWidth: 1.5 }}>
       <Row gap={space.md}>
-        <Image source={ART[event.badge]} style={{ width: 56, height: 56 }} contentFit="contain" loading="eager" accessible={false} />
+        <Image source={ART[event.badge]} style={{ width: 56, height: 56 }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />
         <View style={{ flex: 1, gap: 2 }}>
           <T v="caption" color={c.accent}>
             Событие · ещё {days(daysLeft)}

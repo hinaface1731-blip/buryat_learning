@@ -69,6 +69,7 @@ export default function ProfileScreen() {
 
   return (
     <Screen scroll>
+      <T v="title">Профиль</T>
       <View style={{ alignItems: 'center', gap: space.sm }}>
         <Pressable accessibilityRole="button" accessibilityLabel={`Аватар: ${avatarLabel(settings.avatar)}. Изменить`} accessibilityState={{ expanded: picking }} onPress={() => setPicking(!picking)}>
           <Avatar id={settings.avatar} size={112} />
@@ -114,10 +115,10 @@ export default function ProfileScreen() {
       <View style={styles.statGrid}>
         {stats.map((s) => (
           <Card key={s.label} style={styles.stat}>
-            <Image source={ART[s.art]} style={{ width: 36, height: 36 }} contentFit="contain" loading="eager" accessible={false} />
+            <Image source={ART[s.art]} style={{ width: 36, height: 36 }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />
             <View style={{ flex: 1 }}>
               <T v="heading">{s.value}</T>
-              <T v="caption" muted numberOfLines={1}>
+              <T v="caption" muted>
                 {s.label}
               </T>
             </View>
@@ -175,6 +176,7 @@ export default function ProfileScreen() {
       )}
 
       <Card>
+        <SettingSwitch label="Уменьшить движение" hint="Оставить только статичные подсказки и отметки ответа. Также учитывается настройка устройства." value={!!settings.reduceMotion} onChange={(v) => update({ reduceMotion: v })} />
         <SettingSwitch label="Звуки" hint="Верный и неверный ответ, конец урока, награды." value={settings.sound} onChange={(v) => update({ sound: v })} />
         <SettingSwitch label="Сердечки" hint="5 в день; ошибка в уроке отнимает одно. Повторение без ограничений." value={settings.heartsEnabled} onChange={(v) => update({ heartsEnabled: v })} />
         <SettingSwitch
@@ -229,7 +231,7 @@ function AchievementTile({ achievement: a }: { achievement: Achievement }) {
   return (
     <View style={styles.achievement} accessible accessibilityLabel={`${a.title}. ${a.unlocked ? 'Получено' : `${a.hint}. ${a.value} из ${a.target}`}`}>
       <View style={{ opacity: a.unlocked ? 1 : 0.28 }}>
-        <Image source={ART[a.art]} style={{ width: 64, height: 64 }} contentFit="contain" loading="eager" accessible={false} />
+        <Image source={ART[a.art]} style={{ width: 64, height: 64 }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />
       </View>
       <T v="caption" color={a.unlocked ? c.text : c.textMuted} style={{ textAlign: 'center', fontFamily: fonts.medium }} numberOfLines={2}>
         {a.title}
@@ -267,7 +269,7 @@ const styles = StyleSheet.create({
   avatarGrid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: space.md, paddingVertical: space.sm },
   nameInput: { alignSelf: 'stretch', textAlign: 'center', fontFamily: fonts.bold, fontSize: 22, paddingVertical: space.sm, borderBottomWidth: StyleSheet.hairlineWidth },
   statGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  stat: { flexBasis: '47%', flexGrow: 1, flexDirection: 'row', alignItems: 'center', padding: space.md },
+  stat: { flexBasis: '47%', flexGrow: 1, flexDirection: 'row', alignItems: 'center', padding: space.sm },
   achievementGrid: { flexDirection: 'row', flexWrap: 'wrap', rowGap: space.lg },
   achievement: { width: '33.33%', alignItems: 'center', gap: space.xs, paddingHorizontal: space.xs },
 });

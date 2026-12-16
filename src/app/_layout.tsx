@@ -1,4 +1,4 @@
-// Cyrillic and Latin subsets, regenerated with scripts/subset-fonts.py.
+// Cyrillic and Latin subsets, regenerated with Nunito, SIL OFL in assets/fonts.
 import { FontDisplay, useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 
@@ -21,20 +21,20 @@ initReminders();
 
 const swap = (uri: number) => ({ uri, display: FontDisplay.SWAP });
 const FONTS = {
-  NotoSans_400Regular: swap(require('../../assets/fonts/NotoSans_400Regular.ttf')),
-  NotoSans_500Medium: swap(require('../../assets/fonts/NotoSans_500Medium.ttf')),
-  NotoSans_600SemiBold: swap(require('../../assets/fonts/NotoSans_600SemiBold.ttf')),
-  NotoSans_700Bold: swap(require('../../assets/fonts/NotoSans_700Bold.ttf')),
+  Nunito600: swap(require('../../assets/fonts/Nunito600.ttf')),
+  Nunito750: swap(require('../../assets/fonts/Nunito750.ttf')),
+  Nunito850: swap(require('../../assets/fonts/Nunito850.ttf')),
+  Nunito950: swap(require('../../assets/fonts/Nunito950.ttf')),
 };
 
 export default function RootLayout() {
-  // Noto Sans корректно рисует Ү ү Ө ө Һ һ на всех платформах.
+  // Nunito корректно рисует Ү ү Ө ө Һ һ на всех платформах.
   const [fontsLoaded, fontError] = useFonts(FONTS);
   const hydrated = useHydrated();
   const phases = useStorageHealth((s) => s.phases);
   const failed = phases.progress === 'error' || phases.sessions === 'error';
   const { c, scheme } = useTheme();
-  // В вебе не ждём шрифты: сначала текст запасным шрифтом, Noto Sans подменит его после загрузки.
+  // В вебе не ждём шрифты: сначала текст запасным шрифтом, Nunito подменит его после загрузки.
   const ready = hydrated && (Platform.OS === 'web' || fontsLoaded || !!fontError);
 
   useEffect(() => {
@@ -79,5 +79,5 @@ export default function RootLayout() {
 
 const styles = StyleSheet.create({
   frame: { flex: 1, alignItems: 'center' },
-  column: { flex: 1, width: '100%', maxWidth: 640 },
+  column: { flex: 1, width: '100%', maxWidth: 1100 },
 });

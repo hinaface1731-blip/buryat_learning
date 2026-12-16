@@ -3,6 +3,7 @@ import { useAppStore } from '@/store/app-store';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 
 import { findLesson, getCourse } from '@/content/course';
+import { rehearseScene } from '@/engine/rehearsal';
 import { buildLesson } from '@/engine/lesson';
 import { SessionGate } from '@/features/session/SessionGate';
 import { Button, Screen, T } from '@/ui/components';
@@ -29,7 +30,15 @@ export default function LessonScreen() {
   const build = () => {
     const { content, pools, hasAudio } = getCourse();
     // Новый seed на каждое открытие: при повторном прохождении порядок другой.
-    return buildLesson(found.lesson.id, content, pools, { hasAudio, seed: Date.now() >>> 0 });
+    const queue = buildLesson(found.lesson.id, content, pools, { hasAudio, seed: Date.now() >>> 0 });
+    const familiar = new Set<string>();
+    for (const previous of path.lessons) {
+      if (previous.id === id) break;
+      for (const item of pools.lessonItems.get(previous.id) ?? []) familiar.add(item.id);
+      const dialogue = previous.dialogueId && content.dialogueById.get(previous.dialogueId);
+      if (dialogue) for (const line of dialogue.lines) familiar.add(line.wordId);
+    }
+    return rehearseScene(queue, familiar);
   };
   return <SessionGate key={id} sessionKey={found.lesson.id} kind="lesson" lessonId={found.lesson.id} title={`${found.unit.title} · ${found.lesson.title}`} skill={found.lesson.skill} build={build} />;
 }

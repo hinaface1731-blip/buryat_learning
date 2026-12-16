@@ -28,7 +28,7 @@ export const POSES = {
 export type PoseId = keyof typeof POSES;
 
 export function CharacterPose({ pose, height = 150 }: { pose: PoseId; height?: number }) {
-  return <Image source={POSES[pose]} style={{ width: height * 0.62, height }} contentFit="contain" loading="eager" accessible={false} />;
+  return <Image source={POSES[pose]} style={{ width: height * 0.62, height }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />;
 }
 
 /** Лицо в кружке рядом с репликой. */
@@ -36,12 +36,12 @@ export function CharacterFace({ id, size = 40 }: { id: CharacterId; size?: numbe
   const { c } = useTheme();
   return (
     <View style={{ width: size, height: size, borderRadius: size / 2, overflow: 'hidden', backgroundColor: c.surfaceAlt }}>
-      <Image source={FACES[id]} style={{ width: size, height: size }} contentFit="cover" loading="eager" accessible={false} />
+      <Image source={FACES[id]} style={{ width: size, height: size }} contentFit="cover" loading="eager" accessibilityLabel="" accessible={false} />
     </View>
   );
 }
 
 /** Герой в полный рост: начало сцены. */
 export function CharacterFigure({ id, height = 150 }: { id: CharacterId; height?: number }) {
-  return <Image source={FIGURES[id]} style={{ width: height * 0.62, height }} contentFit="contain" loading="eager" accessible={false} />;
+  return <Image source={FIGURES[id]} style={{ width: height * 0.62, height }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />;
 }

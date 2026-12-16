@@ -123,14 +123,15 @@ export function buildEvent(wordIds: string[], content: Content, pools: Pools, op
 }
 
 /** Тренировка словаря учитывает подборку, поиск и фильтр освоенных слов. */
-export function buildWords(content: Content, pools: Pools, opts: PracticeOptions, selection: { collection?: string; query?: string; learnedOnly?: boolean } = {}): Exercise[] {
+export function buildWords(content: Content, pools: Pools, opts: PracticeOptions, selection: { bookmarks?: readonly string[]; collection?: string; query?: string; learnedOnly?: boolean } = {}): Exercise[] {
   const q = normalizeAnswer(selection.query ?? '');
   const dq = degrade(q);
   const unit = content.course.units.find((u) => u.id === selection.collection && !u.locked);
-  if (selection.collection && selection.collection !== 'audio' && !unit) return [];
+  if (selection.collection && selection.collection !== 'audio' && selection.collection !== 'bookmarks' && !unit) return [];
   const ids = unit ? new Set(unit.lessons.flatMap((l) => l.wordIds)) : null;
   const candidates = content.words.filter((w) => {
     if (w.excluded || !pools.itemById.has(w.id)) return false;
+    if (selection.collection === 'bookmarks' && !selection.bookmarks?.includes(w.id)) return false;
     if (ids && !ids.has(w.id)) return false;
     if (selection.collection === 'audio' && !(opts.hasSample ?? opts.hasAudio)(w.id)) return false;
     if (selection.learnedOnly && (opts.cards[w.id]?.reps ?? 0) < 2) return false;

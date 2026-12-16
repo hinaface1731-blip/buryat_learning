@@ -1,3 +1,4 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { useAudioPlayer } from 'expo-audio';
 import { useEffect } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
@@ -41,7 +42,7 @@ function AudioButtonInner({ source, size, autoPlay, slow }: { source: number; si
       accessibilityLabel="Прослушать"
       onPress={() => play()}
       style={({ pressed }) => [styles.btn, { width: dim, height: dim, backgroundColor: c.primary, opacity: pressed ? 0.8 : 1 }]}>
-      <Text style={{ color: c.onPrimary, fontFamily: fonts.bold, fontSize: size === 'lg' ? 28 : 18 }}>▶</Text>
+      <Ionicons name="volume-high" size={size === 'lg' ? 31 : 21} color={c.onPrimary} />
     </Pressable>
   );
   if (!slow) return main;

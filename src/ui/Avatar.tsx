@@ -25,7 +25,7 @@ export function Avatar({ id, size = 96, selected }: { id: string; size?: number;
   const inset = avatar.fit === 'contain' ? size * 0.1 : 0;
   return (
     <View style={{ width: size, height: size, borderRadius: size / 2, overflow: 'hidden', backgroundColor: c.surfaceAlt, borderWidth: selected ? 3 : 0, borderColor: c.primary, alignItems: 'center', justifyContent: 'center' }}>
-      <Image source={avatar.source} style={{ width: size - inset * 2, height: size - inset * 2 }} contentFit={avatar.fit} loading="eager" accessible={false} />
+      <Image source={avatar.source} style={{ width: size - inset * 2, height: size - inset * 2 }} contentFit={avatar.fit} loading="eager" accessibilityLabel="" accessible={false} />
     </View>
   );
 }

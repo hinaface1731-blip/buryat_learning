@@ -12,9 +12,9 @@ import type { LastResult } from '@/store/last-result';
 import { useLastResult } from '@/store/last-result';
 import { MASTERY_THRESHOLD } from '@/store/logic';
 import { ART } from '@/ui/art';
-import { Button, Card, Row, Screen, T } from '@/ui/components';
+import { Button, Card, ProgressBar, Row, Screen, T } from '@/ui/components';
 import { Mascot } from '@/ui/Mascot';
-import { Appear } from '@/ui/motion';
+import { Appear, Celebration } from '@/ui/motion';
 import { space, useTheme } from '@/ui/theme';
 
 function headline(r: LastResult): { title: string; note?: string } {
@@ -57,17 +57,18 @@ export default function ResultScreen() {
 
   return (
     <Screen scroll edges={['top', 'bottom']}>
-      <View style={{ gap: space.xs, marginTop: space.lg }}>
+      <View style={{ gap: space.xs, marginTop: space.md, alignItems:'center' }}>
         <Appear kind="pop">
+          {finished && result.mastered && <Celebration />}
           <Mascot mood={result.outOfHearts || !result.mastered ? 'support' : result.kind === 'lesson' && !result.practice ? 'star' : 'happy'} size={132} />
         </Appear>
-        <T v="title">{title}</T>
+        <T v="title" style={{textAlign:"center"}}>{title}</T>
         <T muted>{result.title}</T>
       </View>
       {result.chapter && (
         <Appear kind="pop" delay={200}>
           <Card style={{ alignItems: 'center', borderColor: c.accent, borderWidth: 2 }}>
-            <Image source={ART[result.chapter.badge ?? 'mascot-graduate']} style={{ width: 112, height: 112 }} contentFit="contain" loading="eager" accessible={false} />
+            <Image source={ART[result.chapter.badge ?? 'mascot-graduate']} style={{ width: 112, height: 112 }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />
             <T v="caption" muted>
               Глава пройдена
             </T>
@@ -83,13 +84,19 @@ export default function ResultScreen() {
             <T v="label">{result.achievements.length === 1 ? 'Новое достижение' : 'Новые достижения'}</T>
             {result.achievements.map((a) => (
               <Row key={a.id} gap={space.md}>
-                <Image source={ART[a.art]} style={{ width: 44, height: 44 }} contentFit="contain" loading="eager" accessible={false} />
+                <Image source={ART[a.art]} style={{ width: 44, height: 44 }} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />
                 <T style={{ flex: 1 }}>{a.title}</T>
               </Row>
             ))}
           </Card>
         </Appear>
       )}
+      {result.first && result.first.answered > 0 && <Card>
+        <T v="label" color={c.primary}>Самостоятельно с первой попытки · {result.first.correct} из {result.first.answered}</T>
+        <ProgressBar value={result.first.correct / result.first.answered} />
+        {!!result.first.assisted && <T muted>С подсказкой · {result.first.assisted}</T>}
+        {!!result.first.recovered && <T muted>Получилось при повторении · {result.first.recovered}</T>}
+      </Card>}
       <Row gap={space.md}>
         <Card style={{ flex: 1 }}>
           <T v="caption" muted>

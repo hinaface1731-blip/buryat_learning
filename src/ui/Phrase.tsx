@@ -1,0 +1,64 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
+import { useState } from 'react';
+import { Platform, Pressable, Text, View } from 'react-native';
+
+import type { StudyItem } from '@/engine/types';
+import { useBookmarks } from '@/store/bookmarks';
+
+import { Row, T } from './components';
+import { Appear } from './motion';
+import { fonts, useTheme } from './theme';
+
+// Editorial drafts only. Fall back to the full contextual meaning instead of guessing at morphology.
+const glosses: Record<string, string[]> = {
+  'sayn-bayna': ['хорошо, добрый', 'есть, находится'],
+  'hayn-bayna-guet': ['хорошо', 'есть, находится', 'часть вопроса с обращением на «вы»'],
+  'hayn-hayn-daa': ['хорошо', 'хорошо', 'усилительная частица'],
+};
+
+export function Bookmark({ id, title }: { id: string; title: string }) {
+  const { ids, toggle } = useBookmarks();
+  const { c } = useTheme();
+  const saved = ids.includes(id);
+  const label = saved ? 'Убрать из закладок' : 'В закладки';
+  return <Pressable accessibilityRole="button" accessibilityLabel={label + ' · ' + title} accessibilityState={{ selected: saved }}
+    onPress={() => toggle(id)} style={{ minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' }}>
+    <Ionicons name={saved ? 'bookmark' : 'bookmark-outline'} size={23} color={saved ? c.hint : c.textMuted} />
+  </Pressable>;
+}
+
+export function Phrase({ item, bubble = false, onHelp }: { item: StudyItem; bubble?: boolean; onHelp?: () => void }) {
+  const [index, select] = useState<number | null>(null);
+  const { c } = useTheme();
+  const ink = bubble ? '#7435BE' : c.hint;
+  const words = item.buryat.trim().split(/\s+/);
+  const meaning = index === null ? null : glosses[item.id]?.[index];
+  function choose(i: number) {
+    if (i !== index) onHelp?.();
+    select(i === index ? null : i);
+  }
+  return <View style={{ alignItems: 'center', maxWidth: '100%' }}>
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center' }}>
+      {words.map((word, i) => <Pressable key={i} accessibilityRole="button" accessibilityLabel={word + ' · показать перевод'}
+        accessibilityState={{ expanded: index === i }} onPress={() => choose(i)}
+        style={{ minHeight: 44, justifyContent: 'center', maxWidth: '100%', paddingHorizontal: 3, borderRadius: 9, backgroundColor: index === i ? bubble ? '#F2E9FF' : c.hintBg : 'transparent' }}>
+        <Text style={{ color: ink, fontFamily: fonts.bold, fontSize: item.buryat.length > 23 ? 20 : 24, textDecorationLine: 'underline', textDecorationStyle: index === i ? 'solid' : 'dotted', ...(Platform.OS === 'web' && { textUnderlineOffset: 4 }) }}>{word}{i < words.length - 1 ? ' ' : ''}</Text>
+      </Pressable>)}
+    </View>
+    {index !== null && <Appear key={index} style={{ alignSelf: 'stretch' }}>
+      <View accessibilityLiveRegion="polite" style={{ backgroundColor: c.hintBg, borderRadius: 14, paddingHorizontal: 12, paddingVertical: 7, marginVertical: 6 }}>
+        <Row>
+          <View style={{ flexShrink: 1, flexGrow: 1 }}>
+            {meaning && <T v="caption" color={c.hint}>{words[index]} — {meaning}</T>}
+            <T v="label">{words.length > 1 ? 'Вся фраза · ' : ''}{item.russian}</T>
+            {!item.verified && <T v="caption" muted>Перевод на проверке</T>}
+          </View>
+          {item.kind === 'word' && <Bookmark id={item.id} title={item.buryat} />}
+          <Pressable accessibilityRole="button" accessibilityLabel="Скрыть перевод" onPress={() => select(null)} style={{ minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center' }}>
+            <Ionicons name="close" size={21} color={c.text} />
+          </Pressable>
+        </Row>
+      </View>
+    </Appear>}
+  </View>;
+}

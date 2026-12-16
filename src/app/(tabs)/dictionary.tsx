@@ -3,6 +3,9 @@ import { useMemo, useState } from 'react';
 import { FlatList, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { useBookmarks } from '@/store/bookmarks';
+import { Bookmark } from '@/ui/Phrase';
+import { PRACTICE_SIZE } from '@/engine/practice';
 import { SynthesisLink } from '@/audio/SynthesisLink';
 import { AudioButton, hasSample } from '@/audio/AudioButton';
 import { getCourse } from '@/content/course';
@@ -43,6 +46,7 @@ export default function DictionaryScreen() {
   const [query, setQuery] = useState('');
   const [selection, setSelection] = useState({ start: 0, end: 0 });
   const [collection, setCollection] = useState<string | null>(null);
+  const { ids: bookmarks } = useBookmarks();
   const cards = useAppStore((s) => s.progress.cards);
   // Коллекции — главы курса со словами (кроме алфавита) и отдельно всё, у чего есть запись.
   const collections = useMemo<Collection[]>(() => {
@@ -50,8 +54,8 @@ export default function DictionaryScreen() {
     const units = content.course.units
       .filter((u) => !u.locked && u.lessons.some((l) => l.wordIds.length > 0))
       .map((u) => ({ id: u.id, title: u.title, ids: new Set(u.lessons.flatMap((l) => l.wordIds)) }));
-    return [{ id: 'audio', title: 'С записью', ids: new Set(content.words.filter((w) => !w.excluded && hasSample(w.id)).map((w) => w.id)) }, ...units].filter(group => group.ids.size > 0);
-  }, []);
+    return [{ id: 'bookmarks', title: 'Закладки', ids: new Set(bookmarks) }, { id: 'audio', title: 'С записью', ids: new Set(content.words.filter((w) => !w.excluded && hasSample(w.id)).map((w) => w.id)) }, ...units].filter(group => group.id === 'bookmarks' || group.ids.size > 0);
+  }, [bookmarks]);
   const learned = (ids: Set<string>) => [...ids].filter((id) => (cards[id]?.reps ?? 0) >= LEARNED_REPS).length;
   const active = collections.find((x) => x.id === collection);
   const entries = useMemo<Entry[]>(() => {
@@ -83,7 +87,7 @@ export default function DictionaryScreen() {
   const trainable = results.filter((e) => getCourse().pools.itemById.has(e.word.id)).length;
 
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }} edges={['top']}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: c.bg, width: '100%', maxWidth: 760, alignSelf: 'center' }} edges={['top']}>
       <View style={styles.head}>
         <T v="title">Словарь</T>
         <TextInput
@@ -92,7 +96,7 @@ export default function DictionaryScreen() {
           selection={selection}
           onSelectionChange={(e) => setSelection(e.nativeEvent.selection)}
           inputAccessoryViewID="dict-search"
-          placeholder="Поиск по-бурятски или по-русски"
+          placeholder="Слово или перевод"
           placeholderTextColor={c.textMuted}
           autoCapitalize="none"
           autoCorrect={false}
@@ -116,7 +120,6 @@ export default function DictionaryScreen() {
                 key={col.id}
                 accessibilityRole="button"
                 accessibilityState={{ selected: on }}
-                accessibilityLabel={`${col.title}: выучено ${learned(col.ids)} из ${col.ids.size}`}
                 onPress={() => setCollection(on ? null : col.id)}
                 style={[styles.chip, { borderColor: on ? c.primary : c.border, backgroundColor: on ? c.primary : c.surface }]}>
                 <T v="label" color={on ? c.onPrimary : c.text} numberOfLines={1}>
@@ -131,12 +134,12 @@ export default function DictionaryScreen() {
         </ScrollView>
         {active?.id === 'audio' && <T v="caption" muted>Пробные записи. Сверка произношения продолжается.</T>}
         <Row style={{ flexWrap: 'wrap' }}>
-          <Pressable accessibilityRole="checkbox" accessibilityState={{ checked: learnedOnly }} onPress={() => setLearnedOnly(!learnedOnly)} style={[styles.chip, { borderColor: learnedOnly ? c.primary : c.border, backgroundColor: c.surface, minHeight: 44, justifyContent: 'center' }]}>
+          <Pressable accessibilityRole="button" accessibilityState={{ selected: learnedOnly }} onPress={() => setLearnedOnly(!learnedOnly)} style={[styles.chip, { borderColor: learnedOnly ? c.primary : c.border, backgroundColor: c.surface, minHeight: 44, justifyContent: 'center' }]}>
             <T v="label">{learnedOnly ? '✓ ' : ''}Только освоенные</T>
           </Pressable>
           {(active || q || learnedOnly) && <Button kind="ghost" title="Сбросить" onPress={() => { setQuery(''); setSelection({ start: 0, end: 0 }); setCollection(null); setLearnedOnly(false); }} />}
         </Row>
-        <Button title={'Тренировать: ' + wordsLabel(trainable)} disabled={trainable === 0} onPress={() => router.push({ pathname: '/practice/[section]', params: { section: 'words', collection: collection ?? '', q: query, learned: learnedOnly ? '1' : '0' } })} />
+        <Button title={trainable ? 'Тренировать · ' + wordsLabel(Math.min(PRACTICE_SIZE, trainable)) : 'Нет слов для тренировки'} disabled={trainable === 0} onPress={() => router.push({ pathname: '/practice/[section]', params: { section: 'words', collection: collection ?? '', q: query, learned: learnedOnly ? '1' : '0' } })} />
         <T v="caption" muted>
           {active ? `${active.title}: выучено ${learned(active.ids)} из ${active.ids.size} · ` : ''}
           {wordsLabel(results.length)}
@@ -144,7 +147,7 @@ export default function DictionaryScreen() {
       </View>
       <FlatList
         data={results}
-        ListEmptyComponent={<View style={{ paddingVertical: space.xl, gap: space.sm }}><T v="heading">Слова не найдены</T><T muted>{learnedOnly ? 'Освоенные слова появятся после двух верных повторений. Попробуйте убрать фильтр.' : 'Измените поиск или выберите другую подборку.'}</T></View>}
+        ListEmptyComponent={<View style={{ paddingVertical: space.xl, gap: space.sm }}><T v="heading">{collection === 'bookmarks' && !bookmarks.length ? 'Пока нет закладок' : 'Слова не найдены'}</T><T muted>{collection === 'bookmarks' && !bookmarks.length ? 'Нажмите значок закладки в словаре или откройте перевод в уроке.' : learnedOnly ? 'Освоенные слова появятся после двух верных повторений. Попробуйте убрать фильтр.' : 'Измените поиск или выберите другую подборку.'}</T></View>}
         keyExtractor={(e) => e.word.id}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ paddingHorizontal: space.lg, paddingBottom: space.xxl }}
@@ -165,7 +168,7 @@ export default function DictionaryScreen() {
                 {showUnverified && word.possible_typo && !word.verified && <UnverifiedBadge verified={false} label="возможна опечатка в книге" />}
               </Row>
             </View>
-            <AudioButton id={word.id} />
+            <View><Bookmark id={word.id} title={word.buryat} /><AudioButton id={word.id} /></View>
           </View>
         )}
       />
@@ -175,7 +178,7 @@ export default function DictionaryScreen() {
 
 const styles = StyleSheet.create({
   head: { paddingHorizontal: space.lg, paddingTop: space.md, paddingBottom: space.sm, gap: space.sm },
-  input: { borderWidth: 1, borderRadius: radius.md, paddingHorizontal: space.md, paddingVertical: 12, fontSize: 17, fontFamily: fonts.regular },
+  input: { borderWidth: 2, borderRadius: radius.md, paddingHorizontal: space.md, paddingVertical: 12, fontSize: 17, fontFamily: fonts.regular },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md },
   chip: { borderWidth: 1, borderRadius: radius.lg, paddingHorizontal: space.md, paddingVertical: space.xs, alignItems: 'center', maxWidth: 200 },
 });

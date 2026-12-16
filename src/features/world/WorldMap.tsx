@@ -43,7 +43,7 @@ export function WorldMap({ states, current }: { states: PlaceState[]; current: s
             </View>
             <View style={[styles.card, { backgroundColor: c.surface, borderColor: here ? c.primary : c.border }]}>
               <Pressable accessibilityRole="button" accessibilityLabel={place.title + '. Пройдено ' + done + ' из ' + total + ', освоено ' + mastered + '. Открыть место'} onPress={() => router.push({ pathname: '/place/[id]', params: { id: place.id } })}>
-                {ART[place.art] && <Image source={ART[place.art]} style={styles.art} contentFit="cover" accessible={false} />}
+                {ART[place.art] && <Image source={ART[place.art]} style={styles.art} contentFit="cover" accessibilityLabel="" accessible={false} />}
                 <View style={styles.details}>
                   {here && <T v="caption" color={c.primary}>ВАША ОСТАНОВКА</T>}
                   <T v="heading">{place.title}</T>

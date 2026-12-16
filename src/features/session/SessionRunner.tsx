@@ -2,7 +2,7 @@ import * as Haptics from 'expo-haptics';
 
 import { playSfx } from '@/audio/sfx';
 import { useRouter } from 'expo-router';
-import { useState } from 'react';
+import { type ComponentRef, useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -19,7 +19,7 @@ import { useSessionStore } from '@/store/session-store';
 import { CharacterPose, type PoseId } from '@/ui/Character';
 import { Button, ProgressBar, Row, Screen, T } from '@/ui/components';
 import { Mascot, type MascotMood } from '@/ui/Mascot';
-import { Appear } from '@/ui/motion';
+import { Appear, Celebration } from '@/ui/motion';
 import { fonts, space, useTheme } from '@/ui/theme';
 import { useWebKeys } from '@/ui/useWebKeys';
 
@@ -81,6 +81,14 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
   const useHearts = heartsEnabled && kind === 'lesson' && !practice;
 
   const ex = currentExercise(session);
+  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [session.index]);
+  const help = () => {
+    if (pending || session.hinted || !ex || !isGraded(ex)) return;
+    const updated = { ...session, hinted: true };
+    if (sessionKey) save(sessionKey, updated, stamp);
+    setSession(updated);
+  };
 
   const finish = (s: SessionState, outOfHearts: boolean) => {
     const counts = kind === 'lesson' && !!lessonId && !outOfHearts && !practice;
@@ -98,6 +106,7 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
       lessonId,
       title,
       accuracy: accuracy(s),
+      first: { correct: s.correct, answered: s.answered, assisted: s.assisted ?? 0, recovered: s.recovered ?? 0 },
       xp,
       mistakes: s.mistakes,
       outOfHearts,
@@ -124,7 +133,7 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
   };
 
   const onResult = (outcome: Outcome, feedback: Feedback) => {
-    const nextCombo = outcome.result === 'correct' ? combo + 1 : 0;
+    const nextCombo = outcome.result === 'correct' && !session.hinted ? combo + 1 : 0;
     setCombo(nextCombo);
     setPending({ outcome, feedback, combo: nextCombo, retry: !!ex?.key.endsWith('~retry') });
     playSfx(feedback.result);
@@ -150,7 +159,7 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
     </Screen>
   );
   const answered = pending !== null;
-  const viewProps = { answered, onResult, courseForms: pools.courseForms };
+  const viewProps = { answered, onResult, onHelp: help, courseForms: pools.courseForms };
   const result = pending?.feedback.result;
   const celebrate = pending && pending.combo >= 3;
   const detail = pending?.feedback.detail ?? (result === 'wrong' && pending?.retry ? EXPLAIN_RETRY : undefined);
@@ -159,23 +168,27 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }} edges={['top', 'bottom']}>
       <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <View style={styles.header}>
-          <Pressable accessibilityRole="button" accessibilityLabel="Закрыть урок" onPress={close} hitSlop={12}>
+          <Pressable accessibilityRole="button" accessibilityLabel="Закрыть урок" onPress={close} style={{width: 44, height: 44, alignItems:'center', justifyContent:'center'}}>
             <Text style={{ fontSize: 22, color: c.textMuted, fontFamily: fonts.regular }}>✕</Text>
           </Pressable>
           <ProgressBar value={progressOf(session)} />
+          <T v="caption" muted>{session.index + 1} / {session.queue.length}</T>
           {useHearts && <T v="label" color={c.error}>♥ {hearts}</T>}
         </View>
-        <ScrollView contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
-          <ExerciseView key={ex.key} ex={ex} {...viewProps} />
+        <ScrollView ref={scroll} contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
+          <Appear key={ex.key} style={{ gap: space.md, width:'100%', maxWidth: ex.type === 'multiple_choice' || ex.type === 'intro' && ex.opening ? 1020 : 680, alignSelf: 'center' }}>
+            <ExerciseView ex={ex} {...viewProps} />
+            {session.hinted && !answered && <T v="caption" color={c.hint}>С подсказкой · в конце попробуем ещё раз</T>}
+          </Appear>
         </ScrollView>
         <View style={[styles.footer, { borderColor: c.border, backgroundColor: result ? { correct: c.successBg, almost: c.warningBg, wrong: c.errorBg }[result] : c.bg }]}>
           {pending && result && ex.type !== 'conversation' && (
             <Appear>
               <Row gap={space.md} style={{ alignItems: 'center' }}>
-                <Appear kind="pop">{ex.type === 'dialogue' ? <CharacterPose pose={FEEDBACK_POSE[result]} height={84} /> : <Mascot mood={FEEDBACK_MOOD[result]} size={64} />}</Appear>
-                <View style={{ flex: 1, gap: space.xs }}>
+                <Appear kind="pop">{celebrate && pending.combo % 3 === 0 && <Celebration />}{ex.type === 'dialogue' ? <CharacterPose pose={FEEDBACK_POSE[result]} height={84} /> : <Mascot mood={FEEDBACK_MOOD[result]} size={64} />}</Appear>
+                <View accessibilityLiveRegion="polite" style={{ flex: 1, gap: space.xs }}>
                 <T v="heading" color={{ correct: c.success, almost: c.warning, wrong: c.error }[result]}>
-                  {celebrate ? `${FEEDBACK_TEXT[result]} · ${pending.combo} подряд!` : FEEDBACK_TEXT[result]}
+                  {session.hinted && result === 'correct' ? 'Верно с подсказкой' : celebrate ? `${FEEDBACK_TEXT[result]} · ${pending.combo} подряд!` : FEEDBACK_TEXT[result]}
                 </T>
                 {detail && <T>{detail}</T>}
                 {result !== 'correct' && pending.feedback.correctAnswer && <T>Правильно: {pending.feedback.correctAnswer}</T>}
@@ -195,7 +208,7 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
   );
 }
 
-function ExerciseView({ ex, ...p }: { ex: Exercise; answered: boolean; onResult: (o: Outcome, f: Feedback) => void; courseForms: ReadonlySet<string> }) {
+function ExerciseView({ ex, ...p }: { ex: Exercise; answered: boolean; onHelp: () => void; onResult: (o: Outcome, f: Feedback) => void; courseForms: ReadonlySet<string> }) {
   switch (ex.type) {
     case 'note':
       return <NoteView ex={ex} />;
@@ -229,7 +242,7 @@ function ExerciseView({ ex, ...p }: { ex: Exercise; answered: boolean; onResult:
 }
 
 const styles = StyleSheet.create({
-  header: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.lg, paddingVertical: space.md },
-  body: { padding: space.lg, gap: space.lg },
-  footer: { padding: space.lg, gap: space.md, borderTopWidth: StyleSheet.hairlineWidth },
+  header: { width: '100%', maxWidth: 1052, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.lg, paddingVertical: 6 },
+  body: { padding: space.lg, gap: space.lg, flexGrow: 1, justifyContent: 'center' },
+  footer: { width: '100%', alignSelf: 'center', maxWidth: 720, paddingHorizontal: space.lg, paddingVertical: space.md, gap: space.sm, borderTopWidth: StyleSheet.hairlineWidth },
 });

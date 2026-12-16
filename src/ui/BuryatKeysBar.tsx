@@ -44,6 +44,6 @@ export function insertAt(value: string, selection: { start: number; end: number 
 }
 
 const styles = StyleSheet.create({
-  bar: { flexDirection: 'row', gap: space.sm, padding: space.sm, borderTopWidth: StyleSheet.hairlineWidth, justifyContent: 'center' },
+  bar: { flexDirection: 'row', gap: 4, paddingVertical: space.sm, borderTopWidth: StyleSheet.hairlineWidth, justifyContent: 'center' },
   key: { flex: 1, maxWidth: 56, height: 44, borderRadius: radius.sm, borderWidth: StyleSheet.hairlineWidth, alignItems: 'center', justifyContent: 'center' },
 });

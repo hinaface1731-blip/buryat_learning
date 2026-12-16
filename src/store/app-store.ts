@@ -38,6 +38,8 @@ export type Settings = {
   avatar: string;
   /** Звуки интерфейса: ответ, конец урока, награда. */
   sound: boolean;
+  reduceMotion?: boolean;
+  bookmarks?: Record<string, string[]>;
   /** Час ежедневного напоминания (локальное уведомление) или null — выключено. */
   reminderHour: number | null;
   /** «Путь» картой Бурятии или списком глав. */
@@ -62,7 +64,8 @@ export const persistedStateSchema = z.object({
   settings: z.object({
     onboarded: z.boolean(), dailyGoal: z.union([z.literal(10), z.literal(20), z.literal(30), z.literal(50)]),
     heartsEnabled: z.boolean(), theme: z.enum(['system', 'light', 'dark']),
-    showUnverified: z.boolean(), name: z.string().max(24), avatar: z.string(), sound: z.boolean(),
+    showUnverified: z.boolean(), name: z.string().max(24), avatar: z.string(), sound: z.boolean(), reduceMotion: z.boolean().optional(),
+    bookmarks: z.record(z.string(), z.array(z.string().max(200)).max(5000)).optional(),
     reminderHour: z.number().int().min(0).max(23).nullable().optional(), pathView: z.enum(['map', 'list']).optional(),
   }),
   progress: progressSchema,

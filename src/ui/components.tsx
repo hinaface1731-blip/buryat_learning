@@ -10,30 +10,30 @@ import { fonts, radius, space, useTheme } from './theme';
 type TextVariant = 'title' | 'heading' | 'body' | 'caption' | 'buryat' | 'buryatLarge' | 'label';
 
 const textStyles: Record<TextVariant, TextStyle> = {
-  title: { fontFamily: fonts.bold, fontSize: 26, lineHeight: 32 },
-  heading: { fontFamily: fonts.semibold, fontSize: 19, lineHeight: 25 },
+  title: { fontFamily: fonts.bold, fontSize: 30, lineHeight: 36 },
+  heading: { fontFamily: fonts.semibold, fontSize: 21, lineHeight: 27 },
   body: { fontFamily: fonts.regular, fontSize: 16, lineHeight: 23 },
-  caption: { fontFamily: fonts.regular, fontSize: 13, lineHeight: 18 },
-  label: { fontFamily: fonts.medium, fontSize: 15, lineHeight: 20 },
+  caption: { fontFamily: fonts.regular, fontSize: 14, lineHeight: 19 },
+  label: { fontFamily: fonts.medium, fontSize: 16, lineHeight: 21 },
   buryat: { fontFamily: fonts.semibold, fontSize: 22, lineHeight: 30 },
-  buryatLarge: { fontFamily: fonts.bold, fontSize: 36, lineHeight: 46 },
+  buryatLarge: { fontFamily: fonts.bold, fontSize: 32, lineHeight: 40 },
 };
 
 export function T({ v = 'body', muted, color, style, children, ...rest }: { v?: TextVariant; muted?: boolean; color?: string; style?: StyleProp<TextStyle>; children: ReactNode; selectable?: boolean; numberOfLines?: number }) {
   const { c } = useTheme();
   return (
-    <Text style={[textStyles[v], { color: color ?? (muted ? c.textMuted : c.text) }, style]} {...rest}>
+    <Text accessibilityRole={v === 'title' ? 'header' : undefined} style={[textStyles[v], { color: color ?? (muted ? c.textMuted : c.text) }, style]} {...rest}>
       {children}
     </Text>
   );
 }
 
-export function Screen({ children, scroll = false, edges }: { children: ReactNode; scroll?: boolean; edges?: ('top' | 'bottom')[] }) {
+export function Screen({ children, scroll = false, edges, wide = false }: { wide?: boolean; children: ReactNode; scroll?: boolean; edges?: ('top' | 'bottom')[] }) {
   const { c } = useTheme();
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg }} edges={edges ?? ['top']}>
       {scroll ? (
-        <ScrollView contentContainerStyle={styles.screenPad} keyboardShouldPersistTaps="handled">
+        <ScrollView contentContainerStyle={[styles.screenPad, wide && { maxWidth: 1080 }]} keyboardShouldPersistTaps="handled">
           {children}
         </ScrollView>
       ) : (
@@ -65,8 +65,12 @@ export function Button({ title, onPress, kind = 'primary', disabled, style, acce
         onPress={onPress}
         onPressIn={motion.onPressIn}
         onPressOut={motion.onPressOut}
-        style={({ pressed }) => [styles.button, { backgroundColor: bg, opacity: disabled ? 0.45 : pressed ? 0.8 : 1 }, style]}>
-        <Text style={[textStyles.label, { color: fg, textAlign: 'center' }]}>{title}</Text>
+        style={({ pressed }) => [styles.button, { backgroundColor: disabled ? c.surfaceAlt : bg,
+          borderBottomColor: kind === 'primary' && !disabled ? c.edge : c.border,
+          borderBottomWidth: kind === 'ghost' ? 0 : pressed ? 1 : 4,
+          marginTop: pressed && kind !== 'ghost' ? 3 : 0,
+          minHeight: pressed && kind !== 'ghost' ? 49 : 52 }, style]}>
+        <Text style={[textStyles.label, { fontFamily: fonts.semibold, fontSize: 17, color: disabled ? c.textMuted : fg, textAlign: 'center' }]}>{title}</Text>
       </Pressable>
     </Animated.View>
   );
@@ -83,7 +87,7 @@ export function OptionButton({ label, state = 'idle', onPress, disabled, buryat 
     wrong: { bg: c.errorBg, border: c.error, fg: c.text },
     dim: { bg: c.surface, border: c.border, fg: c.textMuted },
   }[state];
-  const motion = usePressMotion(state === 'correct' ? 'bounce' : state === 'wrong' ? 'shake' : null);
+  const motion = usePressMotion(state === 'correct' ? 'bounce' : null);
   return (
     <Animated.View style={motion.style}>
       <Pressable
@@ -94,8 +98,9 @@ export function OptionButton({ label, state = 'idle', onPress, disabled, buryat 
         onPress={onPress}
         onPressIn={motion.onPressIn}
         onPressOut={motion.onPressOut}
-        style={({ pressed }) => [styles.option, { backgroundColor: palette.bg, borderColor: palette.border, opacity: pressed ? 0.85 : 1 }]}>
-        <Text style={[buryat ? textStyles.buryat : textStyles.body, { color: palette.fg, fontSize: buryat ? 20 : 17 }]}>{label}</Text>
+        style={({ pressed }) => [styles.option, { backgroundColor: palette.bg, borderColor: palette.border, borderBottomWidth: pressed ? 2 : 4, paddingTop: pressed ? 13 : 11, opacity: pressed ? 0.85 : 1 }]}>
+        <Text style={[buryat ? textStyles.buryat : textStyles.body, { flexShrink: 1, fontFamily: fonts.semibold, color: palette.fg, fontSize: buryat ? 19 : 17 }]}>{label}</Text>
+        {(state === 'correct' || state === 'wrong') && <Text style={{ color: palette.border, fontSize: 19, marginLeft: 6 }}>{state === 'correct' ? '✓' : '×'}</Text>}
       </Pressable>
     </Animated.View>
   );
@@ -114,7 +119,7 @@ export function ProgressBar({ value, color }: { value: number; color?: string })
   }, [fill, clamped, reduce]);
   const width = fill.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] });
   return (
-    <View style={[styles.progressTrack, { backgroundColor: c.surfaceAlt }]} accessibilityRole="progressbar" accessibilityValue={{ min: 0, max: 100, now: Math.round(clamped * 100) }}>
+    <View style={[styles.progressTrack, { backgroundColor: c.surfaceAlt }]} accessibilityRole="progressbar" accessibilityLabel="Прогресс" accessibilityValue={{ min: 0, max: 100, now: Math.round(clamped * 100) }}>
       <Animated.View style={[styles.progressFill, { width, backgroundColor: color ?? c.primary }]} />
     </View>
   );
@@ -142,11 +147,11 @@ export function Row({ children, style, gap = space.sm }: { children: ReactNode; 
 }
 
 const styles = StyleSheet.create({
-  screenPad: { paddingHorizontal: space.lg, paddingTop: space.md, paddingBottom: space.xl, gap: space.lg },
-  card: { borderRadius: radius.lg, borderWidth: StyleSheet.hairlineWidth, padding: space.lg, gap: space.sm },
-  button: { borderRadius: radius.md, paddingVertical: 14, paddingHorizontal: space.lg, minHeight: 50, justifyContent: 'center' },
-  option: { borderRadius: radius.md, borderWidth: 1.5, paddingVertical: 14, paddingHorizontal: space.lg, minHeight: 54, justifyContent: 'center' },
-  progressTrack: { height: 8, borderRadius: 4, overflow: 'hidden', flex: 1 },
-  progressFill: { height: 8, borderRadius: 4 },
+  screenPad: { alignSelf: 'center', width: '100%', maxWidth: 740, paddingHorizontal: space.lg, paddingTop: space.md, paddingBottom: space.xl, gap: space.lg },
+  card: { borderRadius: radius.lg, borderWidth: 1.5, padding: space.lg, gap: space.sm },
+  button: { borderRadius: radius.md, paddingVertical: 11, paddingHorizontal: space.lg, minHeight: 50, justifyContent: 'center' },
+  option: { flexDirection: 'row', alignItems: 'center', borderRadius: radius.md, borderWidth: 1.5, paddingVertical: 11, paddingHorizontal: space.lg, minHeight: 54, justifyContent: 'space-between' },
+  progressTrack: { height: 12, borderRadius: 8, overflow: 'hidden', flexGrow: 1, flexShrink: 1 },
+  progressFill: { height: 12, borderRadius: 8 },
   badge: { alignSelf: 'flex-start', paddingHorizontal: space.sm, paddingVertical: 2, borderRadius: radius.sm },
 });

@@ -28,5 +28,6 @@ const count = z.number().int().nonnegative();
 export const savedSessionSchema = z.object({
   stamp: z.string(), savedAt: z.number().finite(),
   session: z.object({ queue: z.array(exercise).max(200), index: count, answered: count, correct: count,
+    hinted: z.boolean().optional(), assisted: count.optional(), recovered: count.optional(),
     requeued: strings, mistakes: strings, itemGrades: z.record(z.string(), z.enum(['correct', 'almost', 'wrong'])) }),
 });

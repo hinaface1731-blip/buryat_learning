@@ -11,6 +11,10 @@ export type SessionState = {
   requeued: string[];
   answered: number;
   correct: number;
+  /** A hint used on this step is persisted even if the learner reloads. */
+  hinted?: boolean;
+  assisted?: number;
+  recovered?: number;
   /** Худший результат по каждой единице за сессию — идёт в SRS. */
   itemGrades: Record<string, Grade>;
   mistakes: string[];
@@ -42,13 +46,16 @@ export function advance(s: SessionState, outcome?: Outcome): SessionState {
   const mistakes = [...s.mistakes];
   for (const [id, grade] of Object.entries(outcome.perItem)) {
     const prev = itemGrades[id];
-    if (!prev || RANK[grade] < RANK[prev]) itemGrades[id] = grade;
-    if (grade === 'wrong' && !mistakes.includes(id)) mistakes.push(id);
+    const effective = s.hinted && grade === 'correct' ? 'almost' : grade;
+    if (!prev || RANK[effective] < RANK[prev]) itemGrades[id] = effective;
+    if (grade !== 'correct' && !mistakes.includes(id)) mistakes.push(id);
   }
   const queue = [...s.queue];
   const requeued = [...s.requeued];
   const baseKey = ex.key.replace(/~retry$/, '');
-  if (outcome.result === 'wrong' && !requeued.includes(baseKey)) {
+  const retry = baseKey !== ex.key;
+  const exact = outcome.result === 'correct' && !s.hinted && Object.values(outcome.perItem).every(g => g === 'correct');
+  if ((outcome.result === 'wrong' || s.hinted) && !requeued.includes(baseKey)) {
     requeued.push(baseKey);
     queue.push({ ...ex, key: `${baseKey}~retry` });
   }
@@ -57,8 +64,11 @@ export function advance(s: SessionState, outcome?: Outcome): SessionState {
     queue,
     requeued,
     index: s.index + 1,
-    answered: s.answered + 1,
-    correct: s.correct + (outcome.result === 'wrong' ? 0 : 1),
+    answered: s.answered + (retry ? 0 : 1),
+    hinted: false,
+    assisted: (s.assisted ?? 0) + (!retry && s.hinted ? 1 : 0),
+    recovered: (s.recovered ?? 0) + (retry && exact ? 1 : 0),
+    correct: s.correct + (!retry && exact ? 1 : 0),
     itemGrades,
     mistakes,
   };
