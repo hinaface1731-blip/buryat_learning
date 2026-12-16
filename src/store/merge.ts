@@ -34,6 +34,7 @@ export function mergeProgress(a: ProgressState, b: ProgressState, today: string)
     xpByDate,
     ...(x.xpEvents || y.xpEvents ? { xpEvents } : {}),
     goalMetDays: { ...x.goalMetDays, ...y.goalMetDays },
+    storyScores: mergeRecord(x.storyScores, y.storyScores, Math.max),
     completedLessons: mergeRecord(x.completedLessons, y.completedLessons, (p, q) => ({ bestAccuracy: Math.max(p.bestAccuracy, q.bestAccuracy), lastCompleted: later(p.lastCompleted, q.lastCompleted) })),
     cards: mergeRecord(x.cards, y.cards, newerCard),
     // Сердечки — сегодняшние на этом устройстве: тратить их второй раз из-за синхронизации незачем.

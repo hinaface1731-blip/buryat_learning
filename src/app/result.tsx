@@ -1,3 +1,4 @@
+import stories from '../../content/stories.json';
 import { pathFor } from '@/features/path/beta';
 import { useAppStore } from '@/store/app-store';
 import { Image } from 'expo-image';
@@ -47,6 +48,7 @@ export default function ResultScreen() {
       </Screen>
     );
   }
+  const story = !result.practice && !result.outOfHearts && stories.find(s => s.after === result.lessonId);
   const mistakes = result.mistakes.map((id) => {
     const item = pools.itemById.get(id);
     if (item) return { id, buryat: item.buryat, russian: item.russian };
@@ -131,6 +133,7 @@ export default function ResultScreen() {
       {!next && <T v="heading">Все главы бета-курса пройдены!</T>}
       {result.outOfHearts || !next ? <Button title="К тренировкам" onPress={() => router.replace('/practice')} /> :
         <Button title={`Следующий урок · ${next.title}`} onPress={() => router.replace({ pathname: '/lesson/[id]', params: { id: next.id } })} />}
+      {story && <Button kind="secondary" title={'История · ' + story.title} onPress={() => router.replace({ pathname: '/stories', params: { id: story.id } })} />}
       <Button kind="ghost" title="К курсу" onPress={() => router.replace('/')} />
     </Screen>
   );

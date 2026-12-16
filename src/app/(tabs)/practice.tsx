@@ -1,4 +1,4 @@
-import { Baikal } from '@/ui/Baikal';
+import { StoryShelf } from '@/features/stories/StoryShelf';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter, type Href } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
@@ -6,7 +6,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { AudioButton, hasSample } from '@/audio/AudioButton';
 import { getConversations } from '@/content/conversations';
 import { getCourse, reviewableDueIds } from '@/content/course';
-import { weakIds } from '@/engine/practice';
+import { pendingMistakes } from '@/engine/practice';
 import { dateKey } from '@/lib/dates';
 import { useAppStore } from '@/store/app-store';
 import { useState } from "react";
@@ -27,7 +27,7 @@ export default function PracticeTab() {
   const due = reviewableDueIds(cards, today, 1000).length;
   const total = Object.keys(cards).length;
   const audioWords = [...pools.itemById.values()].filter((it) => hasAudio(it.id)).length;
-  const weak = weakIds(cards).length;
+  const weak = pendingMistakes(content, pools, cards);
   const upcoming = Object.values(cards)
     .filter((card) => card.due > today)
     .sort((a, b) => (a.due < b.due ? -1 : 1))[0];
@@ -45,18 +45,30 @@ export default function PracticeTab() {
     { title: 'Аудирование', hint: `Слушать и узнавать: ${words(audioWords)} с записью`, icon: 'headset-outline', href: '/practice/listening', disabled: audioWords < 4 },
     { title: 'Произношение', hint: 'Послушать, записать себя, сравнить', icon: 'mic-outline', href: '/practice/speaking', disabled: audioWords === 0 },
     { title: 'Грамматика', hint: 'Правило, минимальные пары, ряды гласных', icon: 'school-outline', href: '/practice/grammar' },
-    { title: 'Ошибки', hint: weak > 0 ? `Слабые места: ${words(weak)}` : 'Ошибок пока нет', icon: 'bandage-outline', href: '/practice/mistakes', badge: weak > 0 ? String(weak) : undefined, disabled: weak === 0 },
   ];
 
   return (
     <Screen scroll>
       <T v="title">Повторение</T>
-      <Baikal compact />
+      {weak.length > 0 && <Pressable accessibilityRole="button" accessibilityLabel="Работа над ошибками"
+        onPress={() => router.push('/practice/mistakes')}
+        style={({ pressed }) => ({ opacity: pressed ? 0.75 : 1, backgroundColor: c.warningBg, padding: 15, borderRadius: radius.lg })}>
+        <Row gap={12}>
+          <Ionicons name="bandage" size={30} color={c.warning} />
+          <View style={{ flex: 1, gap: 4 }}>
+            <T v="label" color={c.warning} style={{ fontFamily: fonts.bold }}>Работа над ошибками · {weak.length}</T>
+            <T numberOfLines={1}>{weak.slice(0, 3).map(id => pools.itemById.get(id)?.buryat ?? content.sentenceById.get(id)?.buryat).join(' · ')}</T>
+          </View>
+          <Ionicons name="chevron-forward" size={21} color={c.warning} />
+        </Row>
+      </Pressable>}
+      {!due && <StoryShelf />}
       <Card style={{gap: space.md}}>
         <T v="heading">{due ? words(due) : total ? 'На сегодня всё' : 'Карточек пока нет'}</T>
-        <T muted>{due ? 'Вспомните перевод до того, как откроете ответ.' : upcoming ? 'Следующее повторение — ' + upcoming.due : 'После урока слова появятся здесь, когда придёт время их повторить.'}</T>
+        {!due && upcoming && <T muted>Следующее повторение · {upcoming.due}</T>}
         <Button title={due ? 'Повторить сейчас' : 'К урокам'} onPress={() => router.push(due ? '/review-session' : '/')} />
       </Card>
+      {due > 0 && <StoryShelf />}
       {word && <Card style={{ gap: space.sm }}>
         <T v="label" color={c.primary}>Послушайте и повторите · {clip + 1}/{ids.length}</T>
         <T v="heading">{word.buryat}</T>

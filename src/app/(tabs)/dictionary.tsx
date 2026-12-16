@@ -1,8 +1,9 @@
 import { useRouter } from 'expo-router';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { FlatList, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { Examples, OnlineLookup, WordOfDay } from '@/features/dictionary/DictionaryTools';
 import { useBookmarks } from '@/store/bookmarks';
 import { Bookmark } from '@/ui/Phrase';
 import { PRACTICE_SIZE } from '@/engine/practice';
@@ -89,12 +90,17 @@ export default function DictionaryScreen() {
       .sort((a, b) => a.r - b.r)
       .map((x) => x.e);
   }, [entries, q, active, learnedOnly, cards]);
+  const list = useRef<FlatList<Entry>>(null);
+  useEffect(() => { list.current?.scrollToOffset({ animated: false, offset: 0 }); }, [q, collection, learnedOnly]);
   const trainable = results.filter((e) => getCourse().pools.itemById.has(e.word.id)).length;
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.bg, width: '100%', maxWidth: 760, alignSelf: 'center' }} edges={['top']}>
       <View style={styles.head}>
-        <T v="title">Словарь</T>
+        <Row style={{ justifyContent: 'space-between', minHeight: 44 }}>
+          <T v="title">Словарь</T>
+          {(active || q || learnedOnly) && <Button kind="ghost" title="Сбросить" onPress={() => { setQuery(''); setSelection({ start: 0, end: 0 }); setCollection(null); setLearnedOnly(false); }} />}
+        </Row>
         <TextInput
           value={query}
           onChangeText={setQuery}
@@ -117,47 +123,48 @@ export default function DictionaryScreen() {
             setSelection({ start: r.cursor, end: r.cursor });
           }}
         />
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm }}>
-          {collections.map((col) => {
-            const on = col.id === collection;
-            return (
-              <Pressable
-                key={col.id}
-                accessibilityRole="button"
-                accessibilityState={{ selected: on }}
-                onPress={() => setCollection(on ? null : col.id)}
-                style={[styles.chip, { borderColor: on ? c.primary : c.border, backgroundColor: on ? c.primary : c.surface }]}>
-                <T v="label" color={on ? c.onPrimary : c.text} numberOfLines={1}>
-                  {col.title}
-                </T>
-                <T v="caption" color={on ? c.onPrimary : c.textMuted}>
-                  {learned(col.ids)}/{col.ids.size}
-                </T>
-              </Pressable>
-            );
-          })}
-        </ScrollView>
-        {active?.id === 'audio' && <T v="caption" muted>Пробные записи. Сверка произношения продолжается.</T>}
-        <Row style={{ flexWrap: 'wrap' }}>
-          <Pressable accessibilityRole="button" accessibilityState={{ selected: learnedOnly }} onPress={() => setLearnedOnly(!learnedOnly)} style={[styles.chip, { borderColor: learnedOnly ? c.primary : c.border, backgroundColor: c.surface, minHeight: 44, justifyContent: 'center' }]}>
-            <T v="label">{learnedOnly ? '✓ ' : ''}Только освоенные</T>
-          </Pressable>
-          {(active || q || learnedOnly) && <Button kind="ghost" title="Сбросить" onPress={() => { setQuery(''); setSelection({ start: 0, end: 0 }); setCollection(null); setLearnedOnly(false); }} />}
-        </Row>
-        <Button title={trainable ? 'Тренировать · ' + wordsLabel(Math.min(PRACTICE_SIZE, trainable)) : 'Нет слов для тренировки'} disabled={trainable === 0} onPress={() => router.push({ pathname: '/practice/[section]', params: { section: 'words', collection: collection ?? '', q: query, learned: learnedOnly ? '1' : '0' } })} />
-        <T v="caption" muted>
-          {active ? `${active.title}: выучено ${learned(active.ids)} из ${active.ids.size} · ` : ''}
-          {wordsLabel(results.length)}
-        </T>
       </View>
       <FlatList
+        ref={list}
         data={results}
-        ListEmptyComponent={<View style={{ paddingVertical: space.xl, gap: space.sm }}><T v="heading">{collection === 'bookmarks' && !bookmarks.length ? 'Пока нет закладок' : 'Слова не найдены'}</T><T muted>{collection === 'bookmarks' && !bookmarks.length ? 'Нажмите значок закладки в словаре или откройте перевод в уроке.' : learnedOnly ? 'Освоенные слова появятся после двух верных повторений. Попробуйте убрать фильтр.' : 'Измените поиск или выберите другую подборку.'}</T></View>}
+        ListHeaderComponent={<View style={{ gap: space.sm }}>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm }}>
+            {collections.map((col) => {
+              const on = col.id === collection;
+              return (
+                <Pressable
+                  key={col.id}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: on }}
+                  onPress={() => setCollection(on ? null : col.id)}
+                  style={[styles.chip, { borderColor: on ? c.primary : c.border, backgroundColor: on ? c.primary : c.surface }]}>
+                  <T v="label" color={on ? c.onPrimary : c.text} numberOfLines={1}>
+                    {col.title}
+                  </T>
+                  <T v="caption" color={on ? c.onPrimary : c.textMuted}>
+                    {learned(col.ids)}/{col.ids.size}
+                  </T>
+                </Pressable>
+              );
+            })}
+            <Pressable accessibilityRole="button" accessibilityState={{ selected: learnedOnly }} onPress={() => setLearnedOnly(!learnedOnly)} style={[styles.chip, { borderColor: learnedOnly ? c.primary : c.border, backgroundColor: c.surface, minHeight: 44, justifyContent: 'center' }]}>
+              <T v="label">{learnedOnly ? '✓ ' : ''}Только освоенные</T>
+            </Pressable>
+          </ScrollView>
+          {active?.id === 'audio' && <T v="caption" muted>Пробные записи. Сверка произношения продолжается.</T>}
+          <Button title={trainable ? 'Тренировать · ' + wordsLabel(Math.min(PRACTICE_SIZE, trainable)) : 'Нет слов для тренировки'} disabled={trainable === 0} onPress={() => router.push({ pathname: '/practice/[section]', params: { section: 'words', collection: collection ?? '', q: query, learned: learnedOnly ? '1' : '0' } })} />
+          <T v="caption" muted>
+            {active ? `${active.title}: выучено ${learned(active.ids)} из ${active.ids.size} · ` : ''}
+            {wordsLabel(results.length)}
+          </T>
+          {!active && !learnedOnly ? (q ? <OnlineLookup key={query.trim()} query={query.trim()} /> : <WordOfDay />) : null}
+        </View>}
+        ListEmptyComponent={<View style={{ paddingVertical: space.xl, gap: space.sm }}><T v="heading">{collection === 'bookmarks' && !bookmarks.length ? 'Пока нет закладок' : 'В курсе совпадений нет'}</T><T muted>{collection === 'bookmarks' && !bookmarks.length ? 'Нажмите значок закладки в словаре или откройте перевод в уроке.' : learnedOnly ? 'Освоенные слова появятся после двух верных повторений. Попробуйте убрать фильтр.' : 'Измените поиск или выберите другую подборку.'}</T></View>}
         keyExtractor={(e) => e.word.id}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ paddingHorizontal: space.lg, paddingBottom: space.xxl }}
         ItemSeparatorComponent={() => <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: c.border }} />}
-        renderItem={({ item: { word } }) => (
+        renderItem={({ item: { word }, index }) => (
           <View style={styles.row}>
             <View style={{ flex: 1, gap: 2 }}>
               <T v="buryat" selectable>
@@ -168,6 +175,8 @@ export default function DictionaryScreen() {
                 {source(word)}
               </T>
               <SynthesisLink id={word.id} phrase={word.buryat} />
+              <Examples key={word.id} id={word.id} title={word.buryat}
+                onExpand={() => list.current?.scrollToIndex({ index, animated: false })} />
               <Row gap={space.xs} style={{ flexWrap: 'wrap' }}>
                 <UnverifiedBadge verified={word.verified} />
                 {showUnverified && word.possible_typo && !word.verified && <UnverifiedBadge verified={false} label="возможна опечатка в книге" />}

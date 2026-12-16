@@ -1,5 +1,5 @@
 ﻿id,kind,buryat,russian,status,url,checkedAt,note
-haalishan,word,һаалишан,доярка,not-reviewed,,,
+haalishan,word,һаалишан,доярка,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 haalta,word,һаалта,препятствие,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 haba,word,һаба,жбан,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 modon-haba,word,модон һаба,деревянная посуда,not-reviewed,,,
@@ -27,7 +27,7 @@ handali,word,һандали,сиденье,source-pair-match,https://buryat-lang
 hongino,word,һонгино,лук,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 unyeen,word,унеэн,корова,not-reviewed,,,
 khuebueuen,word,хүбүүн,мальчик,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-uebgen,word,үбгэн,старик,not-reviewed,,,
+uebgen,word,үбгэн,старик,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning) | Абидуева и Батурова (словарь)
 nuekher,word,нүхэр,друг,source-pair-match,https://zugaa.buryat-lang.ru/,2026-12-16,Пара в таблице разговорника.
 uder,word,үдэр,день,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: үдэр. Написание и значение сверены; проверка носителем остаётся открытой."
 uekhibueuen,word,үхибүүн,ребенок,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -47,7 +47,7 @@ ueueden,word,үүдэн,дверь,source-pair-match,https://nom.buryat-lang.ru/
 ueymoeoen,word,үймөөн,паника,not-reviewed,,,
 oeoedeguy,word,өөдэгүй,негодный,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: өөдэгүй. Написание и значение сверены; проверка носителем остаётся открытой."
 oeoerynkhin,word,өөрынхин,свои,not-reviewed,,,
-oeoekheguey,word,өөхэгүй,без жира,not-reviewed,,,
+oeoekheguey,word,өөхэгүй,без жира,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 zueydoeoel,word,зүйдөөл,сшитый из кусков,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 oeoederkhueue,word,өөдэрхүү,заносчивый,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 oeoekhen,word,өөхэн,сало,not-reviewed,,,
@@ -62,7 +62,7 @@ hara,word,һара,месяц,source-pair-match,https://buryat-lang.ru/,2026-12-
 nimgen,word,нимгэн,тонкий,source-pair-match,https://ru.wiktionary.org/wiki/нимгэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 muelhen,word,мүльһэн,лед,source-pair-match,https://ru.wiktionary.org/wiki/мүльһэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 shere,word,шэрэ,краска,source-pair-match,https://ru.wiktionary.org/wiki/шэрэ,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
-shanga,word,шанга,сильный,not-reviewed,,,
+shanga,word,шанга,сильный,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Абидуева и Батурова (словарь)
 halkhin,word,һалхин,ветер,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khonkho,word,хонхо,звонок,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 duugarkha,word,дуугарха,звенит,not-reviewed,,,
@@ -76,14 +76,14 @@ moyhon,word,мойһон,черемуха,not-reviewed,,,
 oy,word,ой,лес,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 soo,word,соо,в,source-pair-match,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
 tomo,word,томо,большой,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-zhezhe,word,жэжэ,мелкий,not-reviewed,,,
+zhezhe,word,жэжэ,мелкий,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 an,word,ан,зверь,not-reviewed,,,
 bulgan,word,булган,соболь,not-reviewed,,,
 zerlig,word,зэрлиг,дикий,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 amitan,word,амитан,животное,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zhel,word,жэл,год,source-pair-match,https://ru.wiktionary.org/wiki/жэл,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 ene,word,энэ,это,not-reviewed,,,
-alirhan,word,алирһан,брусника,not-reviewed,,,
+alirhan,word,алирһан,брусника,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 elbeg,word,элбэг,много,not-reviewed,,,
 urda-negen-sagta,word,урда нэгэн сагта,однажды,not-reviewed,,,
 nyutag-2,word,нютаг,родное место,not-reviewed,,,
@@ -92,13 +92,13 @@ shodogorkhon-shodon-hueuel,word,шодогорхон шодон һүүл,хво�
 babana-tekhe-eshegen,word,бабана тэхэ эшэгэн,козленок Бабана,not-reviewed,,,
 ekhe-oron,word,эхэ орон,родина,not-reviewed,,,
 baygaali,word,байгаали,природа,source-pair-match,https://ru.wiktionary.org/wiki/байгаали,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
-bayalig,word,баялиг,богатство,not-reviewed,,,
+bayalig,word,баялиг,богатство,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning) | Абидуева и Батурова (словарь)
 uuzham,word,уужам,широкий,not-reviewed,,,
-eber,word,эбэр,рога,not-reviewed,,,
+eber,word,эбэр,рога,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 yamar,word,ямар,какой,source-pair-match,https://zugaa.buryat-lang.ru/topic/questions,2026-12-16,Пара в таблице разговорника.
 yadagarkhan,word,ядагархан,загнутый назад,not-reviewed,,,
 yahan,word,яһан,кость,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-khugshen-ezhy,word,хүгшэн эжы,бабушка,not-reviewed,,,
+khugshen-ezhy,word,хүгшэн эжы,бабушка,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 ueye,word,үе,период,not-reviewed,,,
 nahan,word,наһан,возраст,source-pair-match,https://ru.wiktionary.org/wiki/наһан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 uhan,word,уһан,вода,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -116,8 +116,8 @@ arban-nayma,word,арбан найма,восемнадцать,not-reviewed,,,
 uekhibueud,word,үхибүүд,дети,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: үхибүүд. Написание и значение сверены; проверка носителем остаётся открытой."
 khoeoereldene,word,хөөрэлдэнэ,разговаривют,not-reviewed,,,
 shekhen,word,шэхэн,ухо,source-pair-match,https://ru.wiktionary.org/wiki/шэхэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
-duulakha,word,дуулаха,слышать,not-reviewed,,,
-khudal,word,худал,ложь,not-reviewed,,,
+duulakha,word,дуулаха,слышать,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
+khudal,word,худал,ложь,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning) | Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)
 uenen,word,үнэн,правда,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 ger,word,гэр,дом,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 goyo,word,гоё,красивый,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -311,7 +311,7 @@ nozog,word,нозог,головотяпь,not-reviewed,,,
 dotoroo,word,дотороо,внутри,not-reviewed,,,
 udkhen,word,удхэн,густой,not-reviewed,,,
 noyon,word,ноён,чиновник,not-reviewed,,,
-minaa,word,минаа,плеть,not-reviewed,,,
+minaa,word,минаа,плеть,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 oligtoy,word,олигтой,путный,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
 hokhor,word,һохор,слепой,source-pair-match,https://ru.wiktionary.org/wiki/һохор,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 nokhoy,word,нохой,собака,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -340,7 +340,7 @@ uelgekhe,word,үлгэхэ,вешать,source-pair-match,https://buryat-lang.ru
 uergemzhe,word,үргэмжэ,содержание (на иждивении),not-reviewed,,,
 buekhen,word,бүхэн,каждый,source-pair-match,https://nom.buryat-lang.ru/pronouns-buri-bukhen,2026-12-16,Бурятская форма и русский эквивалент в примере.
 sagaan,word,сагаан,белый,source-pair-match,https://nom.buryat-lang.ru/adjectives-degree-of-quality,2026-12-16,Бурятская форма и русский эквивалент в примере.
-eber-2,word,эбэр,рога,not-reviewed,,,
+eber-2,word,эбэр,рога,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 uengerkhe,word,үнгэрхэ,проходить,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 uetelhen,word,үтэлһэн,престарелый,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 kheregtey,word,хэрэгтэй,нужный,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -351,12 +351,12 @@ ukhaaguey,word,ухаагүй,бестолковый (глупый),source-pair-
 taharshaguey,word,таһаршагүй,неразрывно,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 tooloshoguey,word,тоолошогүй,неисчислимый,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 torokho,word,торохо,спотыкаться,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
-gartakha,word,гартаха,быть проходимым,not-reviewed,,,
+gartakha,word,гартаха,быть проходимым,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 zhargal,word,жаргал,счастье,source-pair-match,https://ru.wiktionary.org/wiki/жаргал,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 medekheguey,word,мэдэхэгүй,не знает,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zobolon,word,зоболон,мучение,not-reviewed,,,
 khemnesheguy,word,хэмнэшэгүй,неизмеримый,corrected-from-source,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой.
-shandagan,word,шандаган,заяц,not-reviewed,,,
+shandagan,word,шандаган,заяц,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (пьесы для детей) | Абидуева и Батурова (пьесы для детей)
 sag,word,саг,время,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 burgaahan,word,бургааһан,кустарник,not-reviewed,,,
 obyoorkhoguy,word,обёорхогуй,не заметить,not-reviewed,,,
@@ -370,7 +370,7 @@ sahan,word,саһан,снег,source-pair-match,https://ru.wiktionary.org/wiki/
 bayarlakha,word,баярлаха,радоваться,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 harshaganakha,word,һаршаганаха,шелестеть,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 ayran-2,word,айран,трусливый,not-reviewed,,,
-khurdan,word,хурдан,быстрый,not-reviewed,,,
+khurdan,word,хурдан,быстрый,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 khaluun,word,халуун,горячий,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 khalyuun,word,халюун,выдра,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 kharuu,word,харуу,скупой,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -402,7 +402,7 @@ amgalan-ueder,word,Амгалан үдэр!,Добрый день!,source-pair-m
 taniiye-ueniney-kharaagueyb,word,Таниие үнинэй хараагүйб,Давно вас не видела.,source-context,https://zugaa.buryat-lang.ru/,2026-12-16,Приветствие. Один из вариантов в строке или адаптация перевода к разговору.
 bi-baha,word,Би баһа,Я тоже.,source-pair-match,https://zugaa.buryat-lang.ru/,2026-12-10,Точное совпадение полной пары реплика—перевод.
 yuu-honin-be,word,Юу һонин бэ?,Какие новости?,source-pair-match,https://zugaa.buryat-lang.ru/,2026-12-10,Точное совпадение полной пары реплика—перевод.
-bayarlaa,word,Баярлаа!,Спасибо!,not-reviewed,,,
+bayarlaa,word,Баярлаа!,Спасибо!,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)
 bayartay,word,Баяртай!,До свидания!,source-pair-match,https://zugaa.buryat-lang.ru/topic/parting,2026-12-16,Пара в таблице разговорника.
 uulzataraa-bayartay,word,Уулзатараа баяртай!,До встречи!,not-reviewed,,,
 bi-seseg-gezhe-nereteyb,word,Би Сэсэг гэжэ нэрэтэйб.,Меня зовут Сэсэг.,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Знакомство. Изменено имя, обращение или состав фразы."
@@ -434,7 +434,7 @@ egeshe,word,эгэшэ,старшая сестра,source-pair-match,https://bur
 dueue-khuebueuen,word,дүү хүбүүн,младший брат,not-reviewed,,,
 dueue-basagan,word,дүү басаган,младшая сестра,source-context,https://zugaa.buryat-lang.ru/topic/family,2026-12-16,"В составе вопроса или ответа о семье. См. также БГУ, 2016, с. 71."
 basagan,word,басаган,дочь,source-pair-match,https://ru.wiktionary.org/wiki/басаган,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
-khuegshen-aba,word,хүгшэн аба,дедушка,not-reviewed,,,
+khuegshen-aba,word,хүгшэн аба,дедушка,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 khuegshen-ezhy,word,хүгшэн эжы,бабушка,source-context,https://zugaa.buryat-lang.ru/topic/family,2026-12-16,"В составе вопроса или ответа о семье. См. также БГУ, 2016, с. 71."
 uebgen-2,word,үбгэн,муж,source-pair-match,https://ru.wiktionary.org/wiki/үбгэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 buuza,word,бууза,буузы,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «бууза». В курсе дано бытовое значение."
@@ -517,10 +517,10 @@ minii,word,минии,мой,source-pair-match,https://ru.wiktionary.org/wiki/м
 obog,word,обог,фамилия,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 ezhy-2,word,эжы,мама,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 tiime-ene-minii-nuekher,word,"Тиимэ, энэ минии нүхэр","да, это мой друг",not-reviewed,,,
-mende,word,Мэндэ,привет,not-reviewed,,,
-nagasa-ezhy,word,нагаса эжы,бабушка,not-reviewed,,,
+mende,word,Мэндэ,привет,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
+nagasa-ezhy,word,нагаса эжы,бабушка,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 shi-khaanakhibshi,word,Ши хаанахибши?,ты откуда родом,not-reviewed,,,
-ta-khaanakhibta,word,Та хаанахибта?,откуда вы родом,not-reviewed,,,
+ta-khaanakhibta,word,Та хаанахибта?,откуда вы родом,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (русско-англо-бурятский разговорник) | Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)
 tere-khaanakhib,word,Тэрэ хаанахиб?,откуда он родом,not-reviewed,,,
 garbal,word,гарбал,происхождение,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 gurban,word,гурбан,три,source-pair-match,https://ru.wiktionary.org/wiki/гурбан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
@@ -558,7 +558,7 @@ shuluun,word,шулуун,камень,source-pair-match,https://nom.buryat-lang
 baga,word,бага,маленький,source-pair-match,https://ru.wiktionary.org/wiki/бага,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 uuzham-2,word,уужам,просторный,not-reviewed,,,
 tahalga,word,таһалга,комната,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
-oron,word,орон,кровать,not-reviewed,,,
+oron,word,орон,кровать,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 sugluulkha,word,суглуулха,собирать,not-reviewed,,,
 hamar,word,һамар,орех,not-reviewed,,,
 urgakha-2,word,ургаха,расти,source-pair-match,https://ru.wiktionary.org/wiki/ургаха,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
@@ -568,17 +568,17 @@ uegloeoe,word,үглөө,утро,source-pair-match,https://ru.wiktionary.org/wi
 ueder,word,үдэр,день,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 tala,word,тала,степь,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 dalay-2,word,далай,море,source-pair-match,https://ru.wiktionary.org/wiki/далай,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
-sakhilgaan,word,сахилгаан,молния,not-reviewed,,,
+sakhilgaan,word,сахилгаан,молния,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Абидуева и Батурова (словарь)
 manan,word,манан,туман,source-pair-match,https://nom.buryat-lang.ru/consonant-N,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 muenoeoeder-dulaan,word,Мүнөөдэр дулаан,сегодня тепло,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
-shono,word,шоно,волк,not-reviewed,,,
+shono,word,шоно,волк,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example) | Абидуева и Батурова (словарь)
 tonshuul,word,тоншуул,дятел,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 melkhey,word,мэлхэй,черепаха,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 toskhon,word,тосхон,деревня,source-pair-match,https://ru.wiktionary.org/wiki/тосхон,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 talmay,word,талмай,площадь,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 amarkha,word,амарха,отдыхать,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 honirkhokho,word,һонирхохо,интересоваться,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
-urda,word,урда,южный,not-reviewed,,,
+urda,word,урда,южный,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)
 khoyto,word,хойто,северный,source-pair-match,https://ru.wiktionary.org/wiki/хойто,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 nyutag-3,word,нютаг,местность,not-reviewed,,,
 khoto,word,хото,город,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
@@ -793,7 +793,7 @@ s-l2-e1-9,sentence,Үхибүүд нэгэ юумэн тухай шэбэнэн 
 s-l2-e1-10,sentence,"Шэхээрээ дуулаһан — худал, нюдөөрөө үзэһэн — үнэн.","Услышанное ушами — ложь, увиденное глазами — правда.",not-reviewed,,,
 s-l2-e1-11,sentence,Γндэр гоё гэрнүүд баригдана.,Строятся высокие красивые дома.,not-reviewed,,,
 s-l2-e1-12,sentence,Эжы намда дулаан бээлэй оёно.,Мама шьёт мне тёплые рукавицы.,not-reviewed,,,
-s-l2-e1-13,sentence,Ёһо заншалта һайндэрнүүд.,Традиционные праздники.,not-reviewed,,,
+s-l2-e1-13,sentence,Ёһо заншалта һайндэрнүүд.,Традиционные праздники.,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 s-l2-e1-14,sentence,Ёһотой хүн.,Порядочный человек.,not-reviewed,,,
 s-l2-e2-1,sentence,Тахяагай дальбараа газаагуур ябана.,,not-reviewed,,,
 s-l2-e2-2,sentence,Манай колхозой таряан һайнаар ургана.,Хлеба нашего колхоза хорошо растут.,not-reviewed,,,
@@ -853,7 +853,7 @@ s-l3-e3-3,sentence,Нэгэл онотой ёһотой.,,not-reviewed,,,
 s-l3-e3-4,sentence,Годлиин оноо.,,not-reviewed,,,
 s-l3-e3-5,sentence,Божо амитан.,,not-reviewed,,,
 s-l3-e3-6,sentence,Боожын ташуур.,,not-reviewed,,,
-s-l3-e3-7,sentence,Һанал бодол.,Мысли.,not-reviewed,,,
+s-l3-e3-7,sentence,Һанал бодол.,Мысли.,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 s-l3-e3-8,sentence,Аргамжын боодол.,Моток верёвки.,not-reviewed,,,
 s-l3-e3-9,sentence,Үндэгэ болгохо.,Сварить яйца.,not-reviewed,,,
 s-l3-e3-10,sentence,Гараа боолгохо.,Перевязать руку.,not-reviewed,,,
@@ -873,19 +873,19 @@ s-l3-e5-3,sentence,Мүргэдэг тэхэ.,Бодливый козёл.,not-r
 s-l3-e5-4,sentence,Ашаа тээхэ.,Перевозить груз.,not-reviewed,,,
 s-l3-e5-5,sentence,Бэшэ нүхэдшни хаанаб?,Где твои другие друзья?,not-reviewed,,,
 s-l3-e5-6,sentence,Бэшэг бэшээ.,Написал письмо.,not-reviewed,,,
-s-l3-e5-7,sentence,Эшэгүй һүхэ.,Топор без топорища.,not-reviewed,,,
+s-l3-e5-7,sentence,Эшэгүй һүхэ.,Топор без топорища.,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 s-l3-e5-8,sentence,Эшээ түхеэрхэ.,Приладить топорище.,not-reviewed,,,
 s-l3-e6-1,sentence,Эжытэеэ зүбшэ.,Посоветуйся с мамой.,not-reviewed,,,
 s-l3-e6-2,sentence,Гоё зүүбшэ.,,not-reviewed,,,
 s-l3-e6-3,sentence,Гэртэм хүргэ.,Проводи меня до дома.,not-reviewed,,,
-s-l3-e6-4,sentence,Хүүргэ бариха.,Строить мост.,not-reviewed,,,
+s-l3-e6-4,sentence,Хүүргэ бариха.,Строить мост.,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)
 s-l3-e6-5,sentence,Түмэр үргэ.,,not-reviewed,,,
 s-l3-e6-6,sentence,Γүргэ дүүргэхэ.,,not-reviewed,,,
 s-l3-e6-7,sentence,Дүрэ хараха.,,not-reviewed,,,
 s-l3-e6-8,sentence,Аашалхаяа дүүрэ.,Хватит капризничать.,not-reviewed,,,
 s-l3-e6-9,sentence,Наранда дүрэхэ.,,not-reviewed,,,
 s-l3-e6-10,sentence,Уһаар дүүрэхэ.,Наполнить водой.,not-reviewed,,,
-s-l4-e1-1,sentence,Манай колхоз олон гахайтай.,В нашем колхозе много свиней.,not-reviewed,,,
+s-l4-e1-1,sentence,Манай колхоз олон гахайтай.,В нашем колхозе много свиней.,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,2026-12-16,Автоматическое совпадение пары в корпусе. Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)
 s-l4-e1-2,sentence,Үбэл гахайнууд дулаан байрада байдаг.,Зимой свиньи живут в тёплом помещении.,not-reviewed,,,
 s-l4-e1-3,sentence,Гахайшан гахай һайнаар тэжээнэ.,Свинарь хорошо кормит свиней.,not-reviewed,,,
 s-l4-e1-4,sentence,"Айл зайха албатай, архи ууха ажалтай.",,not-reviewed,,,

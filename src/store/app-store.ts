@@ -10,6 +10,7 @@ import {
   completeLesson,
   completeListening,
   completeReview,
+  completeStory,
   goalDaysFromXp,
   initialProgress,
   joinEvent,
@@ -80,6 +81,7 @@ type AppState = {
   finishReview: (r: { xp: number; grades: Record<string, Grade> }) => void;
   spendHeart: () => void;
   finishListening: (lessonId: string) => void;
+  finishStory: (id: string, score: number) => void;
   finishEvent: (season: string) => void;
   resetProgress: () => void;
 };
@@ -100,6 +102,7 @@ export const useAppStore = create<AppState>()(
       updateSettings: (patch) => set((s) => ({ settings: { ...s.settings, ...patch } })),
       finishLesson: (r) => set((s) => ({ progress: withQuests(completeLesson(s.progress, r, dateKey(), s.settings.dailyGoal), s.settings.dailyGoal) })),
       finishReview: (r) => set((s) => ({ progress: withQuests(completeReview(s.progress, r, dateKey(), s.settings.dailyGoal), s.settings.dailyGoal) })),
+      finishStory: (id, score) => set((s) => ({ progress: withQuests(completeStory(s.progress, id, score, dateKey(), s.settings.dailyGoal), s.settings.dailyGoal) })),
       finishEvent: (season) => set((s) => ({ progress: joinEvent(s.progress, season, dateKey()) })),
       spendHeart: () => set((s) => ({ progress: loseHeart(s.progress, dateKey()) })),
       finishListening: (lessonId) => set((s) => ({ progress: withQuests(completeListening(s.progress, lessonId, dateKey(), s.settings.dailyGoal), s.settings.dailyGoal) })),

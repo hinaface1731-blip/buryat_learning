@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-16",
-  "method": "Сверка с источниками. source-context допускает редактуру русского перевода и чтение таблиц. pattern обозначает авторскую конструкцию без подтверждения всей пары. verified не меняется.",
+  "method": "Сверка с источниками. source-context допускает редактуру русского перевода и чтение таблиц. pattern обозначает авторскую конструкцию без подтверждения всей пары. verified не меняется. Совпадения в параллельных корпусах отмечены отдельно в поле note и требуют редакторской проверки.",
   "entries": [
     {
       "id": "haalta",
@@ -6621,6 +6621,306 @@
       "note": "Модель выражения места или состояния.",
       "status": "pattern",
       "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "haalishan",
+      "kind": "word",
+      "buryat": "һаалишан",
+      "russian": "доярка",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "uebgen",
+      "kind": "word",
+      "buryat": "үбгэн",
+      "russian": "старик",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning) | Абидуева и Батурова (словарь)"
+    },
+    {
+      "id": "oeoekheguey",
+      "kind": "word",
+      "buryat": "өөхэгүй",
+      "russian": "без жира",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "shanga",
+      "kind": "word",
+      "buryat": "шанга",
+      "russian": "сильный",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Абидуева и Батурова (словарь)"
+    },
+    {
+      "id": "zhezhe",
+      "kind": "word",
+      "buryat": "жэжэ",
+      "russian": "мелкий",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "alirhan",
+      "kind": "word",
+      "buryat": "алирһан",
+      "russian": "брусника",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "bayalig",
+      "kind": "word",
+      "buryat": "баялиг",
+      "russian": "богатство",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning) | Абидуева и Батурова (словарь)"
+    },
+    {
+      "id": "eber",
+      "kind": "word",
+      "buryat": "эбэр",
+      "russian": "рога",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "khugshen-ezhy",
+      "kind": "word",
+      "buryat": "хүгшэн эжы",
+      "russian": "бабушка",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "duulakha",
+      "kind": "word",
+      "buryat": "дуулаха",
+      "russian": "слышать",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "khudal",
+      "kind": "word",
+      "buryat": "худал",
+      "russian": "ложь",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning) | Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)"
+    },
+    {
+      "id": "minaa",
+      "kind": "word",
+      "buryat": "минаа",
+      "russian": "плеть",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "eber-2",
+      "kind": "word",
+      "buryat": "эбэр",
+      "russian": "рога",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "gartakha",
+      "kind": "word",
+      "buryat": "гартаха",
+      "russian": "быть проходимым",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "shandagan",
+      "kind": "word",
+      "buryat": "шандаган",
+      "russian": "заяц",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (пьесы для детей) | Абидуева и Батурова (пьесы для детей)"
+    },
+    {
+      "id": "khurdan",
+      "kind": "word",
+      "buryat": "хурдан",
+      "russian": "быстрый",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "bayarlaa",
+      "kind": "word",
+      "buryat": "Баярлаа!",
+      "russian": "Спасибо!",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)"
+    },
+    {
+      "id": "khuegshen-aba",
+      "kind": "word",
+      "buryat": "хүгшэн аба",
+      "russian": "дедушка",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "mende",
+      "kind": "word",
+      "buryat": "Мэндэ",
+      "russian": "привет",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "nagasa-ezhy",
+      "kind": "word",
+      "buryat": "нагаса эжы",
+      "russian": "бабушка",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "ta-khaanakhibta",
+      "kind": "word",
+      "buryat": "Та хаанахибта?",
+      "russian": "откуда вы родом",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (русско-англо-бурятский разговорник) | Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)"
+    },
+    {
+      "id": "oron",
+      "kind": "word",
+      "buryat": "орон",
+      "russian": "кровать",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "sakhilgaan",
+      "kind": "word",
+      "buryat": "сахилгаан",
+      "russian": "молния",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Абидуева и Батурова (словарь)"
+    },
+    {
+      "id": "shono",
+      "kind": "word",
+      "buryat": "шоно",
+      "russian": "волк",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example) | Абидуева и Батурова (словарь)"
+    },
+    {
+      "id": "urda",
+      "kind": "word",
+      "buryat": "урда",
+      "russian": "южный",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь meaning)"
+    },
+    {
+      "id": "s-l2-e1-13",
+      "kind": "sentence",
+      "buryat": "Ёһо заншалта һайндэрнүүд.",
+      "russian": "Традиционные праздники.",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "s-l3-e3-7",
+      "kind": "sentence",
+      "buryat": "Һанал бодол.",
+      "russian": "Мысли.",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "s-l3-e5-7",
+      "kind": "sentence",
+      "buryat": "Эшэгүй һүхэ.",
+      "russian": "Топор без топорища.",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "s-l3-e6-4",
+      "kind": "sentence",
+      "buryat": "Хүүргэ бариха.",
+      "russian": "Строить мост.",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (словарь example)"
+    },
+    {
+      "id": "s-l4-e1-1",
+      "kind": "sentence",
+      "buryat": "Манай колхоз олон гахайтай.",
+      "russian": "В нашем колхозе много свиней.",
+      "status": "source-pair-match",
+      "url": "https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus",
+      "checkedAt": "2026-12-16",
+      "note": "Автоматическое совпадение пары в корпусе. Buryat Translation (татоеба) | Абидуева и Батурова (татоеба)"
     }
   ]
 }

@@ -294,3 +294,74 @@ test('previous beta graduates continue with numbers and keep their first 24 less
   await page.reload();
   await expect(page.getByRole('button', { name: 'Закрыть урок' })).toBeVisible();
 });
+
+test('story hints, correction, library and best score survive reload', async ({ page }) => {
+  await seed(page, { 'buryat-mvp/v1': state });
+  await page.goto('./practice');
+  const tap = (name: string) => page.getByRole('button', { name, exact: true }).click();
+  await tap('Все истории');
+  await tap('Читать · Чай для двоих');
+  await tap('һүтэй · показать перевод');
+  await expect(page.getByText('һүтэй — с молоком')).toBeVisible();
+  await tap('Скрыть перевод');
+  await tap('Чай с молоком');
+  await tap('Дальше');
+  await tap('Чай');
+  await expect(page.getByText('Верный ответ — Воду')).toBeVisible();
+  await tap('Дальше');
+  await tap('Хлеб');
+  await tap('Финал');
+  await expect(page.getByText(/2 из 3.*6 XP/)).toBeVisible();
+  await tap('Прочитать снова');
+  for (const [answer, next] of [['Чай с молоком', 'Дальше'], ['Воду', 'Дальше'], ['Хлеб', 'Финал']]) {
+    await tap(answer);
+    await tap(next);
+  }
+  await expect(page.getByText(/3 из 3.*3 XP/)).toBeVisible();
+  await tap('Все истории');
+  await expect(page.getByText('3/24', { exact: true })).toBeVisible();
+  await page.reload();
+  await expect(page.getByText('3/24', { exact: true })).toBeVisible();
+});
+
+test('dictionary examples stay local until the user requests Burlang', async ({ page }) => {
+  const calls: string[] = [];
+  await page.route('https://burlang.ru/api/v1/**', async route => {
+    const url = new URL(route.request().url());
+    const word = url.searchParams.get('q')!;
+    calls.push(word);
+    if (word !== 'нохой') return route.abort();
+    await route.fulfill({ json: { translations: url.pathname.includes('buryat-word') ? [{ value: 'собака, пёс.' }] : [] },
+      headers: { 'Access-Control-Allow-Origin': '*' } });
+  });
+  await page.goto('./dictionary');
+  await expect(page.getByText('Слово дня')).toBeVisible();
+  const search = page.getByLabel('Поиск по словарю');
+  await search.fill('нохой');
+  await page.getByRole('button', { name: 'Примеры · нохой', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'хара · показать перевод', exact: true })).toBeVisible();
+  expect(calls).toEqual([]);
+  await page.getByRole('button', { name: /Искать «нохой» в Burlang/ }).click();
+  await expect(page.getByText('собака, пёс.')).toBeVisible();
+  expect(calls).toEqual(['нохой', 'нохой']);
+  await search.fill('һү');
+  await page.getByRole('button', { name: /Искать «һү» в Burlang/ }).click();
+  await expect(page.getByText(/Не удалось связаться с Burlang/)).toBeVisible();
+  await expect(page.getByText('собака, пёс.')).toHaveCount(0);
+});
+
+test('practice prioritizes a missed word and offers recall on the second visit', async ({ page }) => {
+  const cards = { nokhoy: { ease: 1.9, interval: 1, reps: 1, lapses: 1, due: '2026-10-01', lastReviewed: '2026-09-30' } };
+  await seed(page, { 'buryat-mvp/v1': JSON.stringify({ version: 7, state: { settings, progress: { ...progress, cards } } }) });
+  await page.goto('./practice');
+  await page.getByRole('button', { name: 'Работа над ошибками' }).click();
+  await expect(page.getByText('Соберите слово из букв')).toBeVisible();
+  const tap = (name: string) => page.getByRole('button', { name, exact: true, disabled: false }).last().click();
+  for (const letter of 'нохой') await tap(letter);
+  await tap('Проверить');
+  await tap('Дальше');
+  await expect(page.getByText('Повторение завершено', { exact: true })).toBeVisible();
+  await page.goto('./practice');
+  await expect(page.getByRole('button', { name: 'Все истории' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Работа над ошибками' })).toHaveCount(0);
+});

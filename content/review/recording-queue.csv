@@ -41,7 +41,7 @@ bi-basagatayb,Би басагатайб.,У меня есть дочь.,12,text 
 dueue-basagan,дүү басаган,младшая сестра,12,source-checked; native review needed,false,assets/audio/dueue-basagan.m4a,,,,,,not-recorded
 egeshe,эгэшэ,старшая сестра,12,source-checked; native review needed,false,assets/audio/egeshe.m4a,,,,,,not-recorded
 ene-minii-khuegshen-ezhy,Энэ минии хүгшэн эжы.,Это моя бабушка.,12,text review needed,false,assets/audio/ene-minii-khuegshen-ezhy.m4a,,,,,,not-recorded
-khuegshen-aba,хүгшэн аба,дедушка,12,text review needed,false,assets/audio/khuegshen-aba.m4a,,,,,,not-recorded
+khuegshen-aba,хүгшэн аба,дедушка,12,source-checked; native review needed,false,assets/audio/khuegshen-aba.m4a,,,,,,not-recorded
 khuegshen-ezhy,хүгшэн эжы,бабушка,12,source-checked; native review needed,false,assets/audio/khuegshen-ezhy.m4a,,,,,,not-recorded
 uebgen-2,үбгэн,муж,12,source-checked; native review needed,false,assets/audio/uebgen-2.m4a,,,,,,not-recorded
 uekhibueuedtey-guet,Үхибүүдтэй гүт?,У вас есть дети?,12,text review needed,false,assets/audio/uekhibueuedtey-guet.m4a,,,,,,not-recorded
@@ -305,7 +305,7 @@ t-visit-l3-w2,Тиимэ.,Да.,75,source-checked; native review needed,false,as
 t-visit-l3-w3,Та волейбол наададаг гүт?,Вы играете в волейбол?,75,source-checked; native review needed,false,assets/audio/t-visit-l3-w3.m4a,,,,,,not-recorded
 t-visit-l3-w4,Би волейбол наадаха дуратайб.,Я люблю играть в волейбол.,75,source-checked; native review needed,false,assets/audio/t-visit-l3-w4.m4a,,,,,,not-recorded
 t-visit-l4-w7,Уулзатараа!,До встречи!,76,source-checked; native review needed,false,assets/audio/t-visit-l4-w7.m4a,,,,,,not-recorded
-haalishan,һаалишан,доярка,98,text review needed,false,assets/audio/haalishan.m4a,,,,,,not-recorded
+haalishan,һаалишан,доярка,98,source-checked; native review needed,false,assets/audio/haalishan.m4a,,,,,,not-recorded
 haalta,һаалта,препятствие,98,source-checked; native review needed,false,assets/audio/haalta.m4a,,,,,,not-recorded
 haba,һаба,жбан,98,source-checked; native review needed,false,assets/audio/haba.m4a,,,,,,not-recorded
 habar,һабар,лапа,98,source-checked; native review needed,false,assets/audio/habar.m4a,,,,,,not-recorded
@@ -327,7 +327,7 @@ ham,һам,гребень,102,source-checked; native review needed,false,assets/
 hambay,һамбай,челка,102,source-checked; native review needed,false,assets/audio/hambay.m4a,,,,,,not-recorded
 handali,һандали,сиденье,102,source-checked; native review needed,false,assets/audio/handali.m4a,,,,,,not-recorded
 khuebueuen,хүбүүн,мальчик,103,source-checked; native review needed,false,assets/audio/khuebueuen.m4a,,,,,,not-recorded
-uebgen,үбгэн,старик,103,text review needed,false,assets/audio/uebgen.m4a,,,,,,not-recorded
+uebgen,үбгэн,старик,103,source-checked; native review needed,false,assets/audio/uebgen.m4a,,,,,,not-recorded
 gueroeoehen,гүрөөһэн,косуля,104,text review needed,false,assets/audio/gueroeoehen.m4a,,,,,,not-recorded
 khuebshe,хүбшэ,горный хребет,104,source-checked; native review needed,false,assets/audio/khuebshe.m4a,,,,,,not-recorded
 uekhibueuen,үхибүүн,ребенок,104,source-checked; native review needed,false,assets/audio/uekhibueuen.m4a,,,,,,not-recorded
@@ -340,7 +340,7 @@ uelen,үлэн,голодный,106,source-checked; native review needed,false,a
 ueymoeoen,үймөөн,паника,106,text review needed,false,assets/audio/ueymoeoen.m4a,,,,,,not-recorded
 oeoedeguy,өөдэгүй,негодный,107,source-checked; native review needed,false,assets/audio/oeoedeguy.m4a,,,,,,not-recorded
 oeoederkhueue,өөдэрхүү,заносчивый,107,source-checked; native review needed,false,assets/audio/oeoederkhueue.m4a,,,,,,not-recorded
-oeoekheguey,өөхэгүй,без жира,107,text review needed,false,assets/audio/oeoekheguey.m4a,,,,,,not-recorded
+oeoekheguey,өөхэгүй,без жира,107,source-checked; native review needed,false,assets/audio/oeoekheguey.m4a,,,,,,not-recorded
 oeoerynkhin,өөрынхин,свои,107,text review needed,false,assets/audio/oeoerynkhin.m4a,,,,,,not-recorded
 zueydoeoel,зүйдөөл,сшитый из кусков,107,source-checked; native review needed,false,assets/audio/zueydoeoel.m4a,,,,,,not-recorded
 oeoekhen,өөхэн,сало,108,text review needed,false,assets/audio/oeoekhen.m4a,,,,,,not-recorded
@@ -348,7 +348,7 @@ hueuelshyn,һүүлшын,последний,109,source-checked; native review n
 nimgen,нимгэн,тонкий,109,source-checked; native review needed,false,assets/audio/nimgen.m4a,,,,,,not-recorded
 khonkho,хонхо,звонок,110,source-checked; native review needed,false,assets/audio/khonkho.m4a,,,,,,not-recorded
 muelhen,мүльһэн,лед,110,source-checked; native review needed,false,assets/audio/muelhen.m4a,,,,,,not-recorded
-shanga,шанга,сильный,110,text review needed,false,assets/audio/shanga.m4a,,,,,,not-recorded
+shanga,шанга,сильный,110,source-checked; native review needed,false,assets/audio/shanga.m4a,,,,,,not-recorded
 shere,шэрэ,краска,110,source-checked; native review needed,false,assets/audio/shere.m4a,,,,,,not-recorded
 duugarkha,дуугарха,звенит,111,text review needed,false,assets/audio/duugarkha.m4a,,,,,,not-recorded
 narhan,нарһан,сосна,111,text review needed,false,assets/audio/narhan.m4a,,,,,,not-recorded
@@ -361,8 +361,8 @@ urgadag,ургадаг,растет,112,text review needed,false,assets/audio/ur
 an,ан,зверь,113,text review needed,false,assets/audio/an.m4a,,,,,,not-recorded
 bulgan,булган,соболь,113,text review needed,false,assets/audio/bulgan.m4a,,,,,,not-recorded
 zerlig,зэрлиг,дикий,113,source-checked; native review needed,false,assets/audio/zerlig.m4a,,,,,,not-recorded
-zhezhe,жэжэ,мелкий,113,text review needed,false,assets/audio/zhezhe.m4a,,,,,,not-recorded
-alirhan,алирһан,брусника,114,text review needed,false,assets/audio/alirhan.m4a,,,,,,not-recorded
+zhezhe,жэжэ,мелкий,113,source-checked; native review needed,false,assets/audio/zhezhe.m4a,,,,,,not-recorded
+alirhan,алирһан,брусника,114,source-checked; native review needed,false,assets/audio/alirhan.m4a,,,,,,not-recorded
 elbeg,элбэг,много,114,text review needed,false,assets/audio/elbeg.m4a,,,,,,not-recorded
 ene,энэ,это,114,text review needed,false,assets/audio/ene.m4a,,,,,,not-recorded
 zhel,жэл,год,114,source-checked; native review needed,false,assets/audio/zhel.m4a,,,,,,not-recorded
@@ -370,8 +370,8 @@ babana-tekhe-eshegen,бабана тэхэ эшэгэн,козленок Баб�
 bayan,баян,богатый,115,source-checked; native review needed,false,assets/audio/bayan.m4a,,,,,,not-recorded
 shodogorkhon-shodon-hueuel,шодогорхон шодон һүүл,хвост трубой,115,text review needed,false,assets/audio/shodogorkhon-shodon-hueuel.m4a,,,,,,not-recorded
 urda-negen-sagta,урда нэгэн сагта,однажды,115,text review needed,false,assets/audio/urda-negen-sagta.m4a,,,,,,not-recorded
-bayalig,баялиг,богатство,116,text review needed,false,assets/audio/bayalig.m4a,,,,,,not-recorded
-eber,эбэр,рога,116,text review needed,false,assets/audio/eber.m4a,,,,,,not-recorded
+bayalig,баялиг,богатство,116,source-checked; native review needed,false,assets/audio/bayalig.m4a,,,,,,not-recorded
+eber,эбэр,рога,116,source-checked; native review needed,false,assets/audio/eber.m4a,,,,,,not-recorded
 ekhe-oron,эхэ орон,родина,116,text review needed,false,assets/audio/ekhe-oron.m4a,,,,,,not-recorded
 uuzham,уужам,широкий,116,text review needed,false,assets/audio/uuzham.m4a,uuzham-2,,,,,not-recorded
 nahan,наһан,возраст,117,source-checked; native review needed,false,assets/audio/nahan.m4a,,,,,,not-recorded
@@ -387,8 +387,8 @@ shebenen,шэбэнэн,шепотомI,119,text review needed,false,assets/audi
 arban-nayma,арбан найма,восемнадцать,120,text review needed,false,assets/audio/arban-nayma.m4a,,,,,,not-recorded
 khoeoereldene,хөөрэлдэнэ,разговаривют,120,text review needed,false,assets/audio/khoeoereldene.m4a,,,,,,not-recorded
 uekhibueud,үхибүүд,дети,120,source-checked; native review needed,false,assets/audio/uekhibueud.m4a,uekhibueued,,,,,not-recorded
-duulakha,дуулаха,слышать,121,text review needed,false,assets/audio/duulakha.m4a,,,,,,not-recorded
-khudal,худал,ложь,121,text review needed,false,assets/audio/khudal.m4a,,,,,,not-recorded
+duulakha,дуулаха,слышать,121,source-checked; native review needed,false,assets/audio/duulakha.m4a,,,,,,not-recorded
+khudal,худал,ложь,121,source-checked; native review needed,false,assets/audio/khudal.m4a,,,,,,not-recorded
 uenen,үнэн,правда,121,source-checked; native review needed,false,assets/audio/uenen.m4a,,,,,,not-recorded
 barigdana,баригдана,строится,122,text review needed,false,assets/audio/barigdana.m4a,,,,,,not-recorded
 beeley,бээлэй,варежка,122,text review needed,false,assets/audio/beeley.m4a,,,,,,not-recorded
@@ -562,7 +562,7 @@ hanaatay,һанаатай,имеющий какую-то мысль,162,text rev
 nozog,нозог,головотяпь,162,text review needed,false,assets/audio/nozog.m4a,,,,,,not-recorded
 tuerehen,түрэһэн,родной,162,source-checked; native review needed,false,assets/audio/tuerehen.m4a,,,,,,not-recorded
 hokhor,һохор,слепой,163,source-checked; native review needed,false,assets/audio/hokhor.m4a,,,,,,not-recorded
-minaa,минаа,плеть,163,text review needed,false,assets/audio/minaa.m4a,,,,,,not-recorded
+minaa,минаа,плеть,163,source-checked; native review needed,false,assets/audio/minaa.m4a,,,,,,not-recorded
 noyon,ноён,чиновник,163,text review needed,false,assets/audio/noyon.m4a,,,,,,not-recorded
 oligtoy,олигтой,путный,163,source-checked; native review needed,false,assets/audio/oligtoy.m4a,,,,,,not-recorded
 khabshakha,хабшаха,давить,164,text review needed,false,assets/audio/khabshakha.m4a,,,,,,not-recorded
@@ -583,7 +583,7 @@ deere,дээрэ,на,167,source-checked; native review needed,false,assets/audi
 ekhe-esege,эхэ эсэгэ,мать с отцом,167,text review needed,false,assets/audio/ekhe-esege.m4a,,,,,,not-recorded
 khuendy,хүнды,пустота,167,text review needed,false,assets/audio/khuendy.m4a,,,,,,not-recorded
 buekhen,бүхэн,каждый,168,source-checked; native review needed,false,assets/audio/buekhen.m4a,,,,,,not-recorded
-eber-2,эбэр,рога,168,text review needed,false,assets/audio/eber-2.m4a,,,,,,not-recorded
+eber-2,эбэр,рога,168,source-checked; native review needed,false,assets/audio/eber-2.m4a,,,,,,not-recorded
 uelgekhe,үлгэхэ,вешать,168,source-checked; native review needed,false,assets/audio/uelgekhe.m4a,,,,,,not-recorded
 uergemzhe,үргэмжэ,содержание (на иждивении),168,text review needed,false,assets/audio/uergemzhe.m4a,,,,,,not-recorded
 gay,гай,беда,169,source-checked; native review needed,false,assets/audio/gay.m4a,,,,,,not-recorded
@@ -596,7 +596,7 @@ tooloshoguey,тоолошогүй,неисчислимый,170,source-checked; n
 torokho,торохо,спотыкаться,170,source-checked; native review needed,false,assets/audio/torokho.m4a,,,,,,not-recorded
 ukhaaguey,ухаагүй,бестолковый (глупый),170,source-checked; native review needed,false,assets/audio/ukhaaguey.m4a,,,,,,not-recorded
 uragshaguey,урагшагүй,неудачный (безуспешный),170,source-checked; native review needed,false,assets/audio/uragshaguey.m4a,,,,,,not-recorded
-gartakha,гартаха,быть проходимым,171,text review needed,false,assets/audio/gartakha.m4a,,,,,,not-recorded
+gartakha,гартаха,быть проходимым,171,source-checked; native review needed,false,assets/audio/gartakha.m4a,,,,,,not-recorded
 khemnesheguy,хэмнэшэгүй,неизмеримый,171,source-checked; native review needed,false,assets/audio/khemnesheguy.m4a,,,,,,not-recorded
 medekheguey,мэдэхэгүй,не знает,171,source-checked; native review needed,false,assets/audio/medekheguey.m4a,,,,,,not-recorded
 zhargal,жаргал,счастье,171,source-checked; native review needed,false,assets/audio/zhargal.m4a,,,,,,not-recorded
@@ -611,14 +611,14 @@ uber,убэр,передняя или солнечная сторона,173,text
 ayran-2,айран,трусливый,174,text review needed,false,assets/audio/ayran-2.m4a,,,,,,not-recorded
 bayarlakha,баярлаха,радоваться,174,source-checked; native review needed,false,assets/audio/bayarlakha.m4a,,,,,,not-recorded
 harshaganakha,һаршаганаха,шелестеть,174,source-checked; native review needed,false,assets/audio/harshaganakha.m4a,,,,,,not-recorded
-khurdan,хурдан,быстрый,174,text review needed,false,assets/audio/khurdan.m4a,,,,,,not-recorded
+khurdan,хурдан,быстрый,174,source-checked; native review needed,false,assets/audio/khurdan.m4a,,,,,,not-recorded
 arkhi,архи,водка (спиртное),dictionary,text review needed,true,assets/audio/arkhi.m4a,,,,,,not-recorded
 bara,бара,усил. частица очень,dictionary,source-checked; native review needed,false,assets/audio/bara.m4a,,,,,,not-recorded
 beley,бэлэй,связка выражает прошедшее время,dictionary,source-checked; native review needed,false,assets/audio/beley.m4a,,,,,,not-recorded
 buda,Буда,хүнэй нэрэ,dictionary,source-checked; native review needed,false,assets/audio/buda.m4a,,,,,,not-recorded
 dara,дара,усилит. част. очень,dictionary,source-checked; native review needed,false,assets/audio/dara.m4a,,,,,,not-recorded
 han,һан,усилит. частица при глагол,dictionary,source-checked; native review needed,false,assets/audio/han.m4a,,,,,,not-recorded
-khugshen-ezhy,хүгшэн эжы,бабушка,dictionary,text review needed,true,assets/audio/khugshen-ezhy.m4a,,,,,,not-recorded
+khugshen-ezhy,хүгшэн эжы,бабушка,dictionary,source-checked; native review needed,true,assets/audio/khugshen-ezhy.m4a,,,,,,not-recorded
 khuyten,хуйтэн,холодный,dictionary,source-checked; native review needed,true,assets/audio/khuyten.m4a,,,,,,not-recorded
 tere,тэрэ,указ. местоим. тот,dictionary,source-checked; native review needed,false,assets/audio/tere.m4a,,,,,,not-recorded
 uda,уда,част. усилит. при глагол. часто соответ. приставке раз-,dictionary,text review needed,false,assets/audio/uda.m4a,,,,,,not-recorded

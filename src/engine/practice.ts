@@ -5,7 +5,7 @@ import type { Conversation } from '@/content/schema';
 import type { Card } from '@/srs/sm2';
 
 import { buildReview } from './lesson';
-import { categorize, dialogueScene, listenAndChoose, matchPairs, minimalPairChoose, multipleChoice, speakRepeat } from './exercises';
+import { buildPhrase, spellWord, categorize, dialogueScene, listenAndChoose, matchPairs, minimalPairChoose, multipleChoice, speakRepeat } from './exercises';
 import { itemFromWord } from './pool';
 import type { Pools } from './pool';
 import { createRng, sample, shuffle, type Rng } from './rng';
@@ -80,16 +80,32 @@ export function buildGrammar(content: Content, pools: Pools, opts: PracticeOptio
 /** Слабые места: слова с ошибками в истории, сначала самые трудные. */
 export function weakIds(cards: Record<string, Card>, limit = 15): string[] {
   return Object.entries(cards)
-    .filter(([, c]) => c.lapses > 0 || c.ease < 2.3)
-    .sort(([, a], [, b]) => b.lapses - a.lapses || a.ease - b.ease)
+    .filter(([, c]) => c.reps < 2 && (c.lapses > 0 || c.ease < 2.3))
+    .sort(([, a], [, b]) => a.reps - b.reps || b.lapses - a.lapses || a.ease - b.ease)
     .slice(0, limit)
     .map(([id]) => id);
 }
 
+export function pendingMistakes(content: Content, pools: Pools, cards: Record<string, Card>) {
+  return weakIds(cards, Infinity).filter(id => {
+    const sentence = content.sentenceById.get(id);
+    return pools.itemById.has(id) || (sentence?.translation && !sentence.excluded);
+  });
+}
+
 export function buildMistakes(content: Content, pools: Pools, opts: PracticeOptions): Exercise[] {
-  const ids = weakIds(opts.cards).filter((id) => pools.itemById.has(id) || content.sentenceById.has(id));
-  const repsById = Object.fromEntries(ids.map((id) => [id, opts.cards[id].reps]));
-  return buildReview(ids, content, pools, { hasAudio: opts.hasAudio, repsById, seed: opts.seed });
+  const ids = pendingMistakes(content, pools, opts.cards).slice(0, PRACTICE_SIZE);
+  const rng = createRng(opts.seed);
+  return ids.flatMap((id): Exercise[] => {
+    const item = pools.itemById.get(id);
+    const reps = opts.cards[id].reps;
+    // First recognise a missed word. On the second visit, reconstruct it from memory.
+    if (item && reps === 1) {
+      const exercise = buildPhrase(item, rng, 'control') ?? spellWord(item, [pools.courseItems], rng, 'control');
+      if (exercise) return [exercise];
+    }
+    return buildReview([id], content, pools, { hasAudio: opts.hasAudio, repsById: { [id]: reps }, seed: opts.seed });
+  });
 }
 
 /** Сцена разговора отдельно от урока: те же реплики, другие варианты ответа. */

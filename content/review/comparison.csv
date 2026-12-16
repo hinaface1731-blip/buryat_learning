@@ -1,5 +1,5 @@
 ﻿id,kind,buryat,russian,published,status,reference,formOccurrences
-haalishan,word,һаалишан,доярка,no,unresolved,,
+haalishan,word,һаалишан,доярка,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 haalta,word,һаалта,препятствие,no,source-pair-match,https://buryat-lang.ru/,"Практикум С. Г. Ошорова, 2017, PDF 84"
 haba,word,һаба,жбан,no,source-pair-match,https://buryat-lang.ru/,
 modon-haba,word,модон һаба,деревянная посуда,no,unresolved,,
@@ -27,7 +27,7 @@ handali,word,һандали,сиденье,no,source-pair-match,https://buryat-l
 hongino,word,һонгино,лук,yes,source-pair-match,https://nom.buryat-lang.ru/synharmonism,"https://nom.buryat-lang.ru/synharmonism | Практикум С. Г. Ошорова, 2017, PDF 43"
 unyeen,word,унеэн,корова,no,unresolved,,
 khuebueuen,word,хүбүүн,мальчик,no,source-pair-match,https://nom.buryat-lang.ru/sounds,https://nom.buryat-lang.ru/plural | https://nom.buryat-lang.ru/sounds | https://nom.buryat-lang.ru/adjectives-comparative-degree
-uebgen,word,үбгэн,старик,no,form-only,,"https://zugaa.buryat-lang.ru/topic/family | Начальный курс БГУ, 2016, PDF 22 | Начальный курс БГУ, 2016, PDF 48"
+uebgen,word,үбгэн,старик,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,"https://zugaa.buryat-lang.ru/topic/family | Начальный курс БГУ, 2016, PDF 22 | Начальный курс БГУ, 2016, PDF 48"
 nuekher,word,нүхэр,друг,no,source-pair-match,https://zugaa.buryat-lang.ru/,https://nom.buryat-lang.ru/sentences | https://nom.buryat-lang.ru/plural | https://zugaa.buryat-lang.ru/topic/human
 uder,word,үдэр,день,yes,corrected-from-source,https://buryat-lang.ru/,https://nom.buryat-lang.ru/genitive | https://nom.buryat-lang.ru/genitive-participle | https://nom.buryat-lang.ru/pronouns-buri-bukhen
 uekhibueuen,word,үхибүүн,ребенок,no,source-pair-match,https://nom.buryat-lang.ru/short-vowels,"https://nom.buryat-lang.ru/short-vowels | Начальный курс БГУ, 2016, PDF 9 | Начальный курс БГУ, 2016, PDF 16"
@@ -47,7 +47,7 @@ ueueden,word,үүдэн,дверь,yes,source-pair-match,https://nom.buryat-lang
 ueymoeoen,word,үймөөн,паника,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 31"
 oeoedeguy,word,өөдэгүй,негодный,no,corrected-from-source,https://buryat-lang.ru/,
 oeoerynkhin,word,өөрынхин,свои,no,unresolved,,
-oeoekheguey,word,өөхэгүй,без жира,no,unresolved,,
+oeoekheguey,word,өөхэгүй,без жира,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 zueydoeoel,word,зүйдөөл,сшитый из кусков,no,source-pair-match,https://buryat-lang.ru/,"Практикум С. Г. Ошорова, 2017, PDF 31"
 oeoederkhueue,word,өөдэрхүү,заносчивый,no,source-pair-match,https://buryat-lang.ru/,
 oeoekhen,word,өөхэн,сало,no,form-only,,"https://nom.buryat-lang.ru/long-vowels | https://nom.buryat-lang.ru/sounds | Начальный курс БГУ, 2016, PDF 9"
@@ -62,7 +62,7 @@ hara,word,һара,месяц,no,source-pair-match,https://buryat-lang.ru/,"http
 nimgen,word,нимгэн,тонкий,no,source-pair-match,https://ru.wiktionary.org/wiki/нимгэн,"Практикум С. Г. Ошорова, 2017, PDF 32 | Практикум С. Г. Ошорова, 2017, PDF 63 | Практикум С. Г. Ошорова, 2017, PDF 84"
 muelhen,word,мүльһэн,лед,no,source-pair-match,https://ru.wiktionary.org/wiki/мүльһэн,"Начальный курс БГУ, 2016, PDF 119 | Практикум С. Г. Ошорова, 2017, PDF 35 | Практикум С. Г. Ошорова, 2017, PDF 111"
 shere,word,шэрэ,краска,no,source-pair-match,https://ru.wiktionary.org/wiki/шэрэ,"https://nom.buryat-lang.ru/sentences | Начальный курс БГУ, 2016, PDF 13 | Практикум С. Г. Ошорова, 2017, PDF 90"
-shanga,word,шанга,сильный,no,form-only,,"https://zugaa.buryat-lang.ru/topic/feelings | Начальный курс БГУ, 2016, PDF 51 | Начальный курс БГУ, 2016, PDF 87"
+shanga,word,шанга,сильный,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,"https://zugaa.buryat-lang.ru/topic/feelings | Начальный курс БГУ, 2016, PDF 51 | Начальный курс БГУ, 2016, PDF 87"
 halkhin,word,һалхин,ветер,yes,source-pair-match,https://nom.buryat-lang.ru/sounds,"https://nom.buryat-lang.ru/sounds | Начальный курс БГУ, 2016, PDF 13 | Начальный курс БГУ, 2016, PDF 15"
 khonkho,word,хонхо,звонок,no,source-pair-match,https://buryat-lang.ru/,"Начальный курс БГУ, 2016, PDF 19 | Начальный курс БГУ, 2016, PDF 50 | Практикум С. Г. Ошорова, 2017, PDF 140"
 duugarkha,word,дуугарха,звенит,no,unresolved,,
@@ -76,14 +76,14 @@ moyhon,word,мойһон,черемуха,no,form-only,,"Начальный ку
 oy,word,ой,лес,yes,source-pair-match,https://nom.buryat-lang.ru/diphthongs,https://nom.buryat-lang.ru/direction-postpositions | https://nom.buryat-lang.ru/syllable | https://nom.buryat-lang.ru/declension
 soo,word,соо,в,no,source-pair-match,https://nom.buryat-lang.ru/location-postpositions,https://nom.buryat-lang.ru/adverb | https://nom.buryat-lang.ru/participial-and-converbial-phrases | https://nom.buryat-lang.ru/location-postpositions
 tomo,word,томо,большой,yes,source-pair-match,https://nom.buryat-lang.ru/short-vowels,https://nom.buryat-lang.ru/adjectives-comparative-degree | https://nom.buryat-lang.ru/short-vowels | https://zugaa.buryat-lang.ru/topic/ulaan-ude
-zhezhe,word,жэжэ,мелкий,no,form-only,,"https://nom.buryat-lang.ru/short-vowels | Практикум С. Г. Ошорова, 2017, PDF 32 | Практикум С. Г. Ошорова, 2017, PDF 58"
+zhezhe,word,жэжэ,мелкий,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"https://nom.buryat-lang.ru/short-vowels | Практикум С. Г. Ошорова, 2017, PDF 32 | Практикум С. Г. Ошорова, 2017, PDF 58"
 an,word,ан,зверь,no,form-only,,https://nom.buryat-lang.ru/declension | https://nom.buryat-lang.ru/genitive | https://nom.buryat-lang.ru/instrumentalis
 bulgan,word,булган,соболь,no,form-only,,"Начальный курс БГУ, 2016, PDF 78 | Начальный курс БГУ, 2016, PDF 83 | Начальный курс БГУ, 2016, PDF 98"
 zerlig,word,зэрлиг,дикий,no,source-pair-match,https://buryat-lang.ru/,"Начальный курс БГУ, 2016, PDF 78 | Практикум С. Г. Ошорова, 2017, PDF 45"
 amitan,word,амитан,животное,no,source-pair-match,https://nom.buryat-lang.ru/short-vowels,"https://nom.buryat-lang.ru/comitative | https://nom.buryat-lang.ru/short-vowels | Начальный курс БГУ, 2016, PDF 20"
 zhel,word,жэл,год,no,source-pair-match,https://ru.wiktionary.org/wiki/жэл,https://nom.buryat-lang.ru/continuous-converb | https://nom.buryat-lang.ru/dative-locative | https://zugaa.buryat-lang.ru/topic/time
 ene,word,энэ,это,no,form-only,,https://nom.buryat-lang.ru/negative-particles | https://nom.buryat-lang.ru/personal-pronouns | https://nom.buryat-lang.ru/genitive-participle
-alirhan,word,алирһан,брусника,no,form-only,,"Начальный курс БГУ, 2016, PDF 9 | Начальный курс БГУ, 2016, PDF 13 | Начальный курс БГУ, 2016, PDF 90"
+alirhan,word,алирһан,брусника,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"Начальный курс БГУ, 2016, PDF 9 | Начальный курс БГУ, 2016, PDF 13 | Начальный курс БГУ, 2016, PDF 90"
 elbeg,word,элбэг,много,no,form-only,,"Начальный курс БГУ, 2016, PDF 42 | Начальный курс БГУ, 2016, PDF 45 | Начальный курс БГУ, 2016, PDF 92"
 urda-negen-sagta,word,урда нэгэн сагта,однажды,no,unresolved,,
 nyutag-2,word,нютаг,родное место,no,form-only,,"Начальный курс БГУ, 2016, PDF 12 | Начальный курс БГУ, 2016, PDF 15 | Начальный курс БГУ, 2016, PDF 17"
@@ -92,13 +92,13 @@ shodogorkhon-shodon-hueuel,word,шодогорхон шодон һүүл,хво�
 babana-tekhe-eshegen,word,бабана тэхэ эшэгэн,козленок Бабана,no,unresolved,,
 ekhe-oron,word,эхэ орон,родина,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 92"
 baygaali,word,байгаали,природа,no,source-pair-match,https://ru.wiktionary.org/wiki/байгаали,"Начальный курс БГУ, 2016, PDF 38 | Начальный курс БГУ, 2016, PDF 67 | Начальный курс БГУ, 2016, PDF 117"
-bayalig,word,баялиг,богатство,no,form-only,,"Начальный курс БГУ, 2016, PDF 118 | Практикум С. Г. Ошорова, 2017, PDF 107 | Практикум С. Г. Ошорова, 2017, PDF 138"
+bayalig,word,баялиг,богатство,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,"Начальный курс БГУ, 2016, PDF 118 | Практикум С. Г. Ошорова, 2017, PDF 107 | Практикум С. Г. Ошорова, 2017, PDF 138"
 uuzham,word,уужам,широкий,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 17 | Практикум С. Г. Ошорова, 2017, PDF 21 | Практикум С. Г. Ошорова, 2017, PDF 25"
-eber,word,эбэр,рога,no,unresolved,,
+eber,word,эбэр,рога,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 yamar,word,ямар,какой,no,source-pair-match,https://zugaa.buryat-lang.ru/topic/questions,https://nom.buryat-lang.ru/sentences | https://zugaa.buryat-lang.ru/topic/ulaan-ude | https://zugaa.buryat-lang.ru/topic/weather
 yadagarkhan,word,ядагархан,загнутый назад,no,unresolved,,
 yahan,word,яһан,кость,no,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,"https://nom.buryat-lang.ru/vowels-in-notes | Начальный курс БГУ, 2016, PDF 12 | Начальный курс БГУ, 2016, PDF 36"
-khugshen-ezhy,word,хүгшэн эжы,бабушка,no,form-only,,"https://zugaa.buryat-lang.ru/topic/family | Начальный курс БГУ, 2016, PDF 73 | Начальный курс БГУ, 2016, PDF 89"
+khugshen-ezhy,word,хүгшэн эжы,бабушка,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"https://zugaa.buryat-lang.ru/topic/family | Начальный курс БГУ, 2016, PDF 73 | Начальный курс БГУ, 2016, PDF 89"
 ueye,word,үе,период,no,form-only,,"https://nom.buryat-lang.ru/vowels-in-notes | Начальный курс БГУ, 2016, PDF 9 | Начальный курс БГУ, 2016, PDF 13"
 nahan,word,наһан,возраст,no,source-pair-match,https://ru.wiktionary.org/wiki/наһан,"https://nom.buryat-lang.ru/short-vowels | Начальный курс БГУ, 2016, PDF 51 | Практикум С. Г. Ошорова, 2017, PDF 40"
 uhan,word,уһан,вода,yes,source-pair-match,https://nom.buryat-lang.ru/sounds,https://nom.buryat-lang.ru/sounds | https://nom.buryat-lang.ru/basis-of-the-word | https://nom.buryat-lang.ru/short-vowels
@@ -116,8 +116,8 @@ arban-nayma,word,арбан найма,восемнадцать,no,unresolved,,
 uekhibueud,word,үхибүүд,дети,no,corrected-from-source,https://buryat-lang.ru/,"Начальный курс БГУ, 2016, PDF 15 | Начальный курс БГУ, 2016, PDF 22 | Начальный курс БГУ, 2016, PDF 24"
 khoeoereldene,word,хөөрэлдэнэ,разговаривют,no,form-only,,"https://nom.buryat-lang.ru/sentences | Практикум С. Г. Ошорова, 2017, PDF 98"
 shekhen,word,шэхэн,ухо,yes,source-pair-match,https://ru.wiktionary.org/wiki/шэхэн,"Начальный курс БГУ, 2016, PDF 36 | Начальный курс БГУ, 2016, PDF 89 | Практикум С. Г. Ошорова, 2017, PDF 83"
-duulakha,word,дуулаха,слышать,no,form-only,,"https://nom.buryat-lang.ru/adverb | Начальный курс БГУ, 2016, PDF 54 | Начальный курс БГУ, 2016, PDF 59"
-khudal,word,худал,ложь,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 63 | Практикум С. Г. Ошорова, 2017, PDF 153"
+duulakha,word,дуулаха,слышать,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"https://nom.buryat-lang.ru/adverb | Начальный курс БГУ, 2016, PDF 54 | Начальный курс БГУ, 2016, PDF 59"
+khudal,word,худал,ложь,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,"Практикум С. Г. Ошорова, 2017, PDF 63 | Практикум С. Г. Ошорова, 2017, PDF 153"
 uenen,word,үнэн,правда,no,source-pair-match,https://nom.buryat-lang.ru/sounds,https://nom.buryat-lang.ru/instrumentalis | https://nom.buryat-lang.ru/sounds | https://nom.buryat-lang.ru/synharmonism
 ger,word,гэр,дом,yes,source-pair-match,https://nom.buryat-lang.ru/short-vowels,https://nom.buryat-lang.ru/genitive | https://nom.buryat-lang.ru/suffix-khan | https://nom.buryat-lang.ru/diphthongs
 goyo,word,гоё,красивый,no,source-pair-match,https://nom.buryat-lang.ru/short-vowels,"https://nom.buryat-lang.ru/vowels-in-notes | https://nom.buryat-lang.ru/short-vowels | Начальный курс БГУ, 2016, PDF 46"
@@ -311,7 +311,7 @@ nozog,word,нозог,головотяпь,no,unresolved,,
 dotoroo,word,дотороо,внутри,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 134 | Практикум С. Г. Ошорова, 2017, PDF 140 | Практикум С. Г. Ошорова, 2017, PDF 151"
 udkhen,word,удхэн,густой,no,unresolved,,
 noyon,word,ноён,чиновник,no,form-only,,"https://nom.buryat-lang.ru/vowels-in-notes | Практикум С. Г. Ошорова, 2017, PDF 56 | Практикум С. Г. Ошорова, 2017, PDF 65"
-minaa,word,минаа,плеть,no,unresolved,,
+minaa,word,минаа,плеть,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 oligtoy,word,олигтой,путный,no,source-pair-match,https://nom.buryat-lang.ru/diphthongs,https://nom.buryat-lang.ru/diphthongs
 hokhor,word,һохор,слепой,no,source-pair-match,https://ru.wiktionary.org/wiki/һохор,"Практикум С. Г. Ошорова, 2017, PDF 95 | Практикум С. Г. Ошорова, 2017, PDF 126"
 nokhoy,word,нохой,собака,yes,source-pair-match,https://nom.buryat-lang.ru/diphthongs,https://nom.buryat-lang.ru/participle-in-future-tense | https://nom.buryat-lang.ru/suffix-khan | https://nom.buryat-lang.ru/diphthongs
@@ -340,7 +340,7 @@ uelgekhe,word,үлгэхэ,вешать,no,source-pair-match,https://buryat-lang
 uergemzhe,word,үргэмжэ,содержание (на иждивении),no,unresolved,,
 buekhen,word,бүхэн,каждый,no,source-pair-match,https://nom.buryat-lang.ru/pronouns-buri-bukhen,"https://nom.buryat-lang.ru/pronouns-buri-bukhen | Практикум С. Г. Ошорова, 2017, PDF 14 | Практикум С. Г. Ошорова, 2017, PDF 16"
 sagaan,word,сагаан,белый,yes,source-pair-match,https://nom.buryat-lang.ru/adjectives-degree-of-quality,https://nom.buryat-lang.ru/adjectives-degree-of-quality | https://nom.buryat-lang.ru/sentences | https://zugaa.buryat-lang.ru/topic/human
-eber-2,word,эбэр,рога,no,unresolved,,
+eber-2,word,эбэр,рога,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 uengerkhe,word,үнгэрхэ,проходить,no,source-pair-match,https://buryat-lang.ru/,
 uetelhen,word,үтэлһэн,престарелый,no,source-pair-match,https://buryat-lang.ru/,"Практикум С. Г. Ошорова, 2017, PDF 100"
 kheregtey,word,хэрэгтэй,нужный,no,source-pair-match,https://nom.buryat-lang.ru/diphthongs,https://nom.buryat-lang.ru/diphthongs | https://nom.buryat-lang.ru/reason-postpositions | https://nom.buryat-lang.ru/synharmonism
@@ -351,12 +351,12 @@ ukhaaguey,word,ухаагүй,бестолковый (глупый),no,source-pa
 taharshaguey,word,таһаршагүй,неразрывно,no,source-pair-match,https://nom.buryat-lang.ru/diphthongs,https://nom.buryat-lang.ru/diphthongs
 tooloshoguey,word,тоолошогүй,неисчислимый,no,source-pair-match,https://nom.buryat-lang.ru/diphthongs,"https://nom.buryat-lang.ru/diphthongs | Практикум С. Г. Ошорова, 2017, PDF 37"
 torokho,word,торохо,спотыкаться,no,source-pair-match,https://buryat-lang.ru/,
-gartakha,word,гартаха,быть проходимым,no,unresolved,,
+gartakha,word,гартаха,быть проходимым,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 zhargal,word,жаргал,счастье,no,source-pair-match,https://ru.wiktionary.org/wiki/жаргал,"https://zugaa.buryat-lang.ru/topic/human | Начальный курс БГУ, 2016, PDF 38 | Начальный курс БГУ, 2016, PDF 42"
 medekheguey,word,мэдэхэгүй,не знает,no,source-pair-match,https://nom.buryat-lang.ru/diphthongs,"https://nom.buryat-lang.ru/diphthongs | Начальный курс БГУ, 2016, PDF 68 | Практикум С. Г. Ошорова, 2017, PDF 24"
 zobolon,word,зоболон,мучение,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 48 | Практикум С. Г. Ошорова, 2017, PDF 148"
 khemnesheguy,word,хэмнэшэгүй,неизмеримый,no,corrected-from-source,https://nom.buryat-lang.ru/diphthongs,https://nom.buryat-lang.ru/diphthongs
-shandagan,word,шандаган,заяц,no,form-only,,"https://nom.buryat-lang.ru/comparison-postpositions | Начальный курс БГУ, 2016, PDF 37 | Начальный курс БГУ, 2016, PDF 50"
+shandagan,word,шандаган,заяц,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,"https://nom.buryat-lang.ru/comparison-postpositions | Начальный курс БГУ, 2016, PDF 37 | Начальный курс БГУ, 2016, PDF 50"
 sag,word,саг,время,yes,source-pair-match,https://buryat-lang.ru/,"https://nom.buryat-lang.ru/participle-in-past-tense | https://zugaa.buryat-lang.ru/topic/time | Начальный курс БГУ, 2016, PDF 32"
 burgaahan,word,бургааһан,кустарник,no,form-only,,"Начальный курс БГУ, 2016, PDF 9 | Начальный курс БГУ, 2016, PDF 90 | Начальный курс БГУ, 2016, PDF 94"
 obyoorkhoguy,word,обёорхогуй,не заметить,no,unresolved,,
@@ -370,7 +370,7 @@ sahan,word,саһан,снег,yes,source-pair-match,https://ru.wiktionary.org/w
 bayarlakha,word,баярлаха,радоваться,no,source-pair-match,https://buryat-lang.ru/,
 harshaganakha,word,һаршаганаха,шелестеть,no,source-pair-match,https://buryat-lang.ru/,
 ayran-2,word,айран,трусливый,no,form-only,,"https://nom.buryat-lang.ru/diphthongs | Практикум С. Г. Ошорова, 2017, PDF 66"
-khurdan,word,хурдан,быстрый,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 22 | Практикум С. Г. Ошорова, 2017, PDF 80 | Практикум С. Г. Ошорова, 2017, PDF 93"
+khurdan,word,хурдан,быстрый,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"Практикум С. Г. Ошорова, 2017, PDF 22 | Практикум С. Г. Ошорова, 2017, PDF 80 | Практикум С. Г. Ошорова, 2017, PDF 93"
 khaluun,word,халуун,горячий,yes,source-pair-match,https://nom.buryat-lang.ru/long-vowels,https://nom.buryat-lang.ru/long-vowels | https://nom.buryat-lang.ru/sounds | https://zugaa.buryat-lang.ru/topic/weather
 khalyuun,word,халюун,выдра,no,source-pair-match,https://nom.buryat-lang.ru/long-vowels,"https://nom.buryat-lang.ru/long-vowels | Начальный курс БГУ, 2016, PDF 12"
 kharuu,word,харуу,скупой,no,source-pair-match,https://nom.buryat-lang.ru/long-vowels,"https://nom.buryat-lang.ru/long-vowels | Практикум С. Г. Ошорова, 2017, PDF 65 | Практикум С. Г. Ошорова, 2017, PDF 67"
@@ -402,7 +402,7 @@ amgalan-ueder,word,Амгалан үдэр!,Добрый день!,yes,source-pa
 taniiye-ueniney-kharaagueyb,word,Таниие үнинэй хараагүйб,Давно вас не видела.,yes,source-context,https://zugaa.buryat-lang.ru/,https://zugaa.buryat-lang.ru/
 bi-baha,word,Би баһа,Я тоже.,yes,source-pair-match,https://zugaa.buryat-lang.ru/,"https://zugaa.buryat-lang.ru/topic/university | https://zugaa.buryat-lang.ru/ | Начальный курс БГУ, 2016, PDF 76"
 yuu-honin-be,word,Юу һонин бэ?,Какие новости?,yes,source-pair-match,https://zugaa.buryat-lang.ru/,https://zugaa.buryat-lang.ru/
-bayarlaa,word,Баярлаа!,Спасибо!,yes,unresolved,,
+bayarlaa,word,Баярлаа!,Спасибо!,yes,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,
 bayartay,word,Баяртай!,До свидания!,yes,source-pair-match,https://zugaa.buryat-lang.ru/topic/parting,"https://zugaa.buryat-lang.ru/topic/parting | https://zugaa.buryat-lang.ru/topic/aquaintance | Начальный курс БГУ, 2016, PDF 35"
 uulzataraa-bayartay,word,Уулзатараа баяртай!,До встречи!,yes,unresolved,,
 bi-seseg-gezhe-nereteyb,word,Би Сэсэг гэжэ нэрэтэйб.,Меня зовут Сэсэг.,yes,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,
@@ -434,7 +434,7 @@ egeshe,word,эгэшэ,старшая сестра,yes,source-pair-match,https:/
 dueue-khuebueuen,word,дүү хүбүүн,младший брат,yes,form-only,,"Начальный курс БГУ, 2016, PDF 24 | Начальный курс БГУ, 2016, PDF 40 | Начальный курс БГУ, 2016, PDF 49"
 dueue-basagan,word,дүү басаган,младшая сестра,yes,source-context,https://zugaa.buryat-lang.ru/topic/family,"https://zugaa.buryat-lang.ru/topic/family | Начальный курс БГУ, 2016, PDF 20 | Начальный курс БГУ, 2016, PDF 24"
 basagan,word,басаган,дочь,yes,source-pair-match,https://ru.wiktionary.org/wiki/басаган,https://zugaa.buryat-lang.ru/topic/family | https://zugaa.buryat-lang.ru/topic/human | https://zugaa.buryat-lang.ru/topic/aquaintance
-khuegshen-aba,word,хүгшэн аба,дедушка,yes,form-only,,"Начальный курс БГУ, 2016, PDF 20 | Начальный курс БГУ, 2016, PDF 56"
+khuegshen-aba,word,хүгшэн аба,дедушка,yes,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"Начальный курс БГУ, 2016, PDF 20 | Начальный курс БГУ, 2016, PDF 56"
 khuegshen-ezhy,word,хүгшэн эжы,бабушка,yes,source-context,https://zugaa.buryat-lang.ru/topic/family,"https://zugaa.buryat-lang.ru/topic/family | Начальный курс БГУ, 2016, PDF 73 | Начальный курс БГУ, 2016, PDF 89"
 uebgen-2,word,үбгэн,муж,yes,source-pair-match,https://ru.wiktionary.org/wiki/үбгэн,"https://zugaa.buryat-lang.ru/topic/family | Начальный курс БГУ, 2016, PDF 22 | Начальный курс БГУ, 2016, PDF 48"
 buuza,word,бууза,буузы,yes,source-context,https://buryat-lang.ru/,"Начальный курс БГУ, 2016, PDF 65 | Начальный курс БГУ, 2016, PDF 75 | Начальный курс БГУ, 2016, PDF 82"
@@ -517,10 +517,10 @@ minii,word,минии,мой,yes,source-pair-match,https://ru.wiktionary.org/wik
 obog,word,обог,фамилия,no,source-pair-match,https://buryat-lang.ru/,"Практикум С. Г. Ошорова, 2017, PDF 38 | Практикум С. Г. Ошорова, 2017, PDF 40"
 ezhy-2,word,эжы,мама,no,source-pair-match,https://buryat-lang.ru/,https://nom.buryat-lang.ru/declension | https://nom.buryat-lang.ru/diphthongs | https://nom.buryat-lang.ru/synharmonism
 tiime-ene-minii-nuekher,word,"Тиимэ, энэ минии нүхэр","да, это мой друг",no,unresolved,,
-mende,word,Мэндэ,привет,no,form-only,,"https://zugaa.buryat-lang.ru/topic/parting | https://zugaa.buryat-lang.ru/ | Начальный курс БГУ, 2016, PDF 31"
-nagasa-ezhy,word,нагаса эжы,бабушка,no,form-only,,"Начальный курс БГУ, 2016, PDF 38"
+mende,word,Мэндэ,привет,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"https://zugaa.buryat-lang.ru/topic/parting | https://zugaa.buryat-lang.ru/ | Начальный курс БГУ, 2016, PDF 31"
+nagasa-ezhy,word,нагаса эжы,бабушка,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"Начальный курс БГУ, 2016, PDF 38"
 shi-khaanakhibshi,word,Ши хаанахибши?,ты откуда родом,no,unresolved,,
-ta-khaanakhibta,word,Та хаанахибта?,откуда вы родом,no,form-only,,https://zugaa.buryat-lang.ru/topic/aquaintance
+ta-khaanakhibta,word,Та хаанахибта?,откуда вы родом,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,https://zugaa.buryat-lang.ru/topic/aquaintance
 tere-khaanakhib,word,Тэрэ хаанахиб?,откуда он родом,no,unresolved,,
 garbal,word,гарбал,происхождение,no,source-pair-match,https://nom.buryat-lang.ru/short-vowels,"https://nom.buryat-lang.ru/short-vowels | Практикум С. Г. Ошорова, 2017, PDF 91"
 gurban,word,гурбан,три,no,source-pair-match,https://ru.wiktionary.org/wiki/гурбан,https://nom.buryat-lang.ru/continuous-converb | https://nom.buryat-lang.ru/numeral | https://zugaa.buryat-lang.ru/topic/ulaan-ude
@@ -558,7 +558,7 @@ shuluun,word,шулуун,камень,no,source-pair-match,https://nom.buryat-l
 baga,word,бага,маленький,yes,source-pair-match,https://ru.wiktionary.org/wiki/бага,"Начальный курс БГУ, 2016, PDF 51 | Начальный курс БГУ, 2016, PDF 53 | Начальный курс БГУ, 2016, PDF 67"
 uuzham-2,word,уужам,просторный,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 17 | Практикум С. Г. Ошорова, 2017, PDF 21 | Практикум С. Г. Ошорова, 2017, PDF 25"
 tahalga,word,таһалга,комната,no,source-pair-match,https://buryat-lang.ru/,"https://nom.buryat-lang.ru/location-postpositions | Начальный курс БГУ, 2016, PDF 16 | Начальный курс БГУ, 2016, PDF 17"
-oron,word,орон,кровать,no,form-only,,"https://nom.buryat-lang.ru/negative-particles | https://nom.buryat-lang.ru/plural | Начальный курс БГУ, 2016, PDF 103"
+oron,word,орон,кровать,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"https://nom.buryat-lang.ru/negative-particles | https://nom.buryat-lang.ru/plural | Начальный курс БГУ, 2016, PDF 103"
 sugluulkha,word,суглуулха,собирать,no,unresolved,,
 hamar,word,һамар,орех,no,form-only,,"Начальный курс БГУ, 2016, PDF 9 | Начальный курс БГУ, 2016, PDF 20"
 urgakha-2,word,ургаха,расти,no,source-pair-match,https://ru.wiktionary.org/wiki/ургаха,
@@ -568,17 +568,17 @@ uegloeoe,word,үглөө,утро,yes,source-pair-match,https://ru.wiktionary.or
 ueder,word,үдэр,день,no,source-pair-match,https://nom.buryat-lang.ru/synharmonism,https://nom.buryat-lang.ru/genitive | https://nom.buryat-lang.ru/genitive-participle | https://nom.buryat-lang.ru/pronouns-buri-bukhen
 tala,word,тала,степь,no,source-pair-match,https://buryat-lang.ru/,"https://nom.buryat-lang.ru/negative-particles | Начальный курс БГУ, 2016, PDF 10 | Начальный курс БГУ, 2016, PDF 50"
 dalay-2,word,далай,море,no,source-pair-match,https://ru.wiktionary.org/wiki/далай,https://nom.buryat-lang.ru/dative-locative | https://nom.buryat-lang.ru/diphthongs | https://nom.buryat-lang.ru/comitative
-sakhilgaan,word,сахилгаан,молния,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 33 | Практикум С. Г. Ошорова, 2017, PDF 87 | Практикум С. Г. Ошорова, 2017, PDF 126"
+sakhilgaan,word,сахилгаан,молния,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,"Практикум С. Г. Ошорова, 2017, PDF 33 | Практикум С. Г. Ошорова, 2017, PDF 87 | Практикум С. Г. Ошорова, 2017, PDF 126"
 manan,word,манан,туман,yes,source-pair-match,https://nom.buryat-lang.ru/consonant-N,"https://nom.buryat-lang.ru/consonant-N | Практикум С. Г. Ошорова, 2017, PDF 23 | Практикум С. Г. Ошорова, 2017, PDF 145"
 muenoeoeder-dulaan,word,Мүнөөдэр дулаан,сегодня тепло,yes,pattern,https://nom.buryat-lang.ru/sentences,"Начальный курс БГУ, 2016, PDF 36"
-shono,word,шоно,волк,no,form-only,,"https://nom.buryat-lang.ru/participial-and-converbial-phrases | https://nom.buryat-lang.ru/comparison-postpositions | Начальный курс БГУ, 2016, PDF 14"
+shono,word,шоно,волк,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,"https://nom.buryat-lang.ru/participial-and-converbial-phrases | https://nom.buryat-lang.ru/comparison-postpositions | Начальный курс БГУ, 2016, PDF 14"
 tonshuul,word,тоншуул,дятел,no,source-pair-match,https://nom.buryat-lang.ru/synharmonism,"https://nom.buryat-lang.ru/synharmonism | Начальный курс БГУ, 2016, PDF 90 | Начальный курс БГУ, 2016, PDF 99"
 melkhey,word,мэлхэй,черепаха,no,source-pair-match,https://buryat-lang.ru/,"Начальный курс БГУ, 2016, PDF 37 | Начальный курс БГУ, 2016, PDF 81 | Практикум С. Г. Ошорова, 2017, PDF 32"
 toskhon,word,тосхон,деревня,yes,source-pair-match,https://ru.wiktionary.org/wiki/тосхон,"Практикум С. Г. Ошорова, 2017, PDF 91"
 talmay,word,талмай,площадь,yes,source-pair-match,https://buryat-lang.ru/,"Начальный курс БГУ, 2016, PDF 115 | Практикум С. Г. Ошорова, 2017, PDF 49"
 amarkha,word,амарха,отдыхать,yes,source-pair-match,https://buryat-lang.ru/,"Начальный курс БГУ, 2016, PDF 65 | Начальный курс БГУ, 2016, PDF 118 | Практикум С. Г. Ошорова, 2017, PDF 62"
 honirkhokho,word,һонирхохо,интересоваться,no,source-pair-match,https://buryat-lang.ru/,
-urda,word,урда,южный,no,form-only,,"https://nom.buryat-lang.ru/adverb | https://zugaa.buryat-lang.ru/topic/time | Начальный курс БГУ, 2016, PDF 52"
+urda,word,урда,южный,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"https://nom.buryat-lang.ru/adverb | https://zugaa.buryat-lang.ru/topic/time | Начальный курс БГУ, 2016, PDF 52"
 khoyto,word,хойто,северный,no,source-pair-match,https://ru.wiktionary.org/wiki/хойто,"https://nom.buryat-lang.ru/dative-locative | Практикум С. Г. Ошорова, 2017, PDF 16 | Практикум С. Г. Ошорова, 2017, PDF 22"
 nyutag-3,word,нютаг,местность,no,form-only,,"Начальный курс БГУ, 2016, PDF 12 | Начальный курс БГУ, 2016, PDF 15 | Начальный курс БГУ, 2016, PDF 17"
 khoto,word,хото,город,yes,source-pair-match,https://buryat-lang.ru/,"https://zugaa.buryat-lang.ru/topic/ulaan-ude | Начальный курс БГУ, 2016, PDF 40 | Начальный курс БГУ, 2016, PDF 63"
@@ -793,7 +793,7 @@ s-l2-e1-9,sentence,Үхибүүд нэгэ юумэн тухай шэбэнэн 
 s-l2-e1-10,sentence,"Шэхээрээ дуулаһан — худал, нюдөөрөө үзэһэн — үнэн.","Услышанное ушами — ложь, увиденное глазами — правда.",no,unresolved,,
 s-l2-e1-11,sentence,Γндэр гоё гэрнүүд баригдана.,Строятся высокие красивые дома.,no,unresolved,Исключено до исправления OCR (Γ).,
 s-l2-e1-12,sentence,Эжы намда дулаан бээлэй оёно.,Мама шьёт мне тёплые рукавицы.,no,unresolved,,
-s-l2-e1-13,sentence,Ёһо заншалта һайндэрнүүд.,Традиционные праздники.,no,unresolved,,
+s-l2-e1-13,sentence,Ёһо заншалта һайндэрнүүд.,Традиционные праздники.,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 s-l2-e1-14,sentence,Ёһотой хүн.,Порядочный человек.,no,unresolved,,
 s-l2-e2-1,sentence,Тахяагай дальбараа газаагуур ябана.,,no,no-translation,,
 s-l2-e2-2,sentence,Манай колхозой таряан һайнаар ургана.,Хлеба нашего колхоза хорошо растут.,no,unresolved,,
@@ -853,7 +853,7 @@ s-l3-e3-3,sentence,Нэгэл онотой ёһотой.,,no,no-translation,,htt
 s-l3-e3-4,sentence,Годлиин оноо.,,no,no-translation,,
 s-l3-e3-5,sentence,Божо амитан.,,no,no-translation,,
 s-l3-e3-6,sentence,Боожын ташуур.,,no,no-translation,,https://nom.buryat-lang.ru/short-vowels
-s-l3-e3-7,sentence,Һанал бодол.,Мысли.,no,form-only,,"Практикум С. Г. Ошорова, 2017, PDF 12"
+s-l3-e3-7,sentence,Һанал бодол.,Мысли.,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,"Практикум С. Г. Ошорова, 2017, PDF 12"
 s-l3-e3-8,sentence,Аргамжын боодол.,Моток верёвки.,no,unresolved,,
 s-l3-e3-9,sentence,Үндэгэ болгохо.,Сварить яйца.,no,unresolved,,
 s-l3-e3-10,sentence,Гараа боолгохо.,Перевязать руку.,no,unresolved,,
@@ -873,19 +873,19 @@ s-l3-e5-3,sentence,Мүргэдэг тэхэ.,Бодливый козёл.,no,un
 s-l3-e5-4,sentence,Ашаа тээхэ.,Перевозить груз.,no,unresolved,,
 s-l3-e5-5,sentence,Бэшэ нүхэдшни хаанаб?,Где твои другие друзья?,no,unresolved,,
 s-l3-e5-6,sentence,Бэшэг бэшээ.,Написал письмо.,no,form-only,,"https://nom.buryat-lang.ru/participial-and-converbial-phrases | Начальный курс БГУ, 2016, PDF 61 | Начальный курс БГУ, 2016, PDF 64"
-s-l3-e5-7,sentence,Эшэгүй һүхэ.,Топор без топорища.,no,unresolved,,
+s-l3-e5-7,sentence,Эшэгүй һүхэ.,Топор без топорища.,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 s-l3-e5-8,sentence,Эшээ түхеэрхэ.,Приладить топорище.,no,unresolved,,
 s-l3-e6-1,sentence,Эжытэеэ зүбшэ.,Посоветуйся с мамой.,no,unresolved,,
 s-l3-e6-2,sentence,Гоё зүүбшэ.,,no,no-translation,,
 s-l3-e6-3,sentence,Гэртэм хүргэ.,Проводи меня до дома.,no,unresolved,,
-s-l3-e6-4,sentence,Хүүргэ бариха.,Строить мост.,no,unresolved,,
+s-l3-e6-4,sentence,Хүүргэ бариха.,Строить мост.,no,source-pair-match,https://huggingface.co/datasets/buryat-translation/buryat_russian_parallel_corpus,
 s-l3-e6-5,sentence,Түмэр үргэ.,,no,no-translation,,
 s-l3-e6-6,sentence,Γүргэ дүүргэхэ.,,no,no-translation,Исключено до исправления OCR (Γ).,
 s-l3-e6-7,sentence,Дүрэ хараха.,,no,no-translation,,
 s-l3-e6-8,sentence,Аашалхаяа дүүрэ.,Хватит капризничать.,no,unresolved,,
 s-l3-e6-9,sentence,Наранда дүрэхэ.,,no,no-translation,,
 s-l3-e6-10,sentence,Уһаар дүүрэхэ.,Наполнить водой.,no,unresolved,,
-s-l4-e1-1,sentence,Манай колхоз олон гахайтай.,В нашем колхозе много свиней.,no,unresolved,,
+s-l4-e1-1,sentence,Манай колхоз олон гахайтай.,В нашем колхозе много свиней.,no,source-pair-match,https://huggingface.co/datasets/SaranaAbidueva/buryat-russian_parallel_corpus,
 s-l4-e1-2,sentence,Үбэл гахайнууд дулаан байрада байдаг.,Зимой свиньи живут в тёплом помещении.,no,unresolved,,
 s-l4-e1-3,sentence,Гахайшан гахай һайнаар тэжээнэ.,Свинарь хорошо кормит свиней.,no,unresolved,,
 s-l4-e1-4,sentence,"Айл зайха албатай, архи ууха ажалтай.",,no,no-translation,,

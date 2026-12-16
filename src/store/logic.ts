@@ -11,6 +11,7 @@ export const HEARTS_PER_DAY = 5;
 export const MASTERY_THRESHOLD = 0.7;
 
 export type ProgressState = {
+  storyScores: Record<string, number>;
   xpEvents?: Record<DateKey, Record<string, number>>;
   xpByDate: Record<DateKey, number>;
   /** Дни, когда цель была выполнена — по цели того дня; смена цели прошлое не меняет. */
@@ -27,6 +28,7 @@ export type ProgressState = {
 };
 
 export const initialProgress = (today: DateKey): ProgressState => ({
+  storyScores: {},
   xpByDate: {},
   goalMetDays: {},
   completedLessons: {},
@@ -58,11 +60,11 @@ export function applySrs(cards: Record<string, Card>, grades: Record<string, Gra
   return next;
 }
 
-export function addXp(state: ProgressState, xp: number, today: DateKey, goal: number): ProgressState {
+export function addXp(state: ProgressState, xp: number, today: DateKey, goal: number, eventId = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)): ProgressState {
   const total = (state.xpByDate[today] ?? 0) + xp;
   return {
     ...state,
-    xpEvents: { ...state.xpEvents, [today]: { ...state.xpEvents?.[today], [Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)]: xp } },
+    xpEvents: { ...state.xpEvents, [today]: { ...state.xpEvents?.[today], [eventId]: xp } },
     xpByDate: { ...state.xpByDate, [today]: total },
     goalMetDays: total >= goal ? { ...state.goalMetDays, [today]: true } : state.goalMetDays,
   };
@@ -83,6 +85,18 @@ export function completeLesson(
       [r.lessonId]: { bestAccuracy: Math.max(prev?.bestAccuracy ?? 0, r.accuracy), lastCompleted: today },
     },
   };
+}
+
+/** Three stars per story. Replays only pay for an improved personal best. */
+export function completeStory(state: ProgressState, id: string, score: number, today: DateKey, goal: number): ProgressState {
+  const best = state.storyScores[id];
+  if (best !== undefined && score <= best) return state;
+  // The same star earned offline on two devices on the same day merges once.
+  let progress = state;
+  for (let star = (best ?? 0) + 1; star <= score; star++) {
+    progress = addXp(progress, 3, today, goal, `story-${id}-${star}`);
+  }
+  return { ...progress, storyScores: { ...state.storyScores, [id]: score } };
 }
 
 export function completeReview(state: ProgressState, r: { xp: number; grades: Record<string, Grade> }, today: DateKey, goal: number): ProgressState {

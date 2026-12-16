@@ -11,12 +11,7 @@ import { Appear } from './motion';
 import { fonts, useTheme } from './theme';
 
 // Editorial drafts only. Fall back to the full contextual meaning instead of guessing at morphology.
-const glosses: Record<string, string[]> = {
-  ...courseGlosses,
-  'sayn-bayna': ['хорошо, добрый', 'есть, находится'],
-  'hayn-bayna-guet': ['хорошо', 'есть, находится', 'часть вопроса с обращением на «вы»'],
-  'hayn-hayn-daa': ['хорошо', 'хорошо', 'усилительная частица'],
-};
+const glosses: Record<string, string[]> = courseGlosses;
 
 export function Bookmark({ id, title }: { id: string; title: string }) {
   const { ids, toggle } = useBookmarks();
@@ -29,7 +24,7 @@ export function Bookmark({ id, title }: { id: string; title: string }) {
   </Pressable>;
 }
 
-export function Phrase({ item, bubble = false, onHelp, onToggle }: { item: StudyItem; bubble?: boolean; onHelp?: () => void; onToggle?: (expanded: boolean) => void }) {
+export function Phrase({ item, bubble = false, translated = false, onHelp, onToggle }: { item: StudyItem; bubble?: boolean; translated?: boolean; onHelp?: () => void; onToggle?: (expanded: boolean) => void }) {
   const [index, select] = useState<number | null>(null);
   const { c } = useTheme();
   const ink = bubble ? '#7435BE' : c.hint;
@@ -48,6 +43,7 @@ export function Phrase({ item, bubble = false, onHelp, onToggle }: { item: Study
         <Text style={{ color: ink, fontFamily: fonts.bold, fontSize: item.buryat.length > 23 ? 20 : 24, textDecorationLine: 'underline', textDecorationStyle: index === i ? 'solid' : 'dotted', ...(Platform.OS === 'web' && { textUnderlineOffset: 4 }) }}>{word}{i < words.length - 1 ? ' ' : ''}</Text>
       </Pressable>)}
     </View>
+    {translated && index === null && <T muted style={{ textAlign: 'center' }}>{item.russian}</T>}
     {index !== null && <Appear key={index} style={{ alignSelf: 'stretch' }}>
       <View accessibilityLiveRegion="polite" style={{ backgroundColor: c.hintBg, borderRadius: 14, paddingHorizontal: 12, paddingVertical: 7, marginVertical: 6 }}>
         <Row>
