@@ -2,16 +2,20 @@ import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Linking } from 'react-native';
 
+import { pathFor } from '@/features/path/beta';
 import { SERVER_ENABLED } from '@/lib/supabase';
 import { Button, Card, Screen, T } from '@/ui/components';
 
 const resources = [
+  { title: 'Эхэ хэлэн — числительные', url: 'https://buryadxelen.com/backend/web/burlang/default/tutorial?part_id=100', detail: 'Счёт и разряды числительных с примерами.' },
+  { title: 'НОМТО — упражнения', url: 'https://nomto.ru/', detail: 'Дополнительная практика бурятского языка.' },
   { title: 'Burlang.Toli — словарь', url: 'https://buryat-lang.ru/', detail: 'Русско-бурятский и бурятско-русский словарь: проверьте значение и написание слова.' },
   { title: 'Burlang.Nom — учебник', url: 'https://nom.buryat-lang.ru/', detail: 'Объяснения грамматики и фонетики для самостоятельного изучения.' },
   { title: 'Burlang.Zugaa — разговорник', url: 'https://zugaa.buryat-lang.ru/', detail: 'Бытовые выражения и темы для общения.' },
 ];
 
 export default function AboutScreen() {
+  const { units, lessons } = pathFor({});
   const router = useRouter();
   const [error, setError] = useState(false);
   const open = async (url: string) => {
@@ -23,7 +27,7 @@ export default function AboutScreen() {
       <T v="title">О курсе и ваших данных</T>
       <Card>
         <T v="heading">Учимся говорить, шаг за шагом</T>
-        <T>Курс для взрослых, изучающих литературный бурятский с нуля. В бете 24 урока в семи главах. Тренируем чтение, сборку фраз и выбор реплики в диалоге.</T>
+        <T>Курс для взрослых, изучающих литературный бурятский с нуля. Глав в бете — {units.length}, уроков — {lessons.length}. Тренируем чтение, сборку фраз и выбор реплики в диалоге.</T>
         <T>Независимой проверки носителем пока нет. Если встретили спорное написание или перевод, сверяйтесь со словарём. Произношение пока не оцениваем.</T>
       </Card>
       <Card>

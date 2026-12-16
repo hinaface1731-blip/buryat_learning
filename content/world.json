@@ -12,7 +12,11 @@
       "route",
       "t-semya",
       "t-dom",
-      "t-shkola"
+      "t-shkola",
+      "t-town",
+      "t-people",
+      "t-visit",
+      "t-many"
     ],
     "x": 0.48,
     "y": 0.6,
@@ -49,7 +53,9 @@
     ],
     "units": [
       "t-priroda",
-      "t-zhivotnye"
+      "t-zhivotnye",
+      "t-weather",
+      "t-shades"
     ],
     "x": 0.5,
     "y": 0.34,
@@ -67,7 +73,9 @@
     "units": [
       "t-eda",
       "t-chisla",
-      "t-tsveta"
+      "t-tsveta",
+      "t-calendar",
+      "t-order"
     ],
     "x": 0.82,
     "y": 0.18,
@@ -84,7 +92,8 @@
     ],
     "units": [
       "t-odezhda",
-      "t-chasti-tela"
+      "t-chasti-tela",
+      "t-actions"
     ],
     "x": 0.17,
     "y": 0.5,

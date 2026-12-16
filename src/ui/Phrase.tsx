@@ -1,3 +1,4 @@
+import courseGlosses from '../../content/glosses.json';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useState } from 'react';
 import { Platform, Pressable, Text, View } from 'react-native';
@@ -11,6 +12,7 @@ import { fonts, useTheme } from './theme';
 
 // Editorial drafts only. Fall back to the full contextual meaning instead of guessing at morphology.
 const glosses: Record<string, string[]> = {
+  ...courseGlosses,
   'sayn-bayna': ['хорошо, добрый', 'есть, находится'],
   'hayn-bayna-guet': ['хорошо', 'есть, находится', 'часть вопроса с обращением на «вы»'],
   'hayn-hayn-daa': ['хорошо', 'хорошо', 'усилительная частица'],

@@ -173,7 +173,7 @@
             "verdict": "correct"
           },
           {
-            "buryat": "Тиимэ, баярлааб.",
+            "buryat": "Тиимэ, баярлаа.",
             "russian": "Да, спасибо.",
             "wordId": "tiime-bayarlaab",
             "verdict": "almost",
@@ -370,7 +370,7 @@
       },
       {
         "say": {
-          "buryat": "Та олон гэр бүлэтэй гүт?",
+          "buryat": "Танай бүлэ ехэ гү?",
           "russian": "У вас большая семья?",
           "wordId": "ta-olon-ger-bueletey-guet"
         },
@@ -384,6 +384,7 @@
           {
             "buryat": "Тиимэ.",
             "russian": "Да.",
+            "wordId": "t-visit-l3-w2",
             "verdict": "almost",
             "explain": "«Да» — верно. Добавьте целую фразу: «Би ехэ гэр бүлэтэйб»."
           },
@@ -410,7 +411,7 @@
           },
           {
             "buryat": "Би эгэшэтэйб.",
-            "russian": "У меня есть сестра.",
+            "russian": "У меня есть старшая сестра.",
             "wordId": "bi-egesheteyb",
             "verdict": "almost",
             "explain": "Это «у меня есть старшая сестра». Дочь — «басаган»: «Би басагатайб»."
@@ -502,6 +503,7 @@
           {
             "buryat": "Тиимэ.",
             "russian": "Да.",
+            "wordId": "t-visit-l3-w2",
             "verdict": "almost",
             "explain": "Верно. Полнее: «Тиимэ, би Москваһаа ерээб»."
           },
@@ -609,12 +611,12 @@
       {
         "say": {
           "buryat": "Сай ууха дуратай гүт?",
-          "russian": "Хотите чаю?",
+          "russian": "Вы любите пить чай?",
           "wordId": "say-uukha-duratay-guet"
         },
         "options": [
           {
-            "buryat": "Тиимэ, баярлааб.",
+            "buryat": "Тиимэ, баярлаа.",
             "russian": "Да, спасибо.",
             "wordId": "tiime-bayarlaab",
             "verdict": "correct"
@@ -624,7 +626,7 @@
             "russian": "Чай.",
             "wordId": "say",
             "verdict": "almost",
-            "explain": "Понятно, но лучше ответить полностью: «Тиимэ, баярлааб»."
+            "explain": "Понятно, но лучше ответить полностью: «Тиимэ, баярлаа»."
           },
           {
             "buryat": "Хэды сэнтэйб?",

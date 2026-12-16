@@ -508,7 +508,7 @@ export function BuildSentenceView({ ex, answered, onResult }: ViewProps<'build_s
   };
   return (
     <View style={{ gap: space.lg }}>
-      <T muted>Соберите предложение</T>
+      <T muted>Соберите фразу</T>
       <T v="heading">{ex.prompt}</T>
       <UnverifiedBadge verified={ex.sentence.verified} />
       <View style={styles.wrap}>

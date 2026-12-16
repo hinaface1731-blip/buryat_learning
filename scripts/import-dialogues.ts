@@ -1,3 +1,4 @@
+import continuation from '../content/continuation.json';
 // Импорт разговорного маршрута из content/templates/dialogue-route.csv.
 // Реплики добавляются в words.json (правки из CSV сверки сохраняются), сцены — в dialogues.json.
 //
@@ -27,7 +28,7 @@ function main() {
   const { words, scenes } = thematic;
   const routeMeta = route.lessons.map(({ n, title, skill, wordIds, dialogue }) => ({ n, title, skill, wordIds, dialogueId: dialogue.id }));
   writeJson('words.json', words);
-  writeJson('dialogues.json', [...route.lessons.map((l) => l.dialogue), ...thematic.dialogues]);
+  writeJson('dialogues.json', [...route.lessons.map((l) => l.dialogue), ...thematic.dialogues, ...continuation.dialogues]);
   writeJson('route.json', routeMeta);
   writeJson('thematic-scenes.json', scenes);
   writeJson('conversations.json', conv.conversations);

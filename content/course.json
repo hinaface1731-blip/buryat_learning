@@ -480,162 +480,1037 @@
     {
       "id": "t-chisla",
       "title": "Числа",
-      "description": "От одного до тысячи — на слух из радиоуроков.",
+      "description": "От одного до тысячи. Счёт и цены.",
       "locked": false,
       "lessons": [
         {
           "id": "t-chisla-l1",
-          "title": "Урок 1",
+          "title": "Сосчитай до пяти",
           "noteIds": [],
           "wordIds": [
+            "t-chisla-l1-w1",
             "khoyor",
-            "naran",
-            "gurban",
-            "zurgaan",
-            "doloon"
+            "t-chisla-l1-w3",
+            "t-chisla-l1-w4",
+            "taba",
+            "t-chisla-l1-w6"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "считать до пяти",
+          "challenge": "Сколько книг на полке? «Пять книг»."
         },
         {
           "id": "t-chisla-l2",
-          "title": "Урок 2",
+          "title": "Сосчитай до десяти",
           "noteIds": [],
           "wordIds": [
-            "arban",
-            "nayman",
-            "hara-2"
+            "t-chisla-l2-w1",
+            "t-chisla-l2-w2",
+            "t-chisla-l2-w3",
+            "yuhe",
+            "t-chisla-l2-w5",
+            "t-chisla-l2-w6"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "считать от шести до десяти",
+          "challenge": "Сколько книг в коробке? «Десять книг»."
+        },
+        {
+          "id": "t-chisla-l3",
+          "title": "Назови номер автобуса",
+          "noteIds": [],
+          "wordIds": [
+            "t-chisla-l3-w1",
+            "t-chisla-l3-w2",
+            "t-chisla-l3-w3",
+            "t-chisla-l3-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "составлять двузначные числа",
+          "challenge": "Вам нужен автобус № 23. Назовите число."
+        },
+        {
+          "id": "t-chisla-l4",
+          "title": "Прочитай ценник",
+          "noteIds": [],
+          "wordIds": [
+            "t-chisla-l4-w1",
+            "t-chisla-l4-w2",
+            "t-chisla-l4-w3",
+            "t-chisla-l4-w4",
+            "t-chisla-l4-w5",
+            "t-chisla-l4-w6"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть десятки и сотни",
+          "challenge": "На ценнике 100 ₽. Назовите сумму."
         }
       ],
       "badge": "badge-numbers"
     },
     {
       "id": "t-tsveta",
-      "title": "Цвета",
-      "description": "Цвета и первые глаголы: «я читаю», «ты читаешь».",
+      "title": "Цвет и размер",
+      "description": "Цвета и признаки предметов. Первые сочетания с прилагательными.",
       "locked": false,
       "lessons": [
         {
           "id": "t-tsveta-l1",
-          "title": "Урок 1",
+          "title": "Узнай цвет",
           "noteIds": [],
           "wordIds": [
-            "nogoon",
-            "khara",
-            "goyo",
-            "uta",
-            "sagaan"
+            "ulaan",
+            "shara",
+            "khuekhe",
+            "nogoon"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "называть основные цвета",
+          "challenge": "Назовите цвет летней травы."
         },
         {
           "id": "t-tsveta-l2",
-          "title": "Урок 2",
+          "title": "Различи оттенки",
           "noteIds": [],
           "wordIds": [
+            "khara",
+            "sagaan",
             "boro",
-            "ulaan",
-            "bogoni",
-            "shara",
-            "khuekhe"
+            "yagaan",
+            "t-tsveta-l2-w5"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "различать светлые и тёмные цвета",
+          "challenge": "Назовите коричневый цвет."
         },
         {
           "id": "t-tsveta-l3",
-          "title": "Урок 3",
+          "title": "Сравни размер",
           "noteIds": [],
           "wordIds": [
-            "yagaan",
-            "bi-unshanab",
-            "shi-unshanash",
-            "bide-unshanabdi"
+            "uta",
+            "bogoni",
+            "tomo",
+            "baga",
+            "t-tsveta-l3-w5"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "описывать размер и длину",
+          "challenge": "Как сказать «большой дом»?"
+        },
+        {
+          "id": "t-tsveta-l4",
+          "title": "Опиши животное",
+          "noteIds": [],
+          "wordIds": [
+            "t-tsveta-l4-w1",
+            "t-tsveta-l4-w2",
+            "t-tsveta-l4-w3",
+            "t-tsveta-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "ставить цвет перед названием животного",
+          "challenge": "Вы ищете белую кошку."
         }
       ],
-      "badge": "badge-journey"
+      "badge": "mascot-star"
     },
     {
       "id": "t-odezhda",
-      "title": "Одежда",
-      "description": "Шапка, рубашка, пояс, обувь.",
+      "title": "Одежда и покупки",
+      "description": "Подберите одежду и назовите цену покупки.",
       "locked": false,
       "lessons": [
         {
           "id": "t-odezhda-l1",
-          "title": "Урок 1",
+          "title": "Собери одежду",
           "noteIds": [],
           "wordIds": [
-            "uemdekhe",
-            "zaga",
-            "buehe",
-            "taylakha",
-            "khuushan"
+            "t-odezhda-l1-w1",
+            "samsa",
+            "uemden",
+            "gutal",
+            "malgay"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "называть предметы одежды",
+          "challenge": "На улице мороз. Найдите шапку."
         },
         {
           "id": "t-odezhda-l2",
-          "title": "Урок 2",
+          "title": "Оденься теплее",
           "noteIds": [],
           "wordIds": [
-            "malgay",
-            "samsa",
-            "uemden",
             "degel",
-            "khuekhe-samsa"
+            "beeley-2",
+            "uemdekhe",
+            "taylakha",
+            "t-odezhda-l2-w5"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "говорить о зимней одежде",
+          "challenge": "На улице похолодало. Что сделать с шапкой?"
+        },
+        {
+          "id": "t-odezhda-l3",
+          "title": "Выбери рубашку",
+          "noteIds": [],
+          "wordIds": [
+            "shene",
+            "khuushan",
+            "khuekhe-samsa",
+            "t-odezhda-l3-w4",
+            "t-odezhda-l3-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "описывать одежду по цвету и состоянию",
+          "challenge": "Что на витрине? «Красная шапка»."
+        },
+        {
+          "id": "t-odezhda-l4",
+          "title": "Оплати покупку",
+          "noteIds": [],
+          "wordIds": [
+            "delgueuer",
+            "muengen",
+            "tuelekhe",
+            "t-odezhda-l4-w4",
+            "t-odezhda-l4-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть цену в рублях",
+          "challenge": "Покупка стоит 50 ₽. Назовите сумму."
         }
       ],
-      "badge": "badge-family"
+      "badge": "mascot-scarf"
     },
     {
       "id": "t-chasti-tela",
-      "title": "Части тела",
-      "description": "Голова, руки, глаза.",
+      "title": "Тело и самочувствие",
+      "description": "Части тела, здоровье и разговор с врачом.",
       "locked": false,
       "lessons": [
         {
           "id": "t-chasti-tela-l1",
-          "title": "Урок 1",
+          "title": "Назови части лица",
           "noteIds": [],
           "wordIds": [
+            "tolgoy",
             "nyuden",
-            "gar",
+            "shekhen",
             "khamar",
             "aman"
           ],
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [],
-          "categorize": false
+          "categorize": false,
+          "skill": "называть части лица",
+          "challenge": "Как назвать рот?"
+        },
+        {
+          "id": "t-chasti-tela-l2",
+          "title": "Назови части тела",
+          "noteIds": [],
+          "wordIds": [
+            "t-chasti-tela-l2-w1",
+            "gar",
+            "khul",
+            "t-chasti-tela-l2-w4",
+            "t-chasti-tela-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть части тела",
+          "challenge": "Сколько пальцев на руке? «Пять пальцев»."
+        },
+        {
+          "id": "t-chasti-tela-l3",
+          "title": "Спроси о здоровье",
+          "noteIds": [],
+          "wordIds": [
+            "hayn",
+            "t-chasti-tela-l3-w2",
+            "t-chasti-tela-l3-w3"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "спрашивать о самочувствии",
+          "dialogueId": "d-t-chasti-tela-l3"
+        },
+        {
+          "id": "t-chasti-tela-l4",
+          "title": "Объясни, что болит",
+          "noteIds": [],
+          "wordIds": [
+            "t-chasti-tela-l4-w1",
+            "t-chasti-tela-l4-w2",
+            "t-chasti-tela-l4-w3",
+            "t-chasti-tela-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "говорить о боли",
+          "dialogueId": "d-t-chasti-tela-l4"
+        }
+      ],
+      "badge": "badge-speech"
+    },
+    {
+      "id": "t-calendar",
+      "title": "Календарь и часы",
+      "description": "Дни недели, даты и время встречи.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-calendar-l1",
+          "title": "Спланируй неделю",
+          "noteIds": [],
+          "wordIds": [
+            "t-calendar-l1-w1",
+            "t-calendar-l1-w2",
+            "t-calendar-l1-w3",
+            "t-calendar-l1-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть дни с воскресенья по среду",
+          "challenge": "Занятие в среду. Назовите день недели."
+        },
+        {
+          "id": "t-calendar-l2",
+          "title": "Назови день недели",
+          "noteIds": [],
+          "wordIds": [
+            "t-calendar-l2-w1",
+            "t-calendar-l2-w2",
+            "t-calendar-l2-w3",
+            "t-calendar-l2-w4",
+            "t-calendar-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "спрашивать, какой сегодня день",
+          "dialogueId": "d-t-calendar-l2"
+        },
+        {
+          "id": "t-calendar-l3",
+          "title": "Различи даты",
+          "noteIds": [],
+          "wordIds": [
+            "t-calendar-l3-w1",
+            "t-calendar-l3-w2",
+            "t-calendar-l3-w3",
+            "t-calendar-l3-w4",
+            "t-calendar-l3-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать вчера, сегодня и завтра",
+          "challenge": "Как часто вы занимаетесь? Каждый день."
+        },
+        {
+          "id": "t-calendar-l4",
+          "title": "Спроси время",
+          "noteIds": [],
+          "wordIds": [
+            "sag",
+            "t-calendar-l4-w2",
+            "t-calendar-l4-w3",
+            "t-calendar-l4-w4",
+            "t-calendar-l4-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "узнавать время и отвечать",
+          "dialogueId": "d-t-calendar-l4"
+        }
+      ],
+      "badge": "badge-numbers"
+    },
+    {
+      "id": "t-weather",
+      "title": "Погода и сезоны",
+      "description": "Сезоны, прогноз и планы на день.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-weather-l1",
+          "title": "Назови время года",
+          "noteIds": [],
+          "wordIds": [
+            "khabar",
+            "zun",
+            "namar",
+            "uebel"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть времена года",
+          "challenge": "Какой сезон наступает после осени?"
+        },
+        {
+          "id": "t-weather-l2",
+          "title": "Опиши небо",
+          "noteIds": [],
+          "wordIds": [
+            "halkhin",
+            "sahan",
+            "manan",
+            "ueuelen",
+            "t-weather-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "говорить об осадках и облаках",
+          "challenge": "На улице дождь. Назовите осадки."
+        },
+        {
+          "id": "t-weather-l3",
+          "title": "Сравни погоду",
+          "noteIds": [],
+          "wordIds": [
+            "khaluun",
+            "dulaan",
+            "khueyten",
+            "t-weather-l3-w4",
+            "t-weather-l3-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать жару и холод",
+          "challenge": "Как сказать «холодная осень»?"
+        },
+        {
+          "id": "t-weather-l4",
+          "title": "Обсуди прогноз",
+          "noteIds": [],
+          "wordIds": [
+            "t-weather-l4-w1",
+            "t-weather-l4-w2",
+            "muenoeoeder-dulaan",
+            "t-weather-l4-w4",
+            "t-weather-l4-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "узнавать погоду на сегодня",
+          "dialogueId": "d-t-weather-l4"
+        }
+      ],
+      "badge": "badge-flame"
+    },
+    {
+      "id": "t-town",
+      "title": "В городе",
+      "description": "Улицы, ориентиры и направление движения.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-town-l1",
+          "title": "Узнай место",
+          "noteIds": [],
+          "wordIds": [
+            "khoto",
+            "toskhon",
+            "t-town-l1-w3",
+            "talmay",
+            "zam"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть городские ориентиры",
+          "challenge": "Назовите путь, по которому мы идём."
+        },
+        {
+          "id": "t-town-l2",
+          "title": "Покажи направление",
+          "noteIds": [],
+          "wordIds": [
+            "ende",
+            "tende",
+            "zueuen",
+            "t-town-l2-w4",
+            "t-town-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать левую и правую стороны",
+          "challenge": "Покажите правую руку."
+        },
+        {
+          "id": "t-town-l3",
+          "title": "Скажи, где предмет",
+          "noteIds": [],
+          "wordIds": [
+            "t-town-l3-w1",
+            "t-town-l3-w2",
+            "t-town-l3-w3",
+            "t-town-l3-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "описывать положение предметов",
+          "challenge": "Карандаш на книге. Где он?"
+        },
+        {
+          "id": "t-town-l4",
+          "title": "Договорись о встрече",
+          "noteIds": [],
+          "wordIds": [
+            "t-town-l4-w1",
+            "t-town-l4-w2",
+            "t-town-l4-w3",
+            "t-town-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть место и время встречи",
+          "challenge": "Место встречи — около школы."
+        }
+      ],
+      "badge": "badge-journey"
+    },
+    {
+      "id": "t-people",
+      "title": "Люди и учёба",
+      "description": "От личных местоимений к разговору о себе.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-people-l1",
+          "title": "Назови участников",
+          "noteIds": [],
+          "wordIds": [
+            "t-people-l1-w1",
+            "t-people-l1-w2",
+            "t-people-l1-w3",
+            "t-people-l1-w4",
+            "t-people-l1-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать личные местоимения",
+          "challenge": "Говорите от лица всей группы. Как сказать «мы»?"
+        },
+        {
+          "id": "t-people-l2",
+          "title": "Скажи, чья вещь",
+          "noteIds": [],
+          "wordIds": [
+            "minii",
+            "t-people-l2-w2",
+            "manay",
+            "t-people-l2-w4",
+            "t-people-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "указывать, кому принадлежит вещь",
+          "challenge": "Представьте вашего общего учителя."
+        },
+        {
+          "id": "t-people-l3",
+          "title": "Представься вежливо",
+          "noteIds": [],
+          "wordIds": [
+            "t-people-l3-w1",
+            "t-people-l3-w2",
+            "t-people-l3-w3",
+            "t-people-l3-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "представляться при знакомстве",
+          "dialogueId": "d-t-people-l3"
+        },
+        {
+          "id": "t-people-l4",
+          "title": "Расскажи об учёбе",
+          "noteIds": [],
+          "wordIds": [
+            "t-people-l4-w1",
+            "t-people-l4-w2",
+            "t-people-l4-w3",
+            "t-people-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "спрашивать об учёбе и отвечать",
+          "dialogueId": "d-t-people-l4"
         }
       ],
       "badge": "badge-family"
+    },
+    {
+      "id": "t-actions",
+      "title": "Мой день",
+      "description": "От частей дня к действиям в настоящем и прошедшем времени.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-actions-l1",
+          "title": "Опиши распорядок",
+          "noteIds": [],
+          "wordIds": [
+            "uegloeoe",
+            "uder",
+            "uedeshe",
+            "t-actions-l1-w4",
+            "t-actions-l1-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть части дня",
+          "challenge": "Назовите середину дня."
+        },
+        {
+          "id": "t-actions-l2",
+          "title": "Назови действие",
+          "noteIds": [],
+          "wordIds": [
+            "herikhe",
+            "amarkha",
+            "untakha",
+            "naadakha",
+            "t-actions-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "говорить о повседневных делах",
+          "challenge": "Перед сном вы хотите почитать книгу."
+        },
+        {
+          "id": "t-actions-l3",
+          "title": "Кто пишет?",
+          "noteIds": [],
+          "wordIds": [
+            "t-actions-l3-w1",
+            "t-actions-l3-w2",
+            "t-actions-l3-w3",
+            "t-actions-l3-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать формы глагола «писать»",
+          "challenge": "Обратитесь к группе. «Вы пишете»."
+        },
+        {
+          "id": "t-actions-l4",
+          "title": "Что было вчера?",
+          "noteIds": [],
+          "wordIds": [
+            "t-actions-l4-w1",
+            "t-actions-l4-w2",
+            "t-actions-l4-w3",
+            "t-actions-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "говорить о чтении в прошедшем времени",
+          "challenge": "Книгу прочитала вся группа. «Мы прочитали»."
+        }
+      ],
+      "badge": "mascot-book"
+    },
+    {
+      "id": "t-order",
+      "title": "Номера и количество",
+      "description": "Порядок, десятки и большие числа.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-order-l1",
+          "title": "Назови этаж",
+          "noteIds": [],
+          "wordIds": [
+            "t-order-l1-w1",
+            "t-order-l1-w2",
+            "t-order-l1-w3",
+            "t-order-l1-w4",
+            "t-order-l1-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть порядковый номер",
+          "challenge": "На лифте кнопка 5. Какой это этаж?"
+        },
+        {
+          "id": "t-order-l2",
+          "title": "Найди своё место",
+          "noteIds": [],
+          "wordIds": [
+            "t-order-l2-w1",
+            "t-order-l2-w2",
+            "t-order-l2-w3",
+            "t-order-l2-w4",
+            "t-order-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать порядковые числа до десяти",
+          "challenge": "В зале десять рядов. Какой ряд последний?"
+        },
+        {
+          "id": "t-order-l3",
+          "title": "Досчитай до ста",
+          "noteIds": [],
+          "wordIds": [
+            "t-order-l3-w1",
+            "t-order-l3-w2",
+            "t-order-l3-w3",
+            "yeren",
+            "t-chisla-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть десятки после пятидесяти",
+          "challenge": "В кассу сдали 100 билетов. Сколько?"
+        },
+        {
+          "id": "t-order-l4",
+          "title": "Прочитай большие числа",
+          "noteIds": [],
+          "wordIds": [
+            "t-order-l4-w1",
+            "t-order-l4-w2",
+            "t-order-l4-w3",
+            "t-order-l4-w4",
+            "t-order-l4-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать сотни, тысячи и миллионы",
+          "challenge": "На счётчике 1 000 000. Назовите число."
+        }
+      ],
+      "badge": "badge-numbers"
+    },
+    {
+      "id": "t-shades",
+      "title": "Оттенки и краски",
+      "description": "От лёгкого оттенка к насыщенному цвету.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-shades-l1",
+          "title": "Подбери оттенок",
+          "noteIds": [],
+          "wordIds": [
+            "t-shades-l1-w1",
+            "t-shades-l1-w2",
+            "t-shades-l1-w3",
+            "t-shades-l1-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать оттенки по окончанию",
+          "challenge": "У листа лёгкий зелёный оттенок. Какой он?"
+        },
+        {
+          "id": "t-shades-l2",
+          "title": "Сравни тона",
+          "noteIds": [],
+          "wordIds": [
+            "t-shades-l2-w1",
+            "t-shades-l2-w2",
+            "t-shades-l2-w3",
+            "t-shades-l2-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "различать серые, белые и чёрные тона",
+          "challenge": "Ищете шубу с серым оттенком."
+        },
+        {
+          "id": "t-shades-l3",
+          "title": "Сделай цвет ярче",
+          "noteIds": [],
+          "wordIds": [
+            "t-shades-l3-w1",
+            "t-shades-l3-w2",
+            "t-shades-l3-w3",
+            "t-shades-l3-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "усиливать название цвета",
+          "challenge": "Летний луг ярко-зелёный. Назовите цвет."
+        },
+        {
+          "id": "t-shades-l4",
+          "title": "Выбери наряд",
+          "noteIds": [],
+          "wordIds": [
+            "t-shades-l4-w1",
+            "t-shades-l4-w2",
+            "t-shades-l4-w3",
+            "t-shades-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "сочетать цвет и предмет одежды",
+          "challenge": "Вам нужна белоснежная шуба."
+        }
+      ],
+      "badge": "mascot-star"
+    },
+    {
+      "id": "t-many",
+      "title": "Один и много",
+      "description": "Говорим о людях и предметах во множественном числе.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-many-l1",
+          "title": "Назови однокурсников",
+          "noteIds": [],
+          "wordIds": [
+            "t-many-l1-w1",
+            "t-many-l1-w2",
+            "t-many-l1-w3",
+            "t-many-l1-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть людей в группе",
+          "challenge": "Как представить своих друзей одним словом?"
+        },
+        {
+          "id": "t-many-l2",
+          "title": "Расскажи о соседях",
+          "noteIds": [],
+          "wordIds": [
+            "t-many-l2-w1",
+            "t-many-l2-w2",
+            "t-many-l2-w3",
+            "t-many-l2-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "употреблять разные формы множественного числа",
+          "challenge": "Рядом живут соседи. Как их назвать?"
+        },
+        {
+          "id": "t-many-l3",
+          "title": "Собери вещи",
+          "noteIds": [],
+          "wordIds": [
+            "t-many-l3-w1",
+            "t-many-l3-w2",
+            "t-many-l3-w3",
+            "t-many-l3-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "называть несколько вещей",
+          "challenge": "Как назвать несколько книг?"
+        },
+        {
+          "id": "t-many-l4",
+          "title": "Расскажи о классе",
+          "noteIds": [],
+          "wordIds": [
+            "t-many-l4-w1",
+            "t-many-l4-w2",
+            "t-many-l4-w3",
+            "t-many-l4-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "сочетать притяжательное местоимение и существительное",
+          "challenge": "Вы представляете учителей своей группы."
+        }
+      ],
+      "badge": "badge-family"
+    },
+    {
+      "id": "t-visit",
+      "title": "Встреча в Улан-Удэ",
+      "description": "Соедините вопросы, время, место и ответы в коротких разговорах.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-visit-l1",
+          "title": "Задай вопрос",
+          "noteIds": [],
+          "wordIds": [
+            "t-visit-l1-w1",
+            "t-visit-l1-w2",
+            "khaana",
+            "t-visit-l1-w4",
+            "t-visit-l1-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "выбирать вопросительное слово",
+          "challenge": "Уточните время встречи. «Во сколько?»"
+        },
+        {
+          "id": "t-visit-l2",
+          "title": "Спроси о группе",
+          "noteIds": [],
+          "wordIds": [
+            "t-visit-l2-w1",
+            "t-visit-l2-w2",
+            "t-visit-l2-w3",
+            "t-visit-l2-w4",
+            "t-visit-l2-w5"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "узнавать размер группы",
+          "dialogueId": "d-t-visit-l2"
+        },
+        {
+          "id": "t-visit-l3",
+          "title": "Предложи занятие",
+          "noteIds": [],
+          "wordIds": [
+            "t-visit-l3-w1",
+            "t-visit-l3-w2",
+            "t-visit-l3-w3",
+            "t-visit-l3-w4"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "обсуждать интересы",
+          "dialogueId": "d-t-visit-l3"
+        },
+        {
+          "id": "t-visit-l4",
+          "title": "Назначь встречу",
+          "noteIds": [],
+          "wordIds": [
+            "t-visit-l1-w4",
+            "t-calendar-l3-w3",
+            "t-visit-l1-w5",
+            "t-calendar-l4-w2",
+            "khaana",
+            "t-town-l4-w4",
+            "t-visit-l4-w7"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false,
+          "skill": "договариваться о новой встрече",
+          "dialogueId": "d-t-visit-l4"
+        }
+      ],
+      "badge": "mascot-graduate"
     },
     {
       "id": "a-fm",
@@ -1096,7 +1971,7 @@
             "khuebueuen",
             "uebgen",
             "nuekher",
-            "uekhibueuen"
+            "uder"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1108,11 +1983,11 @@
           "title": "Урок 7",
           "noteIds": [],
           "wordIds": [
+            "uekhibueuen",
             "uege",
             "gueroeoehen",
             "khuebshe",
-            "uebel",
-            "uender"
+            "uebel"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1124,11 +1999,11 @@
           "title": "Урок 8",
           "noteIds": [],
           "wordIds": [
+            "uender",
             "tuekheryeen",
             "tuerel",
-            "tueuekhe",
-            "uelen",
-            "ueuelen"
+            "khuzueuen",
+            "tueuekhe"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1140,11 +2015,11 @@
           "title": "Урок 9",
           "noteIds": [],
           "wordIds": [
+            "tuegsuuel",
+            "uelen",
+            "ueuelen",
             "ueueden",
-            "ueymoeoen",
-            "oeoerynkhin",
-            "oeoekheguey",
-            "zueydoeoel"
+            "ueymoeoen"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1156,11 +2031,11 @@
           "title": "Урок 10",
           "noteIds": [],
           "wordIds": [
-            "oeoederkhueue",
-            "oeoekhen",
-            "nogoon",
-            "khara",
-            "khueyten"
+            "oeoedeguy",
+            "oeoerynkhin",
+            "oeoekheguey",
+            "zueydoeoel",
+            "oeoederkhueue"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1172,11 +2047,11 @@
           "title": "Урок 11",
           "noteIds": [],
           "wordIds": [
-            "namar",
-            "manay",
-            "nyutag",
-            "hueuelshyn",
-            "hara"
+            "oeoekhen",
+            "nogoon",
+            "khara",
+            "khueyten",
+            "namar"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1188,11 +2063,11 @@
           "title": "Урок 12",
           "noteIds": [],
           "wordIds": [
-            "nimgen",
-            "muelhen",
-            "shere",
-            "shanga",
-            "halkhin"
+            "manay",
+            "nyutag",
+            "hueuelshyn",
+            "hara",
+            "nimgen"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1204,11 +2079,11 @@
           "title": "Урок 13",
           "noteIds": [],
           "wordIds": [
-            "khonkho",
-            "duugarkha",
-            "shubuun",
-            "ueden",
-            "ende"
+            "muelhen",
+            "shere",
+            "shanga",
+            "halkhin",
+            "khonkho"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1220,11 +2095,11 @@
           "title": "Урок 14",
           "noteIds": [],
           "wordIds": [
-            "narhan",
-            "ulyaahan",
-            "urgadag",
-            "moyhon",
-            "oy"
+            "duugarkha",
+            "shubuun",
+            "ueden",
+            "ende",
+            "narhan"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1236,11 +2111,11 @@
           "title": "Урок 15",
           "noteIds": [],
           "wordIds": [
-            "soo",
-            "tomo",
-            "zhezhe",
-            "an",
-            "bulgan"
+            "ulyaahan",
+            "urgadag",
+            "moyhon",
+            "oy",
+            "soo"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1250,11 +2125,26 @@
         {
           "id": "u2-l16",
           "title": "Урок 16",
+          "noteIds": [],
+          "wordIds": [
+            "tomo",
+            "zhezhe",
+            "an",
+            "bulgan",
+            "zerlig"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false
+        },
+        {
+          "id": "u2-l17",
+          "title": "Урок 17",
           "noteIds": [
             "note-vowel-harmony"
           ],
           "wordIds": [
-            "zerlig",
             "amitan",
             "zhel",
             "ene",
@@ -1389,9 +2279,9 @@
           "wordIds": [
             "nyuden",
             "arban-nayma",
+            "uekhibueud",
             "khoeoereldene",
-            "shekhen",
-            "duulakha"
+            "shekhen"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1403,11 +2293,11 @@
           "title": "Урок 7",
           "noteIds": [],
           "wordIds": [
+            "duulakha",
             "khudal",
             "uenen",
             "ger",
-            "goyo",
-            "barigdana"
+            "goyo"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1419,11 +2309,11 @@
           "title": "Урок 8",
           "noteIds": [],
           "wordIds": [
+            "barigdana",
             "namda",
             "beeley",
             "yoho-zanshalta",
-            "yohotoy",
-            "khuen"
+            "yohotoy"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1435,11 +2325,11 @@
           "title": "Урок 9",
           "noteIds": [],
           "wordIds": [
+            "khuen",
             "dulaan",
             "oyono",
             "takhyaa",
-            "dalbaraa",
-            "harkhyaag"
+            "dalbaraa"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1451,11 +2341,11 @@
           "title": "Урок 10",
           "noteIds": [],
           "wordIds": [
+            "harkhyaag",
             "olon",
             "gazaaguur",
             "urgakha",
-            "taryaan",
-            "haynaar"
+            "taryaan"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1467,11 +2357,11 @@
           "title": "Урок 11",
           "noteIds": [],
           "wordIds": [
+            "haynaar",
             "yootogor",
             "goyookho",
             "oryoo",
-            "medueuelel",
-            "uenyeen"
+            "medueuelel"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1483,11 +2373,11 @@
           "title": "Урок 12",
           "noteIds": [],
           "wordIds": [
+            "uenyeen",
             "uekhibueued",
             "tuelyeen",
             "huekhe",
-            "uezeg",
-            "erdem"
+            "uezeg"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1499,11 +2389,11 @@
           "title": "Урок 13",
           "noteIds": [],
           "wordIds": [
+            "erdem",
             "ayaga",
             "edyeen",
             "edyeelueuelkhe",
-            "khyuroeoedekhe",
-            "khakhalkha"
+            "khyuroeoedekhe"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1515,11 +2405,11 @@
           "title": "Урок 14",
           "noteIds": [],
           "wordIds": [
+            "khakhalkha",
             "deezhe",
             "say",
             "khuekhyuun",
-            "gazaa",
-            "besheg"
+            "gazaa"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1531,11 +2421,11 @@
           "title": "Урок 15",
           "noteIds": [],
           "wordIds": [
+            "besheg",
             "kharyuu",
             "tanyuulkha",
             "naadakha",
-            "namayye",
-            "khuebueuen-2"
+            "namayye"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1547,11 +2437,11 @@
           "title": "Урок 16",
           "noteIds": [],
           "wordIds": [
+            "khuebueuen-2",
             "beshekhe",
             "ekhin",
             "sharasa",
-            "ulaykha",
-            "nogoon-2"
+            "ulaykha"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1563,11 +2453,11 @@
           "title": "Урок 17",
           "noteIds": [],
           "wordIds": [
+            "nogoon-2",
             "edyeen-2",
             "khuhan",
             "seseg",
-            "nabshahan",
-            "ubhen"
+            "nabshahan"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1579,11 +2469,11 @@
           "title": "Урок 18",
           "noteIds": [],
           "wordIds": [
+            "ubhen",
             "urgasa",
             "khuryaakha",
             "khaluun",
-            "khalyuun",
-            "kharuu"
+            "khalyuun"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -1597,6 +2487,7 @@
             "note-vowel-harmony"
           ],
           "wordIds": [
+            "kharuu",
             "kholoo",
             "kholyoo",
             "khalaa",
@@ -1617,7 +2508,6 @@
             "s-l2-e1-8",
             "s-l2-e1-9",
             "s-l2-e1-10",
-            "s-l2-e1-11",
             "s-l2-e1-12",
             "s-l2-e1-13",
             "s-l2-e1-14",
@@ -1682,9 +2572,9 @@
           "wordIds": [
             "huukha",
             "khazhuudan",
+            "bukhe",
             "zun",
-            "zon",
-            "uekher"
+            "zon"
           ],
           "minimalPairIds": [
             "mp-huukha-haakha"
@@ -1698,11 +2588,11 @@
           "title": "Урок 3",
           "noteIds": [],
           "wordIds": [
+            "uekher",
             "udara-tatakha",
             "khun-shubuun",
             "shene",
-            "haakha",
-            "bakha"
+            "haakha"
           ],
           "minimalPairIds": [
             "mp-zon-zun"
@@ -1716,11 +2606,11 @@
           "title": "Урок 4",
           "noteIds": [],
           "wordIds": [
+            "bakha",
             "yerakhe",
             "dakha",
             "ueuerge",
-            "taba",
-            "taabari"
+            "taba"
           ],
           "minimalPairIds": [
             "mp-dakha-daakha"
@@ -1734,11 +2624,11 @@
           "title": "Урок 5",
           "noteIds": [],
           "wordIds": [
+            "taabari",
             "shakhakha",
             "shaakha",
             "khatakha",
-            "khataakha",
-            "zan"
+            "khataakha"
           ],
           "minimalPairIds": [
             "mp-zan-zaan"
@@ -1752,11 +2642,11 @@
           "title": "Урок 6",
           "noteIds": [],
           "wordIds": [
+            "zan",
             "abari-zan",
             "baraa",
             "uemdekhe",
-            "daakha",
-            "nahan-2"
+            "daakha"
           ],
           "minimalPairIds": [
             "mp-doro-doroo"
@@ -1770,11 +2660,11 @@
           "title": "Урок 7",
           "noteIds": [],
           "wordIds": [
+            "nahan-2",
             "taakha",
             "gakhay",
             "khadaahan",
-            "modon",
-            "namag"
+            "modon"
           ],
           "minimalPairIds": [
             "mp-ono-onoo"
@@ -1788,11 +2678,11 @@
           "title": "Урок 8",
           "noteIds": [],
           "wordIds": [
+            "namag",
             "zaan",
             "barbagar",
             "abakha",
-            "dalbagar",
-            "daarakha"
+            "dalbagar"
           ],
           "minimalPairIds": [
             "mp-bodol-boodo-l"
@@ -1806,11 +2696,11 @@
           "title": "Урок 9",
           "noteIds": [],
           "wordIds": [
+            "daarakha",
             "doro",
             "doroo",
             "tere-doroo",
-            "argamzha",
-            "hanal"
+            "argamzha"
           ],
           "minimalPairIds": [
             "mp-tukha-tuukha"
@@ -1824,11 +2714,11 @@
           "title": "Урок 10",
           "noteIds": [],
           "wordIds": [
+            "hanal",
             "bolgokho",
             "bookho",
             "bozho-zhezhe",
-            "boozho",
-            "boozhyn-tashuur"
+            "boozho"
           ],
           "minimalPairIds": [
             "mp-eshe-eshee-n"
@@ -1842,11 +2732,11 @@
           "title": "Урок 11",
           "noteIds": [],
           "wordIds": [
+            "boozhyn-tashuur",
             "negel-onotoy-yohotoy",
             "onoo",
             "ono",
-            "godli",
-            "bayna"
+            "godli"
           ],
           "minimalPairIds": [
             "mp-duerekhe-dueuerekhe"
@@ -1860,11 +2750,11 @@
           "title": "Урок 12",
           "noteIds": [],
           "wordIds": [
+            "bayna",
             "bodol",
             "boodol",
             "undegen",
-            "tashuur",
-            "zurakha"
+            "tashuur"
           ],
           "minimalPairIds": [
             "mp-khada-khuda"
@@ -1878,11 +2768,11 @@
           "title": "Урок 13",
           "noteIds": [],
           "wordIds": [
+            "zurakha",
             "khueyten-2",
             "ug",
             "uukha",
-            "yerekhe",
-            "tukha"
+            "yerekhe"
           ],
           "minimalPairIds": [
             "mp-khara-khura"
@@ -1896,11 +2786,11 @@
           "title": "Урок 14",
           "noteIds": [],
           "wordIds": [
+            "tukha",
             "mal",
             "tukhamni-bolonoguey",
             "zuurakha",
-            "buudakha",
-            "ug-garbal"
+            "buudakha"
           ],
           "minimalPairIds": [
             "mp-ula-uula"
@@ -1914,11 +2804,11 @@
           "title": "Урок 15",
           "noteIds": [],
           "wordIds": [
+            "ug-garbal",
             "urag",
             "uurag-tarkhi",
             "tuukha",
-            "beeley-2",
-            "yabakha"
+            "beeley-2"
           ],
           "minimalPairIds": [
             "mp-ula-ulaa"
@@ -1932,11 +2822,11 @@
           "title": "Урок 16",
           "noteIds": [],
           "wordIds": [
+            "yabakha",
             "tekhe",
             "muergedeg",
             "khaana",
-            "eshe",
-            "eshee-n"
+            "eshe"
           ],
           "minimalPairIds": [
             "mp-dara-daara"
@@ -1950,11 +2840,11 @@
           "title": "Урок 17",
           "noteIds": [],
           "wordIds": [
+            "eshee-n",
             "noohon",
             "beshe",
-            "tuekhyeerkhe",
-            "zueuebshe",
-            "zuebshekhe"
+            "nukher",
+            "tuekhyeerkhe"
           ],
           "minimalPairIds": [
             "mp-boro-boroo"
@@ -1968,11 +2858,11 @@
           "title": "Урок 18",
           "noteIds": [],
           "wordIds": [
+            "zueuebshe",
+            "zuebshekhe",
             "khuergekhe",
             "khueuerge",
-            "duere",
-            "tuemer",
-            "dueuerekhe"
+            "duere"
           ],
           "minimalPairIds": [
             "mp-shueder-shueueder"
@@ -1986,11 +2876,11 @@
           "title": "Урок 19",
           "noteIds": [],
           "wordIds": [
+            "tuemer",
+            "dueuerekhe",
             "barikha",
             "ueuerge-2",
-            "naran",
-            "ezhy",
-            "dueuergekhe"
+            "naran"
           ],
           "minimalPairIds": [
             "mp-uelen-ueuelen"
@@ -2004,11 +2894,11 @@
           "title": "Урок 20",
           "noteIds": [],
           "wordIds": [
+            "ezhy",
+            "dueuergekhe",
             "kharakha",
             "aashalkha",
-            "duerekhe",
-            "uergekhe",
-            "dueuerekhe-2"
+            "duerekhe"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2020,11 +2910,11 @@
           "title": "Урок 21",
           "noteIds": [],
           "wordIds": [
+            "uergekhe",
+            "dueuerekhe-2",
             "rroo",
             "khada",
-            "khuda",
-            "khura",
-            "ula"
+            "khuda"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2036,11 +2926,11 @@
           "title": "Урок 22",
           "noteIds": [],
           "wordIds": [
+            "khura",
+            "ula",
             "uula",
             "ulaa",
-            "zan-2",
-            "dara-2",
-            "daara"
+            "zan-2"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2050,13 +2940,26 @@
         {
           "id": "u4-l23",
           "title": "Урок 23",
+          "noteIds": [],
+          "wordIds": [
+            "dara-2",
+            "daara",
+            "boro",
+            "boroo",
+            "shueder"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false
+        },
+        {
+          "id": "u4-l24",
+          "title": "Урок 24",
           "noteIds": [
             "note-vowel-harmony"
           ],
           "wordIds": [
-            "boro",
-            "boroo",
-            "shueder",
             "shueueder",
             "ueuelen-2",
             "khuhan-2"
@@ -2064,7 +2967,6 @@
           "minimalPairIds": [],
           "letterIds": [],
           "sentenceIds": [
-            "s-l3-e1-1",
             "s-l3-e1-2",
             "s-l3-e1-3",
             "s-l3-e1-4",
@@ -2124,7 +3026,6 @@
             "s-l3-e6-3",
             "s-l3-e6-4",
             "s-l3-e6-5",
-            "s-l3-e6-6",
             "s-l3-e6-7",
             "s-l3-e6-8",
             "s-l3-e6-9",
@@ -2247,7 +3148,7 @@
             "uytan",
             "khabshakha",
             "khashadag",
-            "amzhalta"
+            "khun"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2259,11 +3160,11 @@
           "title": "Урок 8",
           "noteIds": [],
           "wordIds": [
+            "amzhalta",
             "agnuuri",
             "gutal",
             "uymar",
-            "haalishad",
-            "tuylakha"
+            "khul"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2275,11 +3176,11 @@
           "title": "Урок 9",
           "noteIds": [],
           "wordIds": [
+            "haalishad",
+            "tuylakha",
             "guykha",
             "ekhe",
-            "khelen",
-            "asha-tupa",
-            "khuendy"
+            "khelen"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2291,11 +3192,11 @@
           "title": "Урок 10",
           "noteIds": [],
           "wordIds": [
+            "asha-tupa",
+            "khuendy",
             "miisgey",
             "deere",
-            "ekhe-esege",
-            "uelgekhe",
-            "uergemzhe"
+            "ekhe-esege"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2307,11 +3208,11 @@
           "title": "Урок 11",
           "noteIds": [],
           "wordIds": [
+            "uelgekhe",
+            "uergemzhe",
             "buekhen",
             "sagaan",
-            "eber-2",
-            "uengerkhe",
-            "uetelhen"
+            "eber-2"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2323,11 +3224,11 @@
           "title": "Урок 12",
           "noteIds": [],
           "wordIds": [
+            "uengerkhe",
+            "uetelhen",
             "kheregtey",
             "too",
-            "gay",
-            "uragshaguey",
-            "ukhaaguey"
+            "gay"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2339,11 +3240,11 @@
           "title": "Урок 13",
           "noteIds": [],
           "wordIds": [
+            "uragshaguey",
+            "ukhaaguey",
             "taharshaguey",
             "tooloshoguey",
-            "torokho",
-            "gartakha",
-            "zhargal"
+            "torokho"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2355,11 +3256,11 @@
           "title": "Урок 14",
           "noteIds": [],
           "wordIds": [
+            "gartakha",
+            "zhargal",
             "medekheguey",
             "zobolon",
-            "shandagan",
-            "sag",
-            "burgaahan"
+            "khemnesheguy"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2371,11 +3272,11 @@
           "title": "Урок 15",
           "noteIds": [],
           "wordIds": [
+            "shandagan",
+            "sag",
+            "burgaahan",
             "obyoorkhoguy",
-            "unge",
-            "orokho",
-            "shugy",
-            "kharanguey"
+            "unge"
           ],
           "minimalPairIds": [],
           "letterIds": [],
@@ -2385,11 +3286,26 @@
         {
           "id": "u5-l16",
           "title": "Урок 16",
+          "noteIds": [],
+          "wordIds": [
+            "orokho",
+            "shugy",
+            "kharanguey",
+            "ubel",
+            "uber"
+          ],
+          "minimalPairIds": [],
+          "letterIds": [],
+          "sentenceIds": [],
+          "categorize": false
+        },
+        {
+          "id": "u5-l17",
+          "title": "Урок 17",
           "noteIds": [
             "note-vowel-harmony"
           ],
           "wordIds": [
-            "uber",
             "sahan",
             "bayarlakha",
             "harshaganakha",

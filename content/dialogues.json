@@ -518,5 +518,213 @@
         "wordId": "bi-nege-uege-besheneb"
       }
     ]
+  },
+  {
+    "id": "d-t-chasti-tela-l3",
+    "title": "Спроси о здоровье",
+    "scene": "Сэсэг интересуется вашим здоровьем.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-chasti-tela-l3-w3"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-chasti-tela-l3-w2"
+      }
+    ]
+  },
+  {
+    "id": "d-t-chasti-tela-l4",
+    "title": "Объясни, что болит",
+    "scene": "На приёме у врача.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-chasti-tela-l4-w2"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-chasti-tela-l4-w3"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-chasti-tela-l4-w4"
+      }
+    ]
+  },
+  {
+    "id": "d-t-calendar-l2",
+    "title": "Назови день недели",
+    "scene": "Вы с Сэсэг сверяете расписание.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-calendar-l2-w4"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-calendar-l2-w5"
+      }
+    ]
+  },
+  {
+    "id": "d-t-calendar-l4",
+    "title": "Спроси время",
+    "scene": "На часах ровно десять.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-calendar-l4-w4"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-calendar-l4-w5"
+      }
+    ]
+  },
+  {
+    "id": "d-t-weather-l4",
+    "title": "Обсуди прогноз",
+    "scene": "Вы решаете, идти ли гулять.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-weather-l4-w4"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-weather-l4-w5"
+      },
+      {
+        "role": "learner",
+        "wordId": "muenoeoeder-dulaan"
+      }
+    ]
+  },
+  {
+    "id": "d-t-people-l3",
+    "title": "Представься вежливо",
+    "scene": "Вы знакомитесь с новым соседом.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-people-l3-w2"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-people-l3-w3"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-people-l3-w4"
+      }
+    ]
+  },
+  {
+    "id": "d-t-people-l4",
+    "title": "Расскажи об учёбе",
+    "scene": "На знакомстве вас спрашивают о занятиях.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-people-l4-w3"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-people-l4-w2"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-people-l4-w4"
+      }
+    ]
+  },
+  {
+    "id": "d-t-visit-l2",
+    "title": "Спроси о группе",
+    "scene": "Вы знакомите Сэсэг со своей группой.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-visit-l2-w2"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-visit-l2-w3"
+      },
+      {
+        "role": "partner",
+        "wordId": "t-visit-l2-w4"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-visit-l2-w5"
+      }
+    ]
+  },
+  {
+    "id": "d-t-visit-l3",
+    "title": "Предложи занятие",
+    "scene": "После занятий разговор зашёл о спорте.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-visit-l3-w1"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-visit-l3-w2"
+      },
+      {
+        "role": "partner",
+        "wordId": "t-visit-l3-w3"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-visit-l3-w4"
+      }
+    ]
+  },
+  {
+    "id": "d-t-visit-l4",
+    "title": "Назначь встречу",
+    "scene": "Сэсэг уточняет планы на завтра.",
+    "lines": [
+      {
+        "role": "partner",
+        "wordId": "t-visit-l1-w4",
+        "punctuation": "?"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-calendar-l3-w3",
+        "punctuation": "."
+      },
+      {
+        "role": "partner",
+        "wordId": "t-visit-l1-w5",
+        "punctuation": "?"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-calendar-l4-w2",
+        "punctuation": "."
+      },
+      {
+        "role": "partner",
+        "wordId": "khaana",
+        "punctuation": "?"
+      },
+      {
+        "role": "learner",
+        "wordId": "t-town-l4-w4",
+        "punctuation": "."
+      },
+      {
+        "role": "learner",
+        "wordId": "t-visit-l4-w7"
+      }
+    ]
   }
 ]

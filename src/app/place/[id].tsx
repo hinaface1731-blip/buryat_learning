@@ -63,7 +63,8 @@ export default function PlaceScreen() {
           </Row>
         ))}
       </Card>
-      {!state ? <Button title="К урокам" onPress={() => router.replace('/')} /> : <>
+      <Button title="К урокам" onPress={() => router.replace('/')} />
+      {state && <>
       <Row style={{ justifyContent: 'space-between' }}>
         <T v="heading">Задания места</T>
         <T v="label" muted>

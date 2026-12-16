@@ -30,20 +30,25 @@ export function buildLesson(lessonId: string, content: Content, pools: Pools, op
   const scene = dialogue ? dialogueScene(dialogue, pools.itemById, [pools.sceneItemsByLesson.get(lessonId) ?? [], ...pool], rng) : null;
 
   // Retrieve a previously introduced expression before the new scene.
-  const sequence = content.course.units.flatMap(u => u.lessons).filter(l => l.dialogueId);
+  const sequence = content.course.units.flatMap(u => u.lessons).filter(l => l.dialogueId || l.challenge);
   const prior = sequence[sequence.indexOf(lesson) - 1];
-  const familiar = prior && (pools.lessonItems.get(prior.id) ?? []).find(it => !items.includes(it));
+  const familiar = prior && (pools.lessonItems.get(prior.id) ?? []).find(it => !items.some(item => item.id === it.id));
   const unambiguous = familiar && !pools.courseItems.some(other =>
     other.id !== familiar.id && other.russian === familiar.russian && other.buryat !== familiar.buryat);
   const recall = familiar && unambiguous && familiar.buryat.length <= 18 && familiar.kind === 'word'
     ? typeAnswer(familiar, 'control')
     : familiar ? multipleChoice(familiar, 'ru-bur', pool, rng, 'control') : null;
   const match = matchPairs(items, rng, 'training');
+  // The final card is the answer to the lesson's scenario. Keep it out of the random drill.
+  const target = lesson.challenge ? items[items.length - 1] : undefined;
+  const task = target ? buildPhrase(target, rng, 'control') ?? spellWord(target, pool, rng, 'control') : null;
+  const challenge = lesson.challenge && (task?.type === 'spell_word' || task?.type === 'build_sentence')
+    ? { ...task, prompt: lesson.challenge } : null;
   const rest = [
     ...sample(items, items.length, rng).map((it) => pictureChoice(it, pool, rng, 'training')).filter(notNull).slice(0, 3),
     ...sample(pairs, 2, rng).map((p) => minimalPairChoose(p, content.wordById, rng, 'training')),
     // Новые фразы собирают по частям. Самостоятельный ввод оставляем для знакомого материала.
-    ...sample(items, 2, rng).map((it) =>
+    ...sample(items.filter(it => it !== target), 2, rng).map((it) =>
       dialogue ? (buildPhrase(it, rng, 'application') ?? spellWord(it, pool, rng, 'application')) : (spellWord(it, pool, rng, 'application') ?? buildPhrase(it, rng, 'application')),
     ),
     ...sample(items, 1, rng).map((it) => listenAndChoose(it, opts.hasAudio, pool, rng, 'control')),
@@ -52,7 +57,7 @@ export function buildLesson(lessonId: string, content: Content, pools: Pools, op
   ].filter(notNull);
 
   // На первый вопрос по новым единицам остаётся то, что не заняли остальные задания.
-  const reserved = (recall ? 1 : 0) + rest.length + (match ? 1 : 0) + (scene ? 1 : 0);
+  const reserved = (challenge ? 1 : 0) + (recall ? 1 : 0) + rest.length + (match ? 1 : 0) + (scene ? 1 : 0);
   const room = MAX_TASKS - reserved;
   const asked = items.slice(0, Math.max(0, room));
   const stream: Exercise[] = items.flatMap((item, i): Exercise[] => {
@@ -67,7 +72,7 @@ export function buildLesson(lessonId: string, content: Content, pools: Pools, op
     .filter(notNull);
 
   // Сцена — всегда в конце: в ней пригождается всё, что только что выучили.
-  return dedupeKeys([...notes, ...stream, ...(match ? [match] : []), ...shuffle([...rest, ...control], rng), ...(recall ? [recall] : []), ...(scene ? [scene] : [])]);
+  return dedupeKeys([...notes, ...stream, ...(match ? [match] : []), ...shuffle([...rest, ...control], rng), ...(recall ? [recall] : []), ...(scene ? [scene] : []), ...(challenge ? [challenge] : [])]);
 }
 
 /** Кто произносит реплику: партнёр — Сэсэг, всё остальное говорит сам ученик. */

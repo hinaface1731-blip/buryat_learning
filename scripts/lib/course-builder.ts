@@ -1,3 +1,4 @@
+import continuation from '../../content/continuation.json';
 import type { Course, Lesson, Letter, MinimalPair, Sentence, Unit, Word } from '../../src/content/schema';
 
 import { AUDIO_THEMES, audioTag } from './audio-words';
@@ -216,5 +217,16 @@ export function buildCourse(input: { words: Word[]; pairs: MinimalPair[]; senten
   const taught = new Set(units.flatMap((u) => u.lessons.flatMap((l) => l.wordIds)));
   const audio = audioUnit(teachable, taught);
   if (audio) units.splice(units.findIndex((u) => u.id === 'u1'), 0, audio);
+  // Replace draft topics only after assembling legacy audio lessons to preserve their IDs.
+  if (input.words.some(w => w.tags.includes('continuation'))) {
+    const authored = continuation.units.map(u => ({
+      ...u, lessons: u.lessons.map(l => ({ ...emptyLesson(l.id, l.title), ...l })),
+    }));
+    for (const chapter of authored) {
+      const index = units.findIndex(u => u.id === chapter.id);
+      if (index >= 0) units.splice(index, 1);
+    }
+    units.splice(units.findIndex(u => u.id === 't-shkola') + 1, 0, ...authored);
+  }
   return { id: 'buryat-mvp', title: 'Бурятский язык с нуля', units };
 }

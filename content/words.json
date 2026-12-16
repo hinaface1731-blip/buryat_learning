@@ -768,8 +768,8 @@
       "үнеэн (текст урока)"
     ],
     "form": null,
-    "excluded": false,
-    "comment": "",
+    "excluded": true,
+    "comment": "Исключена спорная форма. Основная карточка uenyeen.",
     "origin": {
       "buryat": "унеэн",
       "russian": "корова"
@@ -2879,7 +2879,7 @@
   {
     "id": "khugshen-ezhy",
     "kind": "word",
-    "buryat": "хугшэн эжы",
+    "buryat": "хүгшэн эжы",
     "russian": "бабушка",
     "alternatives": [],
     "source": {
@@ -2892,15 +2892,15 @@
       "phrase"
     ],
     "verified": false,
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [],
     "possible_typo": true,
     "typo_candidates": [
       "хүгшэн (текст урока)"
     ],
     "form": null,
-    "excluded": false,
-    "comment": "",
+    "excluded": true,
+    "comment": "Дубль khuegshen-ezhy после исправления гласной. Оставлена одна карточка.",
     "origin": {
       "buryat": "хугшэн эжы",
       "russian": "бабушка"
@@ -3009,6 +3009,9 @@
     "buryat": "ерэн",
     "russian": "девяносто",
     "alternatives": [],
+    "acceptedBuryat": [
+      "ерэ"
+    ],
     "source": {
       "book": "bxr-textbook",
       "page": 12,
@@ -3152,6 +3155,9 @@
     "buryat": "юһэ",
     "russian": "девять",
     "alternatives": [],
+    "acceptedBuryat": [
+      "юһэн"
+    ],
     "source": {
       "book": "bxr-textbook",
       "page": 12,
@@ -3262,8 +3268,10 @@
     "id": "nyuden",
     "kind": "word",
     "buryat": "нюдэн",
-    "russian": "глаза",
-    "alternatives": [],
+    "russian": "глаз",
+    "alternatives": [
+      "глаза"
+    ],
     "source": {
       "book": "bxr-textbook",
       "page": 12,
@@ -3274,13 +3282,13 @@
       "audio:7"
     ],
     "verified": false,
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [],
     "possible_typo": false,
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "нюдэн",
       "russian": "глаза"
@@ -5712,6 +5720,9 @@
     "buryat": "таба",
     "russian": "пять",
     "alternatives": [],
+    "acceptedBuryat": [
+      "табан"
+    ],
     "source": {
       "book": "bxr-textbook",
       "page": 16,
@@ -6022,7 +6033,7 @@
     "id": "uemdekhe",
     "kind": "word",
     "buryat": "үмдэхэ",
-    "russian": "одевать",
+    "russian": "надевать",
     "alternatives": [],
     "source": {
       "book": "bxr-textbook",
@@ -6034,13 +6045,13 @@
       "audio:8"
     ],
     "verified": false,
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [],
     "possible_typo": false,
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "үмдэхэ",
       "russian": "одевать"
@@ -9583,8 +9594,8 @@
       "хүйтэн (текст урока)"
     ],
     "form": null,
-    "excluded": false,
-    "comment": "",
+    "excluded": true,
+    "comment": "Исключена спорная форма. Основная карточка khueyten.",
     "origin": {
       "buryat": "хуйтэн",
       "russian": "холодный"
@@ -11999,7 +12010,7 @@
   {
     "id": "ta-olon-ger-bueletey-guet",
     "kind": "word",
-    "buryat": "Та олон гэр бүлэтэй гүт?",
+    "buryat": "Танай бүлэ ехэ гү?",
     "russian": "У вас большая семья?",
     "alternatives": [],
     "source": {
@@ -12020,7 +12031,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "обратный перевод: У вас большая семья?",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "Та олон гэр бүлэтэй гүт?",
       "russian": "У вас большая семья?"
@@ -12060,7 +12071,7 @@
     "id": "bi-akhatayb",
     "kind": "word",
     "buryat": "Би ахатайб.",
-    "russian": "У меня есть брат.",
+    "russian": "У меня есть старший брат.",
     "alternatives": [],
     "source": {
       "book": "translator",
@@ -12080,7 +12091,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "обратный перевод: У меня есть брат.",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "Би ахатайб.",
       "russian": "У меня есть брат."
@@ -12090,7 +12101,7 @@
     "id": "bi-egesheteyb",
     "kind": "word",
     "buryat": "Би эгэшэтэйб.",
-    "russian": "У меня есть сестра.",
+    "russian": "У меня есть старшая сестра.",
     "alternatives": [],
     "source": {
       "book": "translator",
@@ -12110,7 +12121,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "обратный перевод: У меня есть сестра.",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "Би эгэшэтэйб.",
       "russian": "У меня есть сестра."
@@ -12120,7 +12131,7 @@
     "id": "say-uukha-duratay-guet",
     "kind": "word",
     "buryat": "Сай ууха дуратай гүт?",
-    "russian": "Хотите чаю?",
+    "russian": "Вы любите пить чай?",
     "alternatives": [],
     "source": {
       "book": "translator",
@@ -12140,7 +12151,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "обратный перевод: Хотите чаю?",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "Сай ууха дуратай гүт?",
       "russian": "Хотите чаю?"
@@ -12149,7 +12160,7 @@
   {
     "id": "tiime-bayarlaab",
     "kind": "word",
-    "buryat": "Тиимэ, баярлааб.",
+    "buryat": "Тиимэ, баярлаа.",
     "russian": "Да, спасибо.",
     "alternatives": [],
     "source": {
@@ -12170,7 +12181,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "обратный перевод: Да, спасибо.",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "Тиимэ, баярлааб.",
       "russian": "Да, спасибо."
@@ -12538,9 +12549,10 @@
     "id": "buuza",
     "kind": "word",
     "buryat": "бууза",
-    "russian": "позы",
+    "russian": "буузы",
     "alternatives": [
-      "буузы"
+      "позы",
+      "бууза"
     ],
     "source": {
       "book": "temslov",
@@ -12550,13 +12562,13 @@
       "unit:eda"
     ],
     "verified": false,
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [],
     "possible_typo": false,
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "бууза",
       "russian": "позы"
@@ -13419,7 +13431,7 @@
   {
     "id": "kharandaa",
     "kind": "word",
-    "buryat": "харандаа",
+    "buryat": "карандаш",
     "russian": "карандаш",
     "alternatives": [],
     "source": {
@@ -13437,7 +13449,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "Обратный перевод совпал",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "харандаа",
       "russian": "карандаш"
@@ -14546,7 +14558,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "обратный перевод: Ты ходишь в школу?",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "Ши һургуули ошоно гүш?",
       "russian": "Ты идёшь в школу?"
@@ -14556,7 +14568,7 @@
     "id": "tiime-bi-hurguuli-oshokhob",
     "kind": "word",
     "buryat": "Тиимэ, би һургуули ошохоб.",
-    "russian": "Да, я иду в школу.",
+    "russian": "Да, я пойду в школу.",
     "alternatives": [],
     "source": {
       "book": "translator",
@@ -14576,7 +14588,7 @@
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "Переводчик вернул латинскую h вместо һ: заменена; обратный перевод: Да, я иду в школу.",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "Тиимэ, би һургуули ошохоб.",
       "russian": "Да, я иду в школу."
@@ -14973,6 +14985,9 @@
     "buryat": "гурбан",
     "russian": "три",
     "alternatives": [],
+    "acceptedBuryat": [
+      "гурба"
+    ],
     "source": {
       "book": "burfm-audio",
       "section": "urok-3-mixdown, 56.73 с"
@@ -14999,6 +15014,9 @@
     "buryat": "зургаан",
     "russian": "шесть",
     "alternatives": [],
+    "acceptedBuryat": [
+      "зургаа"
+    ],
     "source": {
       "book": "burfm-audio",
       "section": "urok-3-mixdown, 63.51 с"
@@ -15025,6 +15043,9 @@
     "buryat": "долоон",
     "russian": "семь",
     "alternatives": [],
+    "acceptedBuryat": [
+      "долоо"
+    ],
     "source": {
       "book": "burfm-audio",
       "section": "urok-3-mixdown, 65.93 с"
@@ -15051,6 +15072,9 @@
     "buryat": "арбан",
     "russian": "десять",
     "alternatives": [],
+    "acceptedBuryat": [
+      "арба"
+    ],
     "source": {
       "book": "burfm-audio",
       "section": "urok-3-mixdown, 72.95 с"
@@ -15077,6 +15101,9 @@
     "buryat": "найман",
     "russian": "восемь",
     "alternatives": [],
+    "acceptedBuryat": [
+      "найма"
+    ],
     "source": {
       "book": "kids-audio",
       "section": "urok-9, 144.0 с"
@@ -16616,8 +16643,10 @@
     "id": "uedeshe",
     "kind": "word",
     "buryat": "үдэшэ",
-    "russian": "вечером",
-    "alternatives": [],
+    "russian": "вечер",
+    "alternatives": [
+      "вечером"
+    ],
     "source": {
       "book": "burfm-audio",
       "section": "urok-19-mixdown, 85.09 с"
@@ -16626,13 +16655,13 @@
       "audio:19"
     ],
     "verified": false,
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [],
     "possible_typo": false,
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "написание по словарю, звучание — из аудиоурока",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "үдэшэ",
       "russian": "вечером"
@@ -16642,8 +16671,10 @@
     "id": "herikhe",
     "kind": "word",
     "buryat": "һэрихэ",
-    "russian": "проснуться",
-    "alternatives": [],
+    "russian": "просыпаться",
+    "alternatives": [
+      "проснуться"
+    ],
     "source": {
       "book": "burfm-audio",
       "section": "urok-19-mixdown, 95.79 с"
@@ -16652,13 +16683,13 @@
       "audio:19"
     ],
     "verified": false,
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [],
     "possible_typo": false,
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "написание по словарю, звучание — из аудиоурока",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "һэрихэ",
       "russian": "проснуться"
@@ -16694,8 +16725,11 @@
     "id": "delgueuer",
     "kind": "word",
     "buryat": "дэлгүүр",
-    "russian": "магазин",
-    "alternatives": [],
+    "russian": "рынок",
+    "alternatives": [
+      "базар",
+      "магазин"
+    ],
     "source": {
       "book": "burfm-audio",
       "section": "urok-19-mixdown, 113.71 с"
@@ -16704,13 +16738,13 @@
       "audio:19"
     ],
     "verified": false,
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [],
     "possible_typo": false,
     "typo_candidates": [],
     "form": null,
     "excluded": false,
-    "comment": "написание по словарю, звучание — из аудиоурока",
+    "comment": "Редактура «Сайн!». Первоначальная пара сохранена в origin, требуется сверка носителем.",
     "origin": {
       "buryat": "дэлгүүр",
       "russian": "магазин"
@@ -16948,6 +16982,4880 @@
     "origin": {
       "buryat": "Сагаалган",
       "russian": "праздник белого месяца"
+    }
+  },
+  {
+    "id": "t-chisla-l1-w1",
+    "kind": "word",
+    "buryat": "нэгэн",
+    "russian": "один",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "нэгэ"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до пяти"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "нэгэн",
+      "russian": "один"
+    }
+  },
+  {
+    "id": "t-chisla-l1-w3",
+    "kind": "word",
+    "buryat": "гурба",
+    "russian": "три",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "гурбан"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до пяти"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гурба",
+      "russian": "три"
+    }
+  },
+  {
+    "id": "t-chisla-l1-w4",
+    "kind": "word",
+    "buryat": "дүрбэ",
+    "russian": "четыре",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "дүрбэн"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до пяти"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "дүрбэ",
+      "russian": "четыре"
+    }
+  },
+  {
+    "id": "t-chisla-l1-w6",
+    "kind": "word",
+    "buryat": "табан ном",
+    "russian": "пять книг",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до пяти"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "табан ном",
+      "russian": "пять книг"
+    }
+  },
+  {
+    "id": "t-chisla-l2-w1",
+    "kind": "word",
+    "buryat": "зургаа",
+    "russian": "шесть",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "зургаан"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до десяти"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "зургаа",
+      "russian": "шесть"
+    }
+  },
+  {
+    "id": "t-chisla-l2-w2",
+    "kind": "word",
+    "buryat": "долоо",
+    "russian": "семь",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "долоон"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до десяти"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "долоо",
+      "russian": "семь"
+    }
+  },
+  {
+    "id": "t-chisla-l2-w3",
+    "kind": "word",
+    "buryat": "найма",
+    "russian": "восемь",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "найман"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до десяти"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "найма",
+      "russian": "восемь"
+    }
+  },
+  {
+    "id": "t-chisla-l2-w5",
+    "kind": "word",
+    "buryat": "арба",
+    "russian": "десять",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "арбан"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до десяти"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "арба",
+      "russian": "десять"
+    }
+  },
+  {
+    "id": "t-chisla-l2-w6",
+    "kind": "word",
+    "buryat": "арбан ном",
+    "russian": "десять книг",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Сосчитай до десяти"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "арбан ном",
+      "russian": "десять книг"
+    }
+  },
+  {
+    "id": "t-chisla-l3-w1",
+    "kind": "word",
+    "buryat": "арбан нэгэ",
+    "russian": "одиннадцать",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "арбан нэгэн"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Назови номер автобуса"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "арбан нэгэ",
+      "russian": "одиннадцать"
+    }
+  },
+  {
+    "id": "t-chisla-l3-w2",
+    "kind": "word",
+    "buryat": "арбан хоёр",
+    "russian": "двенадцать",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Назови номер автобуса"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "арбан хоёр",
+      "russian": "двенадцать"
+    }
+  },
+  {
+    "id": "t-chisla-l3-w3",
+    "kind": "word",
+    "buryat": "хорин",
+    "russian": "двадцать",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "хори"
+    ],
+    "source": {
+      "book": "grammar",
+      "section": "Назови номер автобуса"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хорин",
+      "russian": "двадцать"
+    }
+  },
+  {
+    "id": "t-chisla-l3-w4",
+    "kind": "word",
+    "buryat": "хорин гурба",
+    "russian": "двадцать три",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "хорин гурбан"
+    ],
+    "source": {
+      "book": "manual",
+      "section": "Назови номер автобуса"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хорин гурба",
+      "russian": "двадцать три"
+    }
+  },
+  {
+    "id": "t-chisla-l4-w1",
+    "kind": "word",
+    "buryat": "гушан",
+    "russian": "тридцать",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "гуша"
+    ],
+    "source": {
+      "book": "grammar",
+      "section": "Прочитай ценник"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гушан",
+      "russian": "тридцать"
+    }
+  },
+  {
+    "id": "t-chisla-l4-w2",
+    "kind": "word",
+    "buryat": "дүшэн",
+    "russian": "сорок",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "дүшэ"
+    ],
+    "source": {
+      "book": "grammar",
+      "section": "Прочитай ценник"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "дүшэн",
+      "russian": "сорок"
+    }
+  },
+  {
+    "id": "t-chisla-l4-w3",
+    "kind": "word",
+    "buryat": "табин",
+    "russian": "пятьдесят",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "таби"
+    ],
+    "source": {
+      "book": "grammar",
+      "section": "Прочитай ценник"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "табин",
+      "russian": "пятьдесят"
+    }
+  },
+  {
+    "id": "t-chisla-l4-w4",
+    "kind": "word",
+    "buryat": "зуун",
+    "russian": "сто",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "зуу"
+    ],
+    "source": {
+      "book": "grammar",
+      "section": "Прочитай ценник"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "зуун",
+      "russian": "сто"
+    }
+  },
+  {
+    "id": "t-chisla-l4-w5",
+    "kind": "word",
+    "buryat": "мянган",
+    "russian": "тысяча",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "мянга"
+    ],
+    "source": {
+      "book": "grammar",
+      "section": "Прочитай ценник"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "мянган",
+      "russian": "тысяча"
+    }
+  },
+  {
+    "id": "t-chisla-l4-w6",
+    "kind": "word",
+    "buryat": "зуун түхэриг",
+    "russian": "сто рублей",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Прочитай ценник"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "зуун түхэриг",
+      "russian": "сто рублей"
+    }
+  },
+  {
+    "id": "t-tsveta-l2-w5",
+    "kind": "word",
+    "buryat": "хүрин",
+    "russian": "коричневый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 48,
+      "section": "Различи оттенки"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүрин",
+      "russian": "коричневый"
+    }
+  },
+  {
+    "id": "t-tsveta-l3-w5",
+    "kind": "word",
+    "buryat": "томо гэр",
+    "russian": "большой дом",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Сравни размер"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "томо гэр",
+      "russian": "большой дом"
+    }
+  },
+  {
+    "id": "t-tsveta-l4-w1",
+    "kind": "word",
+    "buryat": "хара нохой",
+    "russian": "чёрная собака",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Опиши животное"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хара нохой",
+      "russian": "чёрная собака"
+    }
+  },
+  {
+    "id": "t-tsveta-l4-w2",
+    "kind": "word",
+    "buryat": "сагаан хонин",
+    "russian": "белая овца",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Опиши животное"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "сагаан хонин",
+      "russian": "белая овца"
+    }
+  },
+  {
+    "id": "t-tsveta-l4-w3",
+    "kind": "word",
+    "buryat": "боро ямаан",
+    "russian": "серая коза",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Опиши животное"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "боро ямаан",
+      "russian": "серая коза"
+    }
+  },
+  {
+    "id": "t-tsveta-l4-w4",
+    "kind": "word",
+    "buryat": "сагаан миисгэй",
+    "russian": "белая кошка",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Опиши животное"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "сагаан миисгэй",
+      "russian": "белая кошка"
+    }
+  },
+  {
+    "id": "t-odezhda-l1-w1",
+    "kind": "word",
+    "buryat": "хубсаһан",
+    "russian": "одежда",
+    "alternatives": [],
+    "source": {
+      "book": "wiktionary",
+      "section": "Собери одежду"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хубсаһан",
+      "russian": "одежда"
+    }
+  },
+  {
+    "id": "t-odezhda-l2-w5",
+    "kind": "word",
+    "buryat": "малгай үмдэхэ",
+    "russian": "надевать шапку",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Оденься теплее"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "малгай үмдэхэ",
+      "russian": "надевать шапку"
+    }
+  },
+  {
+    "id": "t-odezhda-l3-w4",
+    "kind": "word",
+    "buryat": "шэнэ дэгэл",
+    "russian": "новая шуба",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Выбери рубашку"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "шэнэ дэгэл",
+      "russian": "новая шуба"
+    }
+  },
+  {
+    "id": "t-odezhda-l3-w5",
+    "kind": "word",
+    "buryat": "улаан малгай",
+    "russian": "красная шапка",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Выбери рубашку"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "улаан малгай",
+      "russian": "красная шапка"
+    }
+  },
+  {
+    "id": "t-odezhda-l4-w4",
+    "kind": "word",
+    "buryat": "түхэриг",
+    "russian": "рубль",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Оплати покупку"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "түхэриг",
+      "russian": "рубль"
+    }
+  },
+  {
+    "id": "t-odezhda-l4-w5",
+    "kind": "word",
+    "buryat": "табин түхэриг",
+    "russian": "пятьдесят рублей",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Оплати покупку"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "табин түхэриг",
+      "russian": "пятьдесят рублей"
+    }
+  },
+  {
+    "id": "t-chasti-tela-l2-w1",
+    "kind": "word",
+    "buryat": "бэе",
+    "russian": "тело",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Назови части тела"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "бэе",
+      "russian": "тело"
+    }
+  },
+  {
+    "id": "t-chasti-tela-l2-w4",
+    "kind": "word",
+    "buryat": "хурган",
+    "russian": "палец",
+    "alternatives": [],
+    "source": {
+      "book": "wiktionary",
+      "section": "Назови части тела"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хурган",
+      "russian": "палец"
+    }
+  },
+  {
+    "id": "t-chasti-tela-l2-w5",
+    "kind": "word",
+    "buryat": "табан хурганууд",
+    "russian": "пять пальцев",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Назови части тела"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "табан хурганууд",
+      "russian": "пять пальцев"
+    }
+  },
+  {
+    "id": "t-chasti-tela-l3-w2",
+    "kind": "word",
+    "buryat": "Минии бэе һайн.",
+    "russian": "Я здоров.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси о здоровье"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Минии бэе һайн.",
+      "russian": "Я здоров."
+    }
+  },
+  {
+    "id": "t-chasti-tela-l3-w3",
+    "kind": "word",
+    "buryat": "Танай бэе һайн гү?",
+    "russian": "Как ваше здоровье?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси о здоровье"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Танай бэе һайн гү?",
+      "russian": "Как ваше здоровье?"
+    }
+  },
+  {
+    "id": "t-chasti-tela-l4-w1",
+    "kind": "word",
+    "buryat": "шүдэн",
+    "russian": "зуб",
+    "alternatives": [],
+    "source": {
+      "book": "wiktionary",
+      "section": "Объясни, что болит"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "шүдэн",
+      "russian": "зуб"
+    }
+  },
+  {
+    "id": "t-chasti-tela-l4-w2",
+    "kind": "word",
+    "buryat": "Юунтнай үбдэнэб?",
+    "russian": "Что у вас болит?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Объясни, что болит"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Юунтнай үбдэнэб?",
+      "russian": "Что у вас болит?"
+    }
+  },
+  {
+    "id": "t-chasti-tela-l4-w3",
+    "kind": "word",
+    "buryat": "Толгоймни үбдэнэ.",
+    "russian": "У меня болит голова.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Объясни, что болит"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Толгоймни үбдэнэ.",
+      "russian": "У меня болит голова."
+    }
+  },
+  {
+    "id": "t-chasti-tela-l4-w4",
+    "kind": "word",
+    "buryat": "Эндэмни ехээр үбдэнэ.",
+    "russian": "Здесь сильно болит.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Объясни, что болит"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Эндэмни ехээр үбдэнэ.",
+      "russian": "Здесь сильно болит."
+    }
+  },
+  {
+    "id": "t-calendar-l1-w1",
+    "kind": "word",
+    "buryat": "гарагай нэгэн",
+    "russian": "воскресенье",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спланируй неделю"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гарагай нэгэн",
+      "russian": "воскресенье"
+    }
+  },
+  {
+    "id": "t-calendar-l1-w2",
+    "kind": "word",
+    "buryat": "гарагай хоёр",
+    "russian": "понедельник",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спланируй неделю"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гарагай хоёр",
+      "russian": "понедельник"
+    }
+  },
+  {
+    "id": "t-calendar-l1-w3",
+    "kind": "word",
+    "buryat": "гарагай гурбан",
+    "russian": "вторник",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спланируй неделю"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гарагай гурбан",
+      "russian": "вторник"
+    }
+  },
+  {
+    "id": "t-calendar-l1-w4",
+    "kind": "word",
+    "buryat": "гарагай дүрбэн",
+    "russian": "среда",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спланируй неделю"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гарагай дүрбэн",
+      "russian": "среда"
+    }
+  },
+  {
+    "id": "t-calendar-l2-w1",
+    "kind": "word",
+    "buryat": "гарагай табан",
+    "russian": "четверг",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Назови день недели"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гарагай табан",
+      "russian": "четверг"
+    }
+  },
+  {
+    "id": "t-calendar-l2-w2",
+    "kind": "word",
+    "buryat": "гарагай зургаан",
+    "russian": "пятница",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Назови день недели"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гарагай зургаан",
+      "russian": "пятница"
+    }
+  },
+  {
+    "id": "t-calendar-l2-w3",
+    "kind": "word",
+    "buryat": "гарагай долоон",
+    "russian": "суббота",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Назови день недели"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гарагай долоон",
+      "russian": "суббота"
+    }
+  },
+  {
+    "id": "t-calendar-l2-w4",
+    "kind": "word",
+    "buryat": "Мүнөөдэр гараг хэдыб?",
+    "russian": "Какой сегодня день недели?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Назови день недели"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Мүнөөдэр гараг хэдыб?",
+      "russian": "Какой сегодня день недели?"
+    }
+  },
+  {
+    "id": "t-calendar-l2-w5",
+    "kind": "word",
+    "buryat": "Мүнөөдэр гарагай хоёр.",
+    "russian": "Сегодня понедельник.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Назови день недели"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Мүнөөдэр гарагай хоёр.",
+      "russian": "Сегодня понедельник."
+    }
+  },
+  {
+    "id": "t-calendar-l3-w1",
+    "kind": "word",
+    "buryat": "үсэгэлдэр",
+    "russian": "вчера",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Различи даты"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "үсэгэлдэр",
+      "russian": "вчера"
+    }
+  },
+  {
+    "id": "t-calendar-l3-w2",
+    "kind": "word",
+    "buryat": "мүнөөдэр",
+    "russian": "сегодня",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Различи даты"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "мүнөөдэр",
+      "russian": "сегодня"
+    }
+  },
+  {
+    "id": "t-calendar-l3-w3",
+    "kind": "word",
+    "buryat": "үглөөдэр",
+    "russian": "завтра",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Различи даты"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "үглөөдэр",
+      "russian": "завтра"
+    }
+  },
+  {
+    "id": "t-calendar-l3-w4",
+    "kind": "word",
+    "buryat": "нүгөөдэр",
+    "russian": "послезавтра",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Различи даты"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "нүгөөдэр",
+      "russian": "послезавтра"
+    }
+  },
+  {
+    "id": "t-calendar-l3-w5",
+    "kind": "word",
+    "buryat": "үдэр бүри",
+    "russian": "каждый день",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Различи даты"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "үдэр бүри",
+      "russian": "каждый день"
+    }
+  },
+  {
+    "id": "t-calendar-l4-w2",
+    "kind": "word",
+    "buryat": "табан сагта",
+    "russian": "в пять часов",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси время"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "табан сагта",
+      "russian": "в пять часов"
+    }
+  },
+  {
+    "id": "t-calendar-l4-w3",
+    "kind": "word",
+    "buryat": "хоёр хахад",
+    "russian": "половина третьего",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 30,
+      "section": "Спроси время"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хоёр хахад",
+      "russian": "половина третьего"
+    }
+  },
+  {
+    "id": "t-calendar-l4-w4",
+    "kind": "word",
+    "buryat": "Хэды саг болооб?",
+    "russian": "Который час?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси время"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Хэды саг болооб?",
+      "russian": "Который час?"
+    }
+  },
+  {
+    "id": "t-calendar-l4-w5",
+    "kind": "word",
+    "buryat": "Арбан саг.",
+    "russian": "Десять часов.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси время"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Арбан саг.",
+      "russian": "Десять часов."
+    }
+  },
+  {
+    "id": "t-weather-l2-w5",
+    "kind": "word",
+    "buryat": "бороон",
+    "russian": "дождь",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Опиши небо"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "бороон",
+      "russian": "дождь"
+    }
+  },
+  {
+    "id": "t-weather-l3-w4",
+    "kind": "word",
+    "buryat": "һэрюун",
+    "russian": "прохладно",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Сравни погоду"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "һэрюун",
+      "russian": "прохладно"
+    }
+  },
+  {
+    "id": "t-weather-l3-w5",
+    "kind": "word",
+    "buryat": "хүйтэн намар",
+    "russian": "холодная осень",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Сравни погоду"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүйтэн намар",
+      "russian": "холодная осень"
+    }
+  },
+  {
+    "id": "t-weather-l4-w1",
+    "kind": "word",
+    "buryat": "уларил",
+    "russian": "погода",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Обсуди прогноз"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "уларил",
+      "russian": "погода"
+    }
+  },
+  {
+    "id": "t-weather-l4-w2",
+    "kind": "word",
+    "buryat": "үүлэтэй",
+    "russian": "облачно",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Обсуди прогноз"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "үүлэтэй",
+      "russian": "облачно"
+    }
+  },
+  {
+    "id": "t-weather-l4-w4",
+    "kind": "word",
+    "buryat": "Мүнөөдэр ямар уларил бэ?",
+    "russian": "Какая сегодня погода?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Обсуди прогноз"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Мүнөөдэр ямар уларил бэ?",
+      "russian": "Какая сегодня погода?"
+    }
+  },
+  {
+    "id": "t-weather-l4-w5",
+    "kind": "word",
+    "buryat": "Мүнөөдэр үүлэгүй.",
+    "russian": "Сегодня безоблачно.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Обсуди прогноз"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Мүнөөдэр үүлэгүй.",
+      "russian": "Сегодня безоблачно."
+    }
+  },
+  {
+    "id": "t-town-l1-w3",
+    "kind": "word",
+    "buryat": "үйлсэ",
+    "russian": "улица",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Узнай место"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "үйлсэ",
+      "russian": "улица"
+    }
+  },
+  {
+    "id": "t-town-l2-w4",
+    "kind": "word",
+    "buryat": "баруун",
+    "russian": "правый",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Покажи направление"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "баруун",
+      "russian": "правый"
+    }
+  },
+  {
+    "id": "t-town-l2-w5",
+    "kind": "word",
+    "buryat": "баруун гар",
+    "russian": "правая рука",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Покажи направление"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "баруун гар",
+      "russian": "правая рука"
+    }
+  },
+  {
+    "id": "t-town-l3-w1",
+    "kind": "word",
+    "buryat": "стол дээрэ",
+    "russian": "на столе",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Скажи, где предмет"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "стол дээрэ",
+      "russian": "на столе"
+    }
+  },
+  {
+    "id": "t-town-l3-w2",
+    "kind": "word",
+    "buryat": "таһалга соо",
+    "russian": "в комнате",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Скажи, где предмет"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "таһалга соо",
+      "russian": "в комнате"
+    }
+  },
+  {
+    "id": "t-town-l3-w3",
+    "kind": "word",
+    "buryat": "гэр соо",
+    "russian": "в доме",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Скажи, где предмет"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гэр соо",
+      "russian": "в доме"
+    }
+  },
+  {
+    "id": "t-town-l3-w4",
+    "kind": "word",
+    "buryat": "ном дээрэ",
+    "russian": "на книге",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Скажи, где предмет"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "ном дээрэ",
+      "russian": "на книге"
+    }
+  },
+  {
+    "id": "t-town-l4-w1",
+    "kind": "word",
+    "buryat": "голой зэргэдэ",
+    "russian": "возле реки",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Договорись о встрече"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "голой зэргэдэ",
+      "russian": "возле реки"
+    }
+  },
+  {
+    "id": "t-town-l4-w2",
+    "kind": "word",
+    "buryat": "гэрэй хойно",
+    "russian": "за домом",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Договорись о встрече"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гэрэй хойно",
+      "russian": "за домом"
+    }
+  },
+  {
+    "id": "t-town-l4-w3",
+    "kind": "word",
+    "buryat": "хэшээлэй һүүлдэ",
+    "russian": "после урока",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Договорись о встрече"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хэшээлэй һүүлдэ",
+      "russian": "после урока"
+    }
+  },
+  {
+    "id": "t-town-l4-w4",
+    "kind": "word",
+    "buryat": "һургуулиин хажууда",
+    "russian": "около школы",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Договорись о встрече"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "һургуулиин хажууда",
+      "russian": "около школы"
+    }
+  },
+  {
+    "id": "t-people-l1-w1",
+    "kind": "word",
+    "buryat": "би",
+    "russian": "я",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Назови участников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "би",
+      "russian": "я"
+    }
+  },
+  {
+    "id": "t-people-l1-w2",
+    "kind": "word",
+    "buryat": "ши",
+    "russian": "ты",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Назови участников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "ши",
+      "russian": "ты"
+    }
+  },
+  {
+    "id": "t-people-l1-w3",
+    "kind": "word",
+    "buryat": "та",
+    "russian": "вы",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Назови участников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "та",
+      "russian": "вы"
+    }
+  },
+  {
+    "id": "t-people-l1-w4",
+    "kind": "word",
+    "buryat": "тэдэ",
+    "russian": "они",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Назови участников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "тэдэ",
+      "russian": "они"
+    }
+  },
+  {
+    "id": "t-people-l1-w5",
+    "kind": "word",
+    "buryat": "бидэ",
+    "russian": "мы",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Назови участников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "бидэ",
+      "russian": "мы"
+    }
+  },
+  {
+    "id": "t-people-l2-w2",
+    "kind": "word",
+    "buryat": "шинии",
+    "russian": "твой",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Скажи, чья вещь"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "шинии",
+      "russian": "твой"
+    }
+  },
+  {
+    "id": "t-people-l2-w4",
+    "kind": "word",
+    "buryat": "танай",
+    "russian": "ваш",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Скажи, чья вещь"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "танай",
+      "russian": "ваш"
+    }
+  },
+  {
+    "id": "t-people-l2-w5",
+    "kind": "word",
+    "buryat": "манай багша",
+    "russian": "наш учитель",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Скажи, чья вещь"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "манай багша",
+      "russian": "наш учитель"
+    }
+  },
+  {
+    "id": "t-people-l3-w1",
+    "kind": "word",
+    "buryat": "нэрэ",
+    "russian": "имя",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Представься вежливо"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "нэрэ",
+      "russian": "имя"
+    }
+  },
+  {
+    "id": "t-people-l3-w2",
+    "kind": "word",
+    "buryat": "Та хэн гэжэ нэрэтэйбта?",
+    "russian": "Как вас зовут?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Представься вежливо"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Та хэн гэжэ нэрэтэйбта?",
+      "russian": "Как вас зовут?"
+    }
+  },
+  {
+    "id": "t-people-l3-w3",
+    "kind": "word",
+    "buryat": "Минии нэрэ Баир.",
+    "russian": "Моё имя Баир.",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Представься вежливо"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Минии нэрэ Баир.",
+      "russian": "Моё имя Баир."
+    }
+  },
+  {
+    "id": "t-people-l3-w4",
+    "kind": "word",
+    "buryat": "Танилсаһандаа ехэ баяртайб.",
+    "russian": "Очень рад познакомиться!",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Представься вежливо"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Танилсаһандаа ехэ баяртайб.",
+      "russian": "Очень рад познакомиться!"
+    }
+  },
+  {
+    "id": "t-people-l4-w1",
+    "kind": "word",
+    "buryat": "оюутан",
+    "russian": "студент",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 14,
+      "section": "Расскажи об учёбе"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "оюутан",
+      "russian": "студент"
+    }
+  },
+  {
+    "id": "t-people-l4-w2",
+    "kind": "word",
+    "buryat": "Би һуранаб.",
+    "russian": "Я учусь.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Расскажи об учёбе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Би һуранаб.",
+      "russian": "Я учусь."
+    }
+  },
+  {
+    "id": "t-people-l4-w3",
+    "kind": "word",
+    "buryat": "Та юу хэдэгбта?",
+    "russian": "Чем вы занимаетесь?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Расскажи об учёбе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Та юу хэдэгбта?",
+      "russian": "Чем вы занимаетесь?"
+    }
+  },
+  {
+    "id": "t-people-l4-w4",
+    "kind": "word",
+    "buryat": "Би оюутанби.",
+    "russian": "Я студент.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Расскажи об учёбе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Би оюутанби.",
+      "russian": "Я студент."
+    }
+  },
+  {
+    "id": "t-actions-l1-w4",
+    "kind": "word",
+    "buryat": "һүни",
+    "russian": "ночь",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Опиши распорядок"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "һүни",
+      "russian": "ночь"
+    }
+  },
+  {
+    "id": "t-actions-l1-w5",
+    "kind": "word",
+    "buryat": "хахад үдэр",
+    "russian": "полдень",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Опиши распорядок"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хахад үдэр",
+      "russian": "полдень"
+    }
+  },
+  {
+    "id": "t-actions-l2-w5",
+    "kind": "word",
+    "buryat": "ном уншаха",
+    "russian": "читать книгу",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Назови действие"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "ном уншаха",
+      "russian": "читать книгу"
+    }
+  },
+  {
+    "id": "t-actions-l3-w1",
+    "kind": "word",
+    "buryat": "Би бэшэнэб.",
+    "russian": "Я пишу.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Кто пишет?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Би бэшэнэб.",
+      "russian": "Я пишу."
+    }
+  },
+  {
+    "id": "t-actions-l3-w2",
+    "kind": "word",
+    "buryat": "Ши бэшэнэш.",
+    "russian": "Ты пишешь.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Кто пишет?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Ши бэшэнэш.",
+      "russian": "Ты пишешь."
+    }
+  },
+  {
+    "id": "t-actions-l3-w3",
+    "kind": "word",
+    "buryat": "Бидэ бэшэнэбди.",
+    "russian": "Мы пишем.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Кто пишет?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Бидэ бэшэнэбди.",
+      "russian": "Мы пишем."
+    }
+  },
+  {
+    "id": "t-actions-l3-w4",
+    "kind": "word",
+    "buryat": "Та бэшэнэт.",
+    "russian": "Вы пишете.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Кто пишет?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Та бэшэнэт.",
+      "russian": "Вы пишете."
+    }
+  },
+  {
+    "id": "t-actions-l4-w1",
+    "kind": "word",
+    "buryat": "Би уншабаб.",
+    "russian": "Я прочитал.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Что было вчера?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Би уншабаб.",
+      "russian": "Я прочитал."
+    }
+  },
+  {
+    "id": "t-actions-l4-w2",
+    "kind": "word",
+    "buryat": "Ши уншабаш.",
+    "russian": "Ты прочитал.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Что было вчера?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Ши уншабаш.",
+      "russian": "Ты прочитал."
+    }
+  },
+  {
+    "id": "t-actions-l4-w3",
+    "kind": "word",
+    "buryat": "Тэрэ уншаба.",
+    "russian": "Он прочитал.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Что было вчера?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Тэрэ уншаба.",
+      "russian": "Он прочитал."
+    }
+  },
+  {
+    "id": "t-actions-l4-w4",
+    "kind": "word",
+    "buryat": "Бидэ уншабабди.",
+    "russian": "Мы прочитали.",
+    "alternatives": [],
+    "source": {
+      "book": "grammar",
+      "section": "Что было вчера?"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Бидэ уншабабди.",
+      "russian": "Мы прочитали."
+    }
+  },
+  {
+    "id": "t-order-l1-w1",
+    "kind": "word",
+    "buryat": "нэгэдэхи",
+    "russian": "первый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Назови этаж"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "нэгэдэхи",
+      "russian": "первый"
+    }
+  },
+  {
+    "id": "t-order-l1-w2",
+    "kind": "word",
+    "buryat": "хоёрдохи",
+    "russian": "второй",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Назови этаж"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хоёрдохи",
+      "russian": "второй"
+    }
+  },
+  {
+    "id": "t-order-l1-w3",
+    "kind": "word",
+    "buryat": "гурбадахи",
+    "russian": "третий",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Назови этаж"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "гурбадахи",
+      "russian": "третий"
+    }
+  },
+  {
+    "id": "t-order-l1-w4",
+    "kind": "word",
+    "buryat": "дүрбэдэхи",
+    "russian": "четвёртый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Назови этаж"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "дүрбэдэхи",
+      "russian": "четвёртый"
+    }
+  },
+  {
+    "id": "t-order-l1-w5",
+    "kind": "word",
+    "buryat": "табадахи",
+    "russian": "пятый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Назови этаж"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "табадахи",
+      "russian": "пятый"
+    }
+  },
+  {
+    "id": "t-order-l2-w1",
+    "kind": "word",
+    "buryat": "зургаадахи",
+    "russian": "шестой",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Найди своё место"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "зургаадахи",
+      "russian": "шестой"
+    }
+  },
+  {
+    "id": "t-order-l2-w2",
+    "kind": "word",
+    "buryat": "долоодохи",
+    "russian": "седьмой",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Найди своё место"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "долоодохи",
+      "russian": "седьмой"
+    }
+  },
+  {
+    "id": "t-order-l2-w3",
+    "kind": "word",
+    "buryat": "наймадахи",
+    "russian": "восьмой",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Найди своё место"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "наймадахи",
+      "russian": "восьмой"
+    }
+  },
+  {
+    "id": "t-order-l2-w4",
+    "kind": "word",
+    "buryat": "юһэдэхи",
+    "russian": "девятый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Найди своё место"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "юһэдэхи",
+      "russian": "девятый"
+    }
+  },
+  {
+    "id": "t-order-l2-w5",
+    "kind": "word",
+    "buryat": "арбадахи",
+    "russian": "десятый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 27,
+      "section": "Найди своё место"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "арбадахи",
+      "russian": "десятый"
+    }
+  },
+  {
+    "id": "t-order-l3-w1",
+    "kind": "word",
+    "buryat": "жаран",
+    "russian": "шестьдесят",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "жара"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Досчитай до ста"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "жаран",
+      "russian": "шестьдесят"
+    }
+  },
+  {
+    "id": "t-order-l3-w2",
+    "kind": "word",
+    "buryat": "далан",
+    "russian": "семьдесят",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "дала"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Досчитай до ста"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "далан",
+      "russian": "семьдесят"
+    }
+  },
+  {
+    "id": "t-order-l3-w3",
+    "kind": "word",
+    "buryat": "наян",
+    "russian": "восемьдесят",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "ная"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Досчитай до ста"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "наян",
+      "russian": "восемьдесят"
+    }
+  },
+  {
+    "id": "t-order-l4-w1",
+    "kind": "word",
+    "buryat": "хоёр зуун",
+    "russian": "двести",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Прочитай большие числа"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хоёр зуун",
+      "russian": "двести"
+    }
+  },
+  {
+    "id": "t-order-l4-w2",
+    "kind": "word",
+    "buryat": "табан зуун",
+    "russian": "пятьсот",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Прочитай большие числа"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "табан зуун",
+      "russian": "пятьсот"
+    }
+  },
+  {
+    "id": "t-order-l4-w3",
+    "kind": "word",
+    "buryat": "түмэн",
+    "russian": "десять тысяч",
+    "alternatives": [],
+    "acceptedBuryat": [
+      "түмэ"
+    ],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Прочитай большие числа"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "түмэн",
+      "russian": "десять тысяч"
+    }
+  },
+  {
+    "id": "t-order-l4-w4",
+    "kind": "word",
+    "buryat": "бум",
+    "russian": "сто тысяч",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Прочитай большие числа"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "бум",
+      "russian": "сто тысяч"
+    }
+  },
+  {
+    "id": "t-order-l4-w5",
+    "kind": "word",
+    "buryat": "сая",
+    "russian": "миллион",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 24,
+      "section": "Прочитай большие числа"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "сая",
+      "russian": "миллион"
+    }
+  },
+  {
+    "id": "t-shades-l1-w1",
+    "kind": "word",
+    "buryat": "улаабтар",
+    "russian": "красноватый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 50,
+      "section": "Подбери оттенок"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "улаабтар",
+      "russian": "красноватый"
+    }
+  },
+  {
+    "id": "t-shades-l1-w2",
+    "kind": "word",
+    "buryat": "шарабтар",
+    "russian": "желтоватый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 50,
+      "section": "Подбери оттенок"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "шарабтар",
+      "russian": "желтоватый"
+    }
+  },
+  {
+    "id": "t-shades-l1-w3",
+    "kind": "word",
+    "buryat": "хүхэбтэр",
+    "russian": "синеватый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 50,
+      "section": "Подбери оттенок"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүхэбтэр",
+      "russian": "синеватый"
+    }
+  },
+  {
+    "id": "t-shades-l1-w4",
+    "kind": "word",
+    "buryat": "ногообтор",
+    "russian": "зеленоватый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 50,
+      "section": "Подбери оттенок"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "ногообтор",
+      "russian": "зеленоватый"
+    }
+  },
+  {
+    "id": "t-shades-l2-w1",
+    "kind": "word",
+    "buryat": "харабтар",
+    "russian": "черноватый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 50,
+      "section": "Сравни тона"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "харабтар",
+      "russian": "черноватый"
+    }
+  },
+  {
+    "id": "t-shades-l2-w2",
+    "kind": "word",
+    "buryat": "боробтор",
+    "russian": "сероватый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 50,
+      "section": "Сравни тона"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "боробтор",
+      "russian": "сероватый"
+    }
+  },
+  {
+    "id": "t-shades-l2-w3",
+    "kind": "word",
+    "buryat": "сагаабтар",
+    "russian": "беловатый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 50,
+      "section": "Сравни тона"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "сагаабтар",
+      "russian": "беловатый"
+    }
+  },
+  {
+    "id": "t-shades-l2-w4",
+    "kind": "word",
+    "buryat": "боробтор дэгэл",
+    "russian": "сероватая шуба",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Сравни тона"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "боробтор дэгэл",
+      "russian": "сероватая шуба"
+    }
+  },
+  {
+    "id": "t-shades-l3-w1",
+    "kind": "word",
+    "buryat": "уб улаан",
+    "russian": "ярко-красный",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 51,
+      "section": "Сделай цвет ярче"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "уб улаан",
+      "russian": "ярко-красный"
+    }
+  },
+  {
+    "id": "t-shades-l3-w2",
+    "kind": "word",
+    "buryat": "шаб шара",
+    "russian": "ярко-жёлтый",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 51,
+      "section": "Сделай цвет ярче"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "шаб шара",
+      "russian": "ярко-жёлтый"
+    }
+  },
+  {
+    "id": "t-shades-l3-w3",
+    "kind": "word",
+    "buryat": "хүб хүхэ",
+    "russian": "ярко-синий",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 51,
+      "section": "Сделай цвет ярче"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүб хүхэ",
+      "russian": "ярко-синий"
+    }
+  },
+  {
+    "id": "t-shades-l3-w4",
+    "kind": "word",
+    "buryat": "ноб ногоон",
+    "russian": "ярко-зелёный",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 51,
+      "section": "Сделай цвет ярче"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "ноб ногоон",
+      "russian": "ярко-зелёный"
+    }
+  },
+  {
+    "id": "t-shades-l4-w1",
+    "kind": "word",
+    "buryat": "саб сагаан",
+    "russian": "белоснежный",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 51,
+      "section": "Выбери наряд"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "саб сагаан",
+      "russian": "белоснежный"
+    }
+  },
+  {
+    "id": "t-shades-l4-w2",
+    "kind": "word",
+    "buryat": "хүб хүхэ самса",
+    "russian": "ярко-синяя рубашка",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Выбери наряд"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүб хүхэ самса",
+      "russian": "ярко-синяя рубашка"
+    }
+  },
+  {
+    "id": "t-shades-l4-w3",
+    "kind": "word",
+    "buryat": "уб улаан малгай",
+    "russian": "ярко-красная шапка",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Выбери наряд"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "уб улаан малгай",
+      "russian": "ярко-красная шапка"
+    }
+  },
+  {
+    "id": "t-shades-l4-w4",
+    "kind": "word",
+    "buryat": "саб сагаан дэгэл",
+    "russian": "белоснежная шуба",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Выбери наряд"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "саб сагаан дэгэл",
+      "russian": "белоснежная шуба"
+    }
+  },
+  {
+    "id": "t-many-l1-w1",
+    "kind": "word",
+    "buryat": "оюутад",
+    "russian": "студенты",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 36,
+      "section": "Назови однокурсников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "оюутад",
+      "russian": "студенты"
+    }
+  },
+  {
+    "id": "t-many-l1-w2",
+    "kind": "word",
+    "buryat": "һурагшад",
+    "russian": "ученики",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 37,
+      "section": "Назови однокурсников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "һурагшад",
+      "russian": "ученики"
+    }
+  },
+  {
+    "id": "t-many-l1-w3",
+    "kind": "word",
+    "buryat": "багшанар",
+    "russian": "учителя",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 36,
+      "section": "Назови однокурсников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "багшанар",
+      "russian": "учителя"
+    }
+  },
+  {
+    "id": "t-many-l1-w4",
+    "kind": "word",
+    "buryat": "нүхэд",
+    "russian": "друзья",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 36,
+      "section": "Назови однокурсников"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "нүхэд",
+      "russian": "друзья"
+    }
+  },
+  {
+    "id": "t-many-l2-w1",
+    "kind": "word",
+    "buryat": "басагад",
+    "russian": "девочки",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 36,
+      "section": "Расскажи о соседях"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "басагад",
+      "russian": "девочки"
+    }
+  },
+  {
+    "id": "t-many-l2-w2",
+    "kind": "word",
+    "buryat": "хүбүүд",
+    "russian": "мальчики",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 36,
+      "section": "Расскажи о соседях"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүбүүд",
+      "russian": "мальчики"
+    }
+  },
+  {
+    "id": "t-many-l2-w3",
+    "kind": "word",
+    "buryat": "хүнүүд",
+    "russian": "люди",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 36,
+      "section": "Расскажи о соседях"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүнүүд",
+      "russian": "люди"
+    }
+  },
+  {
+    "id": "t-many-l2-w4",
+    "kind": "word",
+    "buryat": "хүршэнэр",
+    "russian": "соседи",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 36,
+      "section": "Расскажи о соседях"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хүршэнэр",
+      "russian": "соседи"
+    }
+  },
+  {
+    "id": "t-many-l3-w1",
+    "kind": "word",
+    "buryat": "малгайнууд",
+    "russian": "шапки",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 37,
+      "section": "Собери вещи"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "малгайнууд",
+      "russian": "шапки"
+    }
+  },
+  {
+    "id": "t-many-l3-w2",
+    "kind": "word",
+    "buryat": "дэгэлнүүд",
+    "russian": "шубы",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 37,
+      "section": "Собери вещи"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "дэгэлнүүд",
+      "russian": "шубы"
+    }
+  },
+  {
+    "id": "t-many-l3-w3",
+    "kind": "word",
+    "buryat": "баллуурнууд",
+    "russian": "ластики",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 37,
+      "section": "Собери вещи"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "баллуурнууд",
+      "russian": "ластики"
+    }
+  },
+  {
+    "id": "t-many-l3-w4",
+    "kind": "word",
+    "buryat": "номууд",
+    "russian": "книги",
+    "alternatives": [],
+    "source": {
+      "book": "bsu",
+      "page": 37,
+      "section": "Собери вещи"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "номууд",
+      "russian": "книги"
+    }
+  },
+  {
+    "id": "t-many-l4-w1",
+    "kind": "word",
+    "buryat": "минии номууд",
+    "russian": "мои книги",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Расскажи о классе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "минии номууд",
+      "russian": "мои книги"
+    }
+  },
+  {
+    "id": "t-many-l4-w2",
+    "kind": "word",
+    "buryat": "шинии нүхэд",
+    "russian": "твои друзья",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Расскажи о классе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "шинии нүхэд",
+      "russian": "твои друзья"
+    }
+  },
+  {
+    "id": "t-many-l4-w3",
+    "kind": "word",
+    "buryat": "танай һурагшад",
+    "russian": "ваши ученики",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Расскажи о классе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "танай һурагшад",
+      "russian": "ваши ученики"
+    }
+  },
+  {
+    "id": "t-many-l4-w4",
+    "kind": "word",
+    "buryat": "манай багшанар",
+    "russian": "наши учителя",
+    "alternatives": [],
+    "source": {
+      "book": "manual",
+      "section": "Расскажи о классе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "манай багшанар",
+      "russian": "наши учителя"
+    }
+  },
+  {
+    "id": "t-visit-l1-w1",
+    "kind": "word",
+    "buryat": "хэн",
+    "russian": "кто",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Задай вопрос"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хэн",
+      "russian": "кто"
+    }
+  },
+  {
+    "id": "t-visit-l1-w2",
+    "kind": "word",
+    "buryat": "юун",
+    "russian": "что",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Задай вопрос"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "юун",
+      "russian": "что"
+    }
+  },
+  {
+    "id": "t-visit-l1-w4",
+    "kind": "word",
+    "buryat": "хэзээ",
+    "russian": "когда",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Задай вопрос"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хэзээ",
+      "russian": "когда"
+    }
+  },
+  {
+    "id": "t-visit-l1-w5",
+    "kind": "word",
+    "buryat": "хэдыдэ",
+    "russian": "во сколько",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Задай вопрос"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "хэдыдэ",
+      "russian": "во сколько"
+    }
+  },
+  {
+    "id": "t-visit-l2-w1",
+    "kind": "word",
+    "buryat": "бүлэг",
+    "russian": "группа",
+    "alternatives": [],
+    "source": {
+      "book": "toli",
+      "section": "Спроси о группе"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "бүлэг",
+      "russian": "группа"
+    }
+  },
+  {
+    "id": "t-visit-l2-w2",
+    "kind": "word",
+    "buryat": "Танай бүлэг томо гү?",
+    "russian": "Ваша группа большая?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси о группе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Танай бүлэг томо гү?",
+      "russian": "Ваша группа большая?"
+    }
+  },
+  {
+    "id": "t-visit-l2-w3",
+    "kind": "word",
+    "buryat": "Үгы, томо бэшэ.",
+    "russian": "Нет, небольшая.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси о группе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Үгы, томо бэшэ.",
+      "russian": "Нет, небольшая."
+    }
+  },
+  {
+    "id": "t-visit-l2-w4",
+    "kind": "word",
+    "buryat": "Бүлэг соо хэды хүн бэ?",
+    "russian": "Сколько человек в группе?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси о группе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Бүлэг соо хэды хүн бэ?",
+      "russian": "Сколько человек в группе?"
+    }
+  },
+  {
+    "id": "t-visit-l2-w5",
+    "kind": "word",
+    "buryat": "Арбан табан хүн.",
+    "russian": "Пятнадцать человек.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Спроси о группе"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Арбан табан хүн.",
+      "russian": "Пятнадцать человек."
+    }
+  },
+  {
+    "id": "t-visit-l3-w1",
+    "kind": "word",
+    "buryat": "Та спортдо дуратай гүт?",
+    "russian": "Вы любите спорт?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Предложи занятие"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Та спортдо дуратай гүт?",
+      "russian": "Вы любите спорт?"
+    }
+  },
+  {
+    "id": "t-visit-l3-w2",
+    "kind": "word",
+    "buryat": "Тиимэ.",
+    "russian": "Да.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Предложи занятие"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Тиимэ.",
+      "russian": "Да."
+    }
+  },
+  {
+    "id": "t-visit-l3-w3",
+    "kind": "word",
+    "buryat": "Та волейбол наададаг гүт?",
+    "russian": "Вы играете в волейбол?",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Предложи занятие"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Та волейбол наададаг гүт?",
+      "russian": "Вы играете в волейбол?"
+    }
+  },
+  {
+    "id": "t-visit-l3-w4",
+    "kind": "word",
+    "buryat": "Би волейбол наадаха дуратайб.",
+    "russian": "Я люблю играть в волейбол.",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Предложи занятие"
+    },
+    "tags": [
+      "continuation",
+      "phrase"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Би волейбол наадаха дуратайб.",
+      "russian": "Я люблю играть в волейбол."
+    }
+  },
+  {
+    "id": "t-visit-l4-w7",
+    "kind": "word",
+    "buryat": "Уулзатараа!",
+    "russian": "До встречи!",
+    "alternatives": [],
+    "source": {
+      "book": "zugaa",
+      "section": "Назначь встречу"
+    },
+    "tags": [
+      "continuation"
+    ],
+    "verified": false,
+    "needs_review": true,
+    "review_reasons": [
+      "сверка носителем"
+    ],
+    "possible_typo": false,
+    "typo_candidates": [],
+    "form": null,
+    "excluded": false,
+    "comment": "",
+    "origin": {
+      "buryat": "Уулзатараа!",
+      "russian": "До встречи!"
     }
   }
 ]

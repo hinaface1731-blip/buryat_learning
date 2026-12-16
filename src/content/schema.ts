@@ -4,7 +4,7 @@ import { z } from 'zod';
 // (content/SOURCES.md) или от носителя через CSV; всё хранится с verified:false
 // до подтверждения.
 
-export const BookId = z.enum(['bxr-textbook', 'buryat-grammar-1962', 'native-speaker', 'manual', 'zugaa', 'translator', 'temslov', 'burfm-audio', 'kids-audio']);
+export const BookId = z.enum(['bxr-textbook', 'buryat-grammar-1962', 'native-speaker', 'manual', 'grammar', 'toli', 'wiktionary', 'bsu', 'zugaa', 'translator', 'temslov', 'burfm-audio', 'kids-audio']);
 export type BookId = z.infer<typeof BookId>;
 
 const SourceRef = z.object({
@@ -29,6 +29,7 @@ export const Word = z.object({
   buryat: z.string().min(1),
   russian: z.string().min(1),
   alternatives: z.array(z.string()),
+  acceptedBuryat: z.array(z.string().min(1)).optional(),
   source: Source,
   tags: z.array(z.string()),
   verified: z.boolean(),
@@ -138,6 +139,7 @@ export const Lesson = z.object({
   /** Разговорный урок: чему он учит («здороваться») и итоговая сцена. */
   skill: z.string().optional(),
   dialogueId: z.string().optional(),
+  challenge: z.string().min(1).optional(),
 });
 export type Lesson = z.infer<typeof Lesson>;
 
@@ -147,7 +149,7 @@ export const Dialogue = z.object({
   scene: z.string(),
   /** Иллюстрация сцены из src/ui/art.ts. */
   art: z.string().optional(),
-  lines: z.array(z.object({ role: z.enum(['partner', 'learner']), wordId: z.string() })).min(1),
+  lines: z.array(z.object({ role: z.enum(['partner', 'learner']), wordId: z.string(), punctuation: z.enum(['?', '.', '!']).optional() })).min(1),
 });
 export type Dialogue = z.infer<typeof Dialogue>;
 export const Dialogues = z.array(Dialogue);

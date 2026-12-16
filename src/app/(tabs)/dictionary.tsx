@@ -29,6 +29,11 @@ const LEARNED_REPS = 2;
 type Collection = { id: string; title: string; ids: Set<string> };
 
 function source(w: Word): string {
+  if (w.source.book === 'bsu') return 'БГУ · Начальный курс, стр. ' + w.source.page;
+  if (w.source.book === 'grammar') return 'Грамматика · Burlang.Nom';
+  if (w.source.book === 'wiktionary') return 'Викисловарь · бурятский язык';
+  if (w.source.book === 'toli') return 'Словарь · Burlang.Toli';
+  if (w.source.book === 'manual') return ['Сайн!', w.source.section].filter(Boolean).join(' · ');
   if (w.source.book === 'native-speaker') return 'от носителя';
   if (w.source.book === 'zugaa') return 'разговорник Burlang';
   if (w.source.book === 'translator') return 'машинный перевод';

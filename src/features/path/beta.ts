@@ -1,7 +1,7 @@
 import { getCourse } from '@/content/course';
 import type { ProgressState } from '@/store/logic';
 
-const chapters = ['route', 't-semya', 't-eda', 't-dom', 't-zhivotnye', 't-priroda', 't-shkola'];
+import chapters from '../../../content/path.json';
 
 export function pathFor(done: ProgressState['completedLessons']) {
   const units = getCourse().content.course.units.filter(u => chapters.includes(u.id) && !u.locked);

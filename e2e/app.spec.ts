@@ -1,3 +1,4 @@
+import chapters from '../content/path.json';
 import course from '../content/course.json';
 import { expect, test, type Page } from '@playwright/test';
 
@@ -183,7 +184,7 @@ test('old progress, stale draft, dark theme, export and import', async ({ page }
 
 test('completed course offers practice, the dictionary finds a phrase', async ({ page }) => {
   const { units } = course;
-  const completedLessons = Object.fromEntries(units.slice(0, 7).flatMap(u => u.lessons.map(l => [l.id, { bestAccuracy: 1, lastCompleted: '2026-10-01' }])));
+  const completedLessons = Object.fromEntries(units.filter(u => chapters.includes(u.id)).flatMap(u => u.lessons.map(l => [l.id, { bestAccuracy: 1, lastCompleted: '2026-10-01' }])));
   await seed(page, { 'buryat-mvp/v1': JSON.stringify({ version: 7, state: { settings, progress: { ...progress, completedLessons } } }) });
   await page.goto('./');
   await expect(page.getByText('Курс завершён!')).toBeVisible();
@@ -270,10 +271,26 @@ test('returning learner lands on the next step and opens a completed chest', asy
   await seed(page, { 'buryat-mvp/v1': JSON.stringify({ version: 7, state: { settings, progress: { ...progress, completedLessons } } }) });
   await page.goto('./');
   await expect(page.getByText('Следующий урок', { exact: true })).toBeInViewport();
-  await expect(page.getByText('10/24')).toBeVisible();
+  await expect(page.getByText('10/76')).toBeVisible();
   await page.getByRole('button', { name: 'Сундук слов, уроки 1–4' }).click();
   await expect(page.getByText('Сайн байна!', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Закрыть', exact: true }).click();
   await page.getByText('Назови близких', { exact: true }).click();
   await expect(page.getByText('Следующий урок', { exact: true })).toBeInViewport();
+});
+
+test('previous beta graduates continue with numbers and keep their first 24 lessons', async ({ page }) => {
+  const completedLessons = Object.fromEntries(course.units.slice(0, 7).flatMap(u =>
+    u.lessons.map(l => [l.id, { bestAccuracy: 1, lastCompleted: '2026-10-01' }])));
+  await seed(page, { 'buryat-mvp/v1': JSON.stringify({ version: 7, state: { settings, progress: { ...progress, completedLessons } } }) });
+  await page.goto('./');
+  await expect(page.getByText('24/76')).toBeVisible();
+  await expect(page.getByText('Сосчитай до пяти', { exact: true }).first()).toBeVisible();
+  const next = page.getByText('Следующий урок', { exact: true });
+  await expect(next).toBeInViewport();
+  await next.click();
+  await expect(page).toHaveURL(/lesson\/t-chisla-l1$/);
+  await expect(page.getByLabel('нэгэн · показать перевод')).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole('button', { name: 'Закрыть урок' })).toBeVisible();
 });

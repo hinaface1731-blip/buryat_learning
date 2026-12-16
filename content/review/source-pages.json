@@ -118,5 +118,465 @@
     "direction": "ru2bxr",
     "retrievedAt": "2026-12-10",
     "responseSha256": "23760d7da79da40191521367edefb162784cb13d95c44b07b8e33d85fce76aeb"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/continuous-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "5023ff1b43f54ececfcc6288d45ef13dda960f20092a5a598f9a27985398d057"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/adverb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "04404c3b9d52fb079eaa939533eb0bf7839259d2c3e54dffeb7efcf8f20cc54b"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/concomitant-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "6a90d71b059a347b86d17a2544f73a88f6fd0f24f9d6189a57dc60fd79537820"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/adjectives-degree-of-quality",
+    "retrievedAt": "2026-12-16",
+    "sha256": "13b0a3614e936ebd4f02f662cba53dea5943691d8ca070db4a66a6d02557cc42"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/request-for-action-in-present",
+    "retrievedAt": "2026-12-16",
+    "sha256": "f019d397bd87fde40237caf49308fb14a1669aa34954155cb6e1349349975b43"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/dative-locative",
+    "retrievedAt": "2026-12-16",
+    "sha256": "a6d33b3e21d49acb6209583f5b8beec3ea642304863bd194d896d1c7aaae96f1"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/private-possession",
+    "retrievedAt": "2026-12-16",
+    "sha256": "7df16016e99e204fc8de63be02b2b700ca4d7e629bdfb41b5395c0a5ddf9c5a9"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/suffix-shag",
+    "retrievedAt": "2026-12-16",
+    "sha256": "00a3dbee8e5a89779b8805ec3ad9ef2ffeed2edcfbab3adccdd76da78c71674b"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/direction-postpositions",
+    "retrievedAt": "2026-12-16",
+    "sha256": "c4ab295757956364c2ac4aa74d9dc0f2d729bab0b5470a4c5568ab1f4cfc8523"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/disjunctive-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "a68c8845e5a3ddb16b56a44eaebb2ba15258bff931c1b732b3872a80f6f8d4fe"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/genitive-postpositions",
+    "retrievedAt": "2026-12-16",
+    "sha256": "19b94b1cae16a460658d9897eb406b18dea3141dd9c0dc6c32701f8b3e8bbb58"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/double-declension",
+    "retrievedAt": "2026-12-16",
+    "sha256": "f25af752aec25b3b8d468d2d929fd75d0c42034d5b2725f56152376c646f5f35"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/negative-particles",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d4c20f1e14e47789baa283d83578c286887745052ab0680f3d14639dcfddb4d4"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/abc",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d9b40ab37fe24f6de64687328b362e8a2c2a37da8f966408c55570a935b97469"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/forms-of-address",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d3c6912a4fe9bd854fbd4d46ba6b8a1e28ce9bb39179c8bdd6773c98614c5e1a"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/sentences",
+    "retrievedAt": "2026-12-16",
+    "sha256": "ad28b0997060c88d93d542e00c885865dbf66cf59bae6565cf0c02e73d7f6160"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/anterior-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "9cbce7f153daa039677fd0ed71c5e7c58b06dfb2228bc50e57749a43087d3f62"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/personal-pronouns",
+    "retrievedAt": "2026-12-16",
+    "sha256": "cb7f9864bebd799670bcae962fb3389198214bdd6e11e219dc6567c8271eec56"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/syllable",
+    "retrievedAt": "2026-12-16",
+    "sha256": "018d1be2f3b458bc424ce837595391e135fcda8a683394c1caad8faf421727f5"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/declension",
+    "retrievedAt": "2026-12-16",
+    "sha256": "57eec9ada526d9302f1ac8bc1dd851c4ef57ace61a4b07cea06ee6d003afccc8"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/derivation",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d4fba3931f482e3c76d4f2b651cefe1950e5b17db24302289bc5fd7b827a6bea"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/genitive",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d233777d2c1ceba49ce219f7e5b00ec8a061a88405cf3715a50281feb6978ee7"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/participial-and-converbial-phrases",
+    "retrievedAt": "2026-12-16",
+    "sha256": "4ed7a94b060e31377c335d160e2ff4d04161ef1cba5aae1b29c2b280cb021104"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/instrumentalis",
+    "retrievedAt": "2026-12-16",
+    "sha256": "150641b1e429e6b04fa575bae681e230066c60040b8449c10859856a1cdfd056"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/morphological-operation",
+    "retrievedAt": "2026-12-16",
+    "sha256": "87f8af7dbe7727b95ddafd5bd1b56b4288786eef4966e185dfe4d9967b9f6f21"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/conditional-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "dc878eb8a4cff7718ca7149fbb90c42c251c81aca5bef716ddb8a607ace36518"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/participle-in-future-tense",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d7f51f20f04d6a0cf592b4603698e8238dc53356966f48de7c6be58130ae9ce8"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/consonant-N",
+    "retrievedAt": "2026-12-16",
+    "sha256": "e8d4e32636193ac4b175d5f0c403b81105d7eabd48caa9085445f78074dd2e05"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/suffix-shan",
+    "retrievedAt": "2026-12-16",
+    "sha256": "2d7e2336770e127fdbf788ce6b49a527334ac35915581e9fe5a7618868c10cd9"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/accents",
+    "retrievedAt": "2026-12-16",
+    "sha256": "2ebd56f23e88ada413eab37b307fc7fee569e49475e25bf5d6da833d0b9f8f46"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/suffix-khan",
+    "retrievedAt": "2026-12-16",
+    "sha256": "1bf01b3d7379f99558f9d2321caeaa69a7637273634b8bff142b4a03a9da3006"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/particles-haa-khada",
+    "retrievedAt": "2026-12-16",
+    "sha256": "a32ef8dd4b2026816187c0ddb04d97d44b4ac0f3a11993c7aa82371a842ab05e"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/accusative",
+    "retrievedAt": "2026-12-16",
+    "sha256": "bf2f8b0c058323c953c8a8ebe2c93806979fc4e6969a19ba4d47fdf978d3f75c"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/participle-in-past-tense",
+    "retrievedAt": "2026-12-16",
+    "sha256": "403dba6a48769a28befd12d2ff3c398863a312faeeab26f6e8c7cb3334338707"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/consonants-table",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d43d58f1a03fae8a3f8e1adf6c5bb292c7a535701a7daba0f1bbdbf2155ddae7"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/genitive-participle",
+    "retrievedAt": "2026-12-16",
+    "sha256": "83e7064475a2f252e4aa1c83783293c2ea324774e167d6f92666c588caf893b3"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/location-postpositions",
+    "retrievedAt": "2026-12-16",
+    "sha256": "cd95da163634ca40a8b18f68a294b1d570a9170ef4e77217edb4392d952c8013"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/diphthongs",
+    "retrievedAt": "2026-12-16",
+    "sha256": "9bfc847b8f7461fe5cdb6e6acb3a5e3253cd6d73567f8015a933b4c6b8599a29"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/long-vowels",
+    "retrievedAt": "2026-12-16",
+    "sha256": "b8b075dd99d9a011defca0b374442bdb049bbd38d602b56e5a97b05eb0ea83a6"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/conjunctive-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "fe89bbb9d04ee8da97ed7e946c3dbce60cc7c531c17a568ab5da366561b352d9"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/pronouns-buri-bukhen",
+    "retrievedAt": "2026-12-16",
+    "sha256": "1d5c694a9de6e7a74b4810f602433fa559265b2f7b2c680ee210075a0915d3f6"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/verbs-future-tense",
+    "retrievedAt": "2026-12-16",
+    "sha256": "bb1c6dee8bfde77b68b999587bbfc6d5b9c4e70390a5721c76f9e61472fa06c1"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/particle-hen",
+    "retrievedAt": "2026-12-16",
+    "sha256": "82c42634f7e5dda5d93e0238d2348986c4ddacb7f6edc27d2bb9ed6eccf99585"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/person-markers-with-forms-of-address",
+    "retrievedAt": "2026-12-16",
+    "sha256": "3255dc07bb387bc3d58674fb87b5cfa75492f5a4660c465c9a75cc3770f7f816"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/participle",
+    "retrievedAt": "2026-12-16",
+    "sha256": "e9efd5eeb26bdc49831fa2f124b71c9943508d5046080b59c4ac43ef7cde38a6"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/preferential-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "c9b7c3f963ae7ebcc895c5d9e23057c068765cbaad20fffa363814e4c27be98c"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/passive-voice",
+    "retrievedAt": "2026-12-16",
+    "sha256": "78150326d7ea9f22f384822e1fb186ec8d8c95315769669dea853a6b6e2c4835"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/ablative",
+    "retrievedAt": "2026-12-16",
+    "sha256": "134e6279a18ad5a0e9e2882c9412946b361324055b0397d75fa47bb3150d223b"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/postposition",
+    "retrievedAt": "2026-12-16",
+    "sha256": "4c66bf862c433b4d794dac4640883f8186e1452a201450e5db6d81b041edea18"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/request-for-action-in-future",
+    "retrievedAt": "2026-12-16",
+    "sha256": "8fa30195c2a788ab5c35355cfecc165dbe023858ca7dc67314368dc1009b09a8"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/comparison-postpositions",
+    "retrievedAt": "2026-12-16",
+    "sha256": "6fdfc1f10cef82d11060011e3d1136dda234e1b023a7f769f9d3109b1e313c0c"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/part-of-speech",
+    "retrievedAt": "2026-12-16",
+    "sha256": "6bc7bc8ef0df8ac3ab92c5cb229e5d778469ba2cc68cfaeea87a8b4fd9808c9a"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/reflexive-possession",
+    "retrievedAt": "2026-12-16",
+    "sha256": "e95eeed48c97defe6060acac23705db64aa2ce8e5fa1adfcd0e7e7ec04041d10"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/verbs-present-tense",
+    "retrievedAt": "2026-12-16",
+    "sha256": "873a8d60486d78bacfe533e48eb8ca5fc11d32aee38e9049d6a74c13f2e4f334"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/plural",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d1fe42b1cac27b61f49df8e9308dde2d5603e0ed54605135a5ab1788acb25d8c"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/comitative",
+    "retrievedAt": "2026-12-16",
+    "sha256": "ac5568562f6bb44c749e91469c791548ddd53bddcfd222b91fc0b6108b03db5d"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/forms-of-address-with-negation",
+    "retrievedAt": "2026-12-16",
+    "sha256": "22d8bc87775d5972782813ea9ebb9389c5c4270110735c0c54e159a9c7e9d849"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/conjunction",
+    "retrievedAt": "2026-12-16",
+    "sha256": "f3a544099054205e038d052f147e23f594aafe6a147f53df37e74609dde5865b"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/sounds",
+    "retrievedAt": "2026-12-16",
+    "sha256": "44d8f70975477e7c0b7a83032f650a35bf4d41d34d2c76d112dc15452e7c9bb5"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/suffix",
+    "retrievedAt": "2026-12-16",
+    "sha256": "80af10f7d466bed529a67b7153db7e3b1f79e7273d21e70f238a27dfd9c3fe5e"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/posterior-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "05af82aadf53bde07158ff57de69ed601e42b6e16de89b9ed7c785b7937e6e26"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/reason-postpositions",
+    "retrievedAt": "2026-12-16",
+    "sha256": "157e6e9ec2290a312f0402e3fad8056a1738e95a25afef39fc86296a523a5f94"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/command-to-act",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d55ec8787c3d21f9fa58e35d277ae1acb732ef6cf85f1b4ee68ceea484f500bf"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/synharmonism",
+    "retrievedAt": "2026-12-16",
+    "sha256": "186ac9536176630abe2ce543139b9e3c24a68e6d46efd47e4b356d27776c4fc4"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/verb-gehe",
+    "retrievedAt": "2026-12-16",
+    "sha256": "b03affb664f7c3632033f7f666fa9f2877f2524203b8305ebe858f56f6fa8f91"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/numeral",
+    "retrievedAt": "2026-12-16",
+    "sha256": "5edcfaab2e12e936f51f718e764e7bada14e6817777f39114f2455477f876c2d"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/verbs-past-tense",
+    "retrievedAt": "2026-12-16",
+    "sha256": "41dcaadc2c4f5b8cae677a1b4dfc91cf5e2c56a1c1a3f903a9f000a43b5bef3f"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/vowels-in-notes",
+    "retrievedAt": "2026-12-16",
+    "sha256": "d915e965c6b90bbd9edd073889fd070737c0d97fc0ec4ae4cce0eb70c62d1a5e"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/vowels",
+    "retrievedAt": "2026-12-16",
+    "sha256": "81bdea3a52fd8ac1d8d3e9b3845e7c46e458cddc7a9a43815beb3fc8961490c2"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/adjectives-comparative-degree",
+    "retrievedAt": "2026-12-16",
+    "sha256": "efd64398c39c3526a197515ef5a3bce5ecb8a549e09b3e13a98886e4f8c48d5b"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/basis-of-the-word",
+    "retrievedAt": "2026-12-16",
+    "sha256": "0ac961310018991af8a071d835b3db87b672d3518db121981fc725c6d7c829bd"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/reciprocal-joint-voice",
+    "retrievedAt": "2026-12-16",
+    "sha256": "07b264d4fcd3dd8bfab2cdd40251a9c10c4181115b04101b438e49ab24a345bf"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/limitative-converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "515fc2600f1930f3bd2c93b5c8c54275886fa7963230020c865bc522e635011c"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/short-vowels",
+    "retrievedAt": "2026-12-16",
+    "sha256": "0b12b7cb5e15c9cd23939f66c942e2a284518ed22c50d3aefea89a1ea993c636"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/converb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "74d4d72c54ad44775a0b129a6f3beecd7e30fe5a3a5666ab5130bf7a76047226"
+  },
+  {
+    "url": "https://nom.buryat-lang.ru/auxiliary-verb",
+    "retrievedAt": "2026-12-16",
+    "sha256": "4c79b28c536431f86f2ad0c234a7c7e8ee6f2eea7592429434ada2943dcb15b7"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/warning",
+    "retrievedAt": "2026-12-16",
+    "sha256": "70d47eef9d4e2843d9217e04ef264e4eb3034dd4dd7ead53a3e570a47a70f5a7"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/ulaan-ude",
+    "retrievedAt": "2026-12-16",
+    "sha256": "1531654e171b3f77f440c399fd6e3b72b4448e3c7313361afcb5d8aa556e3cb0"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/irritation",
+    "retrievedAt": "2026-12-16",
+    "sha256": "b811d4b7984be63591b4f556de4d0d930e6a2a330864f94882ce26205344acdf"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/family",
+    "retrievedAt": "2026-12-16",
+    "sha256": "05c8e8726eb56fbd0b1b7c76ff594faed37ca436d4ba06fd4753987aa03a5cfb"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/barber-shop",
+    "retrievedAt": "2026-12-16",
+    "sha256": "753ba1afec5574d2bfe30d97d57c5202e3e4c787f51d9b39c069be5b20b46b20"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/parting",
+    "retrievedAt": "2026-12-16",
+    "sha256": "ae9b6add662a0699ec48149fa67f2f3c74dc57a41d67c8c1789a9acae41963f9"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/weather",
+    "retrievedAt": "2026-12-16",
+    "sha256": "4c1c5393a02f654b2f5f6714f594b7c6ae886c29330c66c5a84f71e2c2878d2b"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/questions",
+    "retrievedAt": "2026-12-16",
+    "sha256": "e1ef6e78e5f19890670a5f393279def64baf91c6ea00a0f6e95de03dbc075039"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/human",
+    "retrievedAt": "2026-12-16",
+    "sha256": "9737cbf52551b94dadbd0ee5100b1f3da49cb161005a54b21e10141b7e69e43e"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/aquaintance",
+    "retrievedAt": "2026-12-16",
+    "sha256": "460bbc017e57b5253265e1725939381699d2e47d0c5a5fabac53deb6788b4767"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/time",
+    "retrievedAt": "2026-12-16",
+    "sha256": "082754e49986aab57ed3bbeb833c7a812573c4d7947d32af0eb23bef4ae474fe"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/feelings",
+    "retrievedAt": "2026-12-16",
+    "sha256": "473ea5a65add18c18a8618bfa728727e6e7af33d820677ec2ccfd80a3c8452e8"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/pronouns",
+    "retrievedAt": "2026-12-16",
+    "sha256": "3949871a1d0d419810a98c74853132348db1c76b6c31685068af6d1fa8fcb12c"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/university",
+    "retrievedAt": "2026-12-16",
+    "sha256": "82a6e00c056aed740ce38b2b1dd7b525c0a13c2f77f89585a327bb2eb76dd696"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/topic/apology",
+    "retrievedAt": "2026-12-16",
+    "sha256": "5f204239e0e67379f22888824b78b855f7061a1b8cca9f5b3a1a4da26d629e22"
+  },
+  {
+    "url": "https://zugaa.buryat-lang.ru/",
+    "retrievedAt": "2026-12-16",
+    "sha256": "e7c4e851a28ea9b4a1b8ea262c5624b911e52f06f5f66c118ca9f2d275f20a10"
   }
 ]

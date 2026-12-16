@@ -89,7 +89,7 @@ export function matchPairs(items: StudyItem[], rng: Rng, stage: Stage): Exercise
 
 export function typeAnswer(item: StudyItem, stage: Stage): Exercise | null {
   if (item.kind !== 'word') return null;
-  return { key: `type-${item.id}`, stage, type: 'type_answer', item, prompt: item.russian, answers: [item.buryat] };
+  return { key: `type-${item.id}`, stage, type: 'type_answer', item, prompt: item.russian, answers: [item.buryat, ...(item.word.acceptedBuryat ?? [])] };
 }
 
 // Пары, которые новичок путает: лишняя буква-двойник учит различать ү/у, ө/о, һ/х.
@@ -195,15 +195,20 @@ export function buildPhrase(item: StudyItem, rng: Rng, stage: Stage): Exercise |
 export function dialogueScene(dialogue: Dialogue, itemById: Map<string, StudyItem>, pools: StudyItem[][], rng: Rng): Exercise | null {
   const lines: DialogueLine[] = [];
   for (const line of dialogue.lines) {
-    const item = itemById.get(line.wordId);
-    if (!item) return null;
+    const card = itemById.get(line.wordId);
+    if (!card) return null;
+    // Keep the dictionary form for review and use complete utterances in the conversation.
+    const utterance = (text: string) => line.punctuation
+      ? text.charAt(0).toUpperCase() + text.slice(1).replace(/[.!?]+$/, '') + line.punctuation
+      : text;
+    const item = { ...card, buryat: utterance(card.buryat), russian: utterance(card.russian) };
     if (line.role === 'partner') {
       lines.push({ role: 'partner', item, options: [] });
       continue;
     }
     const others = pickDistractors(item, pools, 2, rng, 'buryat');
     if (others.length < 1) return null;
-    lines.push({ role: 'learner', item, options: shuffle([item.buryat, ...others.map((o) => o.buryat)], rng) });
+    lines.push({ role: 'learner', item, options: shuffle([item.buryat, ...others.map((o) => utterance(o.buryat))], rng) });
   }
   return { key: `dialogue-${dialogue.id}`, stage: 'control', type: 'dialogue', title: dialogue.title, scene: dialogue.scene, art: dialogue.art, lines };
 }

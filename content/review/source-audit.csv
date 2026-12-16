@@ -1,87 +1,87 @@
 ﻿id,kind,buryat,russian,status,url,checkedAt,note
 haalishan,word,һаалишан,доярка,not-reviewed,,,
-haalta,word,һаалта,препятствие,not-reviewed,,,
-haba,word,һаба,жбан,not-reviewed,,,
+haalta,word,һаалта,препятствие,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+haba,word,һаба,жбан,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 modon-haba,word,модон һаба,деревянная посуда,not-reviewed,,,
-habar,word,һабар,лапа,not-reviewed,,,
-hadnag,word,һаднаг,кол,not-reviewed,,,
+habar,word,һабар,лапа,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+hadnag,word,һаднаг,кол,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 huen,word,һүн,молоко,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 hueler,word,һүлэр,рассеянный,not-reviewed,,,
 hueueder,word,һүүдэр,тень,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-heshkhel,word,һэшхэл,совесть,not-reviewed,,,
+heshkhel,word,һэшхэл,совесть,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 hiikhe,word,һиихэ,серьги,not-reviewed,,,
-honyuusha,word,һонюуша,любопытный,not-reviewed,,,
+honyuusha,word,һонюуша,любопытный,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 holongo,word,һолонго,хорек,not-reviewed,,,
-hungalta,word,һунгалта,выборы,not-reviewed,,,
-hungalga,word,һунгалга,избрание,not-reviewed,,,
-hurguuli,word,һургуули,школа,not-reviewed,,,
-hurgaal,word,һургаал,наставление,not-reviewed,,,
-huuri,word,һуури,место,not-reviewed,,,
-huezeg,word,һүзэг,вера,not-reviewed,,,
+hungalta,word,һунгалта,выборы,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+hungalga,word,һунгалга,избрание,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+hurguuli,word,һургуули,школа,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+hurgaal,word,һургаал,наставление,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+huuri,word,һуури,место,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+huezeg,word,һүзэг,вера,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 huni,word,һуни,ночь,not-reviewed,,,
-haynder,word,һайндэр,праздник,not-reviewed,,,
-ham,word,һам,гребень,not-reviewed,,,
-hambay,word,һамбай,челка,not-reviewed,,,
-hamgan,word,һамган,жена,not-reviewed,,,
-handali,word,һандали,сиденье,not-reviewed,,,
+haynder,word,һайндэр,праздник,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+ham,word,һам,гребень,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+hambay,word,һамбай,челка,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+hamgan,word,һамган,жена,source-pair-match,https://ru.wiktionary.org/wiki/һамган,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+handali,word,һандали,сиденье,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 hongino,word,һонгино,лук,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 unyeen,word,унеэн,корова,not-reviewed,,,
 khuebueuen,word,хүбүүн,мальчик,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 uebgen,word,үбгэн,старик,not-reviewed,,,
-nuekher,word,нүхэр,друг,not-reviewed,,,
+nuekher,word,нүхэр,друг,source-pair-match,https://zugaa.buryat-lang.ru/,2026-12-16,Пара в таблице разговорника.
 uder,word,үдэр,день,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: үдэр. Написание и значение сверены; проверка носителем остаётся открытой."
 uekhibueuen,word,үхибүүн,ребенок,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-uege,word,үгэ,слово,not-reviewed,,,
+uege,word,үгэ,слово,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 gueroeoehen,word,гүрөөһэн,косуля,not-reviewed,,,
-khuebshe,word,хүбшэ,горный хребет,not-reviewed,,,
+khuebshe,word,хүбшэ,горный хребет,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 uebel,word,үбэл,зима,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-uender,word,үндэр,высокий,not-reviewed,,,
-tuekheryeen,word,түхэреэн,круглый,not-reviewed,,,
+uender,word,үндэр,высокий,source-pair-match,https://ru.wiktionary.org/wiki/үндэр,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+tuekheryeen,word,түхэреэн,круглый,source-pair-match,https://ru.wiktionary.org/wiki/түхэреэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 tuerel,word,түрэл,родня,not-reviewed,,,
 khuzueuen,word,хүзүүн,шея,corrected-from-source,https://nom.buryat-lang.ru/sounds,2026-12-10,Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой.
-tueuekhe,word,түүхэ,история,not-reviewed,,,
+tueuekhe,word,түүхэ,история,source-pair-match,https://ru.wiktionary.org/wiki/түүхэ,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 tuegsuuel,word,түгсүүл,пень,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: түгсүүл. Написание и значение сверены; проверка носителем остаётся открытой."
 uelen,word,үлэн,голодный,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-ueuelen,word,үүлэн,облако,not-reviewed,,,
-ueueden,word,үүдэн,дверь,not-reviewed,,,
+ueuelen,word,үүлэн,облако,source-pair-match,https://ru.wiktionary.org/wiki/үүлэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+ueueden,word,үүдэн,дверь,source-pair-match,https://nom.buryat-lang.ru/genitive,2026-12-16,Бурятская форма и русский эквивалент в примере.
 ueymoeoen,word,үймөөн,паника,not-reviewed,,,
 oeoedeguy,word,өөдэгүй,негодный,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: өөдэгүй. Написание и значение сверены; проверка носителем остаётся открытой."
 oeoerynkhin,word,өөрынхин,свои,not-reviewed,,,
 oeoekheguey,word,өөхэгүй,без жира,not-reviewed,,,
-zueydoeoel,word,зүйдөөл,сшитый из кусков,not-reviewed,,,
-oeoederkhueue,word,өөдэрхүү,заносчивый,not-reviewed,,,
+zueydoeoel,word,зүйдөөл,сшитый из кусков,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+oeoederkhueue,word,өөдэрхүү,заносчивый,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 oeoekhen,word,өөхэн,сало,not-reviewed,,,
-nogoon,word,ногоон,зеленый,not-reviewed,,,
+nogoon,word,ногоон,зеленый,source-pair-match,https://ru.wiktionary.org/wiki/ногоон,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 khara,word,хара,черный,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-khueyten,word,хүйтэн,холодный,not-reviewed,,,
-namar,word,намар,осень,not-reviewed,,,
+khueyten,word,хүйтэн,холодный,source-context,https://zugaa.buryat-lang.ru/topic/weather,2026-12-16,"Хүйтэн в значении «холодно». Прилагательное в сочетании, см. также БГУ, 2016, с. 48."
+namar,word,намар,осень,source-pair-match,https://ru.wiktionary.org/wiki/намар,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 manay,word,манай,наш,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-nyutag,word,нютаг,родина,not-reviewed,,,
-hueuelshyn,word,һүүлшын,последний,not-reviewed,,,
-hara,word,һара,месяц,not-reviewed,,,
-nimgen,word,нимгэн,тонкий,not-reviewed,,,
-muelhen,word,мүльһэн,лед,not-reviewed,,,
-shere,word,шэрэ,краска,not-reviewed,,,
+nyutag,word,нютаг,родина,source-pair-match,https://ru.wiktionary.org/wiki/нютаг,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+hueuelshyn,word,һүүлшын,последний,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+hara,word,һара,месяц,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+nimgen,word,нимгэн,тонкий,source-pair-match,https://ru.wiktionary.org/wiki/нимгэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+muelhen,word,мүльһэн,лед,source-pair-match,https://ru.wiktionary.org/wiki/мүльһэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+shere,word,шэрэ,краска,source-pair-match,https://ru.wiktionary.org/wiki/шэрэ,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 shanga,word,шанга,сильный,not-reviewed,,,
 halkhin,word,һалхин,ветер,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-khonkho,word,хонхо,звонок,not-reviewed,,,
+khonkho,word,хонхо,звонок,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 duugarkha,word,дуугарха,звенит,not-reviewed,,,
 shubuun,word,шубуун,птица,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-ueden,word,үдэн,перо,not-reviewed,,,
-ende,word,эндэ,тут,not-reviewed,,,
+ueden,word,үдэн,перо,source-pair-match,https://ru.wiktionary.org/wiki/үдэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+ende,word,эндэ,тут,source-context,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Значение в статье или примере употребления.
 narhan,word,нарһан,сосна,not-reviewed,,,
 ulyaahan,word,уляаһан,осина,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 urgadag,word,ургадаг,растет,not-reviewed,,,
 moyhon,word,мойһон,черемуха,not-reviewed,,,
 oy,word,ой,лес,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-soo,word,соо,в,not-reviewed,,,
+soo,word,соо,в,source-pair-match,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
 tomo,word,томо,большой,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zhezhe,word,жэжэ,мелкий,not-reviewed,,,
 an,word,ан,зверь,not-reviewed,,,
 bulgan,word,булган,соболь,not-reviewed,,,
-zerlig,word,зэрлиг,дикий,not-reviewed,,,
+zerlig,word,зэрлиг,дикий,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 amitan,word,амитан,животное,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-zhel,word,жэл,год,not-reviewed,,,
+zhel,word,жэл,год,source-pair-match,https://ru.wiktionary.org/wiki/жэл,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 ene,word,энэ,это,not-reviewed,,,
 alirhan,word,алирһан,брусника,not-reviewed,,,
 elbeg,word,элбэг,много,not-reviewed,,,
@@ -91,31 +91,31 @@ bayan,word,баян,богатый,source-pair-match,https://nom.buryat-lang.ru/
 shodogorkhon-shodon-hueuel,word,шодогорхон шодон һүүл,хвост трубой,not-reviewed,,,
 babana-tekhe-eshegen,word,бабана тэхэ эшэгэн,козленок Бабана,not-reviewed,,,
 ekhe-oron,word,эхэ орон,родина,not-reviewed,,,
-baygaali,word,байгаали,природа,not-reviewed,,,
+baygaali,word,байгаали,природа,source-pair-match,https://ru.wiktionary.org/wiki/байгаали,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 bayalig,word,баялиг,богатство,not-reviewed,,,
 uuzham,word,уужам,широкий,not-reviewed,,,
 eber,word,эбэр,рога,not-reviewed,,,
-yamar,word,ямар,какой,not-reviewed,,,
+yamar,word,ямар,какой,source-pair-match,https://zugaa.buryat-lang.ru/topic/questions,2026-12-16,Пара в таблице разговорника.
 yadagarkhan,word,ядагархан,загнутый назад,not-reviewed,,,
 yahan,word,яһан,кость,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-khugshen-ezhy,word,хугшэн эжы,бабушка,not-reviewed,,,
+khugshen-ezhy,word,хүгшэн эжы,бабушка,not-reviewed,,,
 ueye,word,үе,период,not-reviewed,,,
-nahan,word,наһан,возраст,not-reviewed,,,
+nahan,word,наһан,возраст,source-pair-match,https://ru.wiktionary.org/wiki/наһан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 uhan,word,уһан,вода,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-yeren,word,ерэн,девяносто,not-reviewed,,,
-ueyer,word,үер,половодье,not-reviewed,,,
+yeren,word,ерэн,девяносто,source-pair-match,https://ru.wiktionary.org/wiki/ерэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+ueyer,word,үер,половодье,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 ayuultay,word,аюултай,опасный,not-reviewed,,,
 uyerlekhe,word,уерлэхэ,наводнять,not-reviewed,,,
 nuur,word,нуур,озеро,source-pair-match,https://nom.buryat-lang.ru/consonant-N,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-yuhe,word,юһэ,девять,not-reviewed,,,
+yuhe,word,юһэ,девять,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
 khoyor,word,хоёр,два,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 nege-yuumen-tukhay,word,нэгэ юумэн тухай,о чем-то,not-reviewed,,,
 shebenen,word,шэбэнэн,шепотомI,not-reviewed,,,
-nyuden,word,нюдэн,глаза,not-reviewed,,,
+nyuden,word,нюдэн,глаз,source-pair-match,https://ru.wiktionary.org/wiki/нюдэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 arban-nayma,word,арбан найма,восемнадцать,not-reviewed,,,
 uekhibueud,word,үхибүүд,дети,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: үхибүүд. Написание и значение сверены; проверка носителем остаётся открытой."
 khoeoereldene,word,хөөрэлдэнэ,разговаривют,not-reviewed,,,
-shekhen,word,шэхэн,ухо,not-reviewed,,,
+shekhen,word,шэхэн,ухо,source-pair-match,https://ru.wiktionary.org/wiki/шэхэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 duulakha,word,дуулаха,слышать,not-reviewed,,,
 khudal,word,худал,ложь,not-reviewed,,,
 uenen,word,үнэн,правда,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -125,46 +125,46 @@ barigdana,word,баригдана,строится,not-reviewed,,,
 namda,word,намда,мне,not-reviewed,,,
 beeley,word,бээлэй,варежка,not-reviewed,,,
 yoho-zanshalta,word,ёһо заншалта,традиционный,not-reviewed,,,
-yohotoy,word,ёһотой,настоящий,not-reviewed,,,
+yohotoy,word,ёһотой,настоящий,source-pair-match,https://ru.wiktionary.org/wiki/ёһотой,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 khuen,word,хүн,человек,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 dulaan,word,дулаан,теплый,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 oyono,word,оёно,шьет,not-reviewed,,,
-takhyaa,word,тахяа,курица,not-reviewed,,,
-dalbaraa,word,дальбараа,птенец,not-reviewed,,,
-harkhyaag,word,һархяаг,гриб,not-reviewed,,,
+takhyaa,word,тахяа,курица,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+dalbaraa,word,дальбараа,птенец,source-pair-match,https://ru.wiktionary.org/wiki/дальбараа,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+harkhyaag,word,һархяаг,гриб,source-pair-match,https://ru.wiktionary.org/wiki/һархяаг,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 olon,word,олон,много,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 gazaaguur,word,газаагуур,во дворе,not-reviewed,,,
 urgakha,word,ургаха,растет,not-reviewed,,,
 taryaan,word,таряан,урожай,not-reviewed,,,
-haynaar,word,һайнаар,хорошо,not-reviewed,,,
-yootogor,word,ёотогор,одноглазый,not-reviewed,,,
+haynaar,word,һайнаар,хорошо,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+yootogor,word,ёотогор,одноглазый,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 goyookho,word,гоёохо,украшать,not-reviewed,,,
 oryoo,word,орёо,сложный,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 medueuelel,word,мэдүүлэл,предложение,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-uenyeen,word,үнеэн,корова,not-reviewed,,,
-uekhibueued,word,үхибүүд,дети,not-reviewed,,,
+uenyeen,word,үнеэн,корова,source-pair-match,https://ru.wiktionary.org/wiki/үнеэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+uekhibueued,word,үхибүүд,дети,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 tuelyeen,word,түлеэн,дрова,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 huekhe,word,һүхэ,топор,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 uezeg,word,үзэг,буква,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-erdem,word,эрдэм,наука,not-reviewed,,,
-ayaga,word,аяга,чашка,not-reviewed,,,
-edyeen,word,эдеэн,пища,not-reviewed,,,
+erdem,word,эрдэм,наука,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+ayaga,word,аяга,чашка,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+edyeen,word,эдеэн,пища,source-pair-match,https://ru.wiktionary.org/wiki/эдеэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 edyeelueuelkhe,word,эдеэлүүлхэ,кормить,not-reviewed,,,
-khyuroeoedekhe,word,хюрөөдэхэ,пилить,not-reviewed,,,
+khyuroeoedekhe,word,хюрөөдэхэ,пилить,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 khakhalkha,word,хахалха,колоть,not-reviewed,,,
-deezhe,word,дээжэ,лучшая часть,not-reviewed,,,
+deezhe,word,дээжэ,лучшая часть,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 say,word,сай,чай,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khuekhyuun,word,хүхюун,веселый,not-reviewed,,,
 gazaa,word,газаа,во дворе,not-reviewed,,,
 besheg,word,бэшэг,письмо,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 kharyuu,word,харюу,ответ,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 tanyuulkha,word,танюулха,давать распознать,not-reviewed,,,
-naadakha,word,наадаха,играть,not-reviewed,,,
+naadakha,word,наадаха,играть,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 namayye,word,намайе,меня,not-reviewed,,,
-khuebueuen-2,word,хүбүүн,сын,not-reviewed,,,
+khuebueuen-2,word,хүбүүн,сын,source-pair-match,https://nom.buryat-lang.ru/plural,2026-12-16,Бурятская форма и русский эквивалент в примере.
 beshekhe,word,бэшэхэ,писать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 ekhin,word,эхин,начало,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-sharasa,word,шараса,луч,not-reviewed,,,
+sharasa,word,шараса,луч,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-16,Бурятская форма и русский эквивалент в примере.
 ulaykha,word,улайха,краснеть,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 nogoon-2,word,ногоон,трава,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 edyeen-2,word,эдеэн,еда,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -186,29 +186,29 @@ bukhe,word,бүхэ,сильный,corrected-from-source,https://buryat-lang.ru/
 zun,word,зун,лето,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zon,word,зон,люди,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 uekher,word,үхэр,корова,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-udara-tatakha,word,удара татаха,пороть,not-reviewed,,,
+udara-tatakha,word,удара татаха,пороть,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 khun-shubuun,word,хун шубуун,лебедь,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 shene,word,шэнэ,новый,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 uda,word,уда,част. усилит. при глагол. часто соответ. приставке раз-,not-reviewed,,,
 haakha,word,һааха,доить,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 bakha,word,баха,лягушка,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 yerakhe,word,ерахэ,приходить,not-reviewed,,,
-dakha,word,даха,доха,not-reviewed,,,
+dakha,word,даха,доха,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 ueuerge,word,үүргэ,роль,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 taba,word,таба,пять,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 taabari,word,таабари,загадка,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 shakhakha,word,шахаха,откармливать (на убой),source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-shaakha,word,шааха,вбивать,not-reviewed,,,
+shaakha,word,шааха,вбивать,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 khatakha,word,хатаха,высыхать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khataakha,word,хатааха,сушить,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zan,word,зан,нрав,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-abari-zan,word,абари зан,поведение,not-reviewed,,,
+abari-zan,word,абари зан,поведение,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 bara,word,бара,усил. частица очень,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-baraa,word,бараа,мебель,not-reviewed,,,
+baraa,word,бараа,мебель,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 dara,word,дара,усилит. част. очень,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-uemdekhe,word,үмдэхэ,одевать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
+uemdekhe,word,үмдэхэ,надевать,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 daakha,word,дааха,выполнять что-либо,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-nahan-2,word,наһан,лета,not-reviewed,,,
+nahan-2,word,наһан,лета,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 taakha,word,тааха,отгадывать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 gakhay,word,гахай,свинья,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khadaahan,word,хадааһан,гвоздь,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -216,38 +216,38 @@ modon,word,модон,дерево,source-pair-match,https://nom.buryat-lang.ru/
 namag,word,намаг,болото,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zaan,word,заан,слон,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 barbagar,word,барбагар,лохматый,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-abakha,word,абаха,покупать,not-reviewed,,,
+abakha,word,абаха,покупать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 dalbagar,word,далбагар,широкий,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-daarakha,word,даараха,мерзнуть,not-reviewed,,,
+daarakha,word,даараха,мерзнуть,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 doro,word,доро,внизу,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-doroo,word,дороо,мгновенно,not-reviewed,,,
-tere-doroo,word,тэрэ дороо,немедленно,not-reviewed,,,
+doroo,word,дороо,мгновенно,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
+tere-doroo,word,тэрэ дороо,немедленно,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 argamzha,word,аргамжа,веревка (из кожи),source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 hanal,word,һанал,мнение,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 bolgokho,word,болгохо,варить,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-bookho,word,боохо,заворачивать,not-reviewed,,,
+bookho,word,боохо,заворачивать,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 bozho-zhezhe,word,божо (жэжэ),маленький,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 boozho,word,боожо,вожжи,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 boozhyn-tashuur,word,боожын ташуур,кнут с длинной рукояткой,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 negel-onotoy-yohotoy,word,нэгэл онотой ёһотой,должен же быть какой-то способ,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-onoo,word,оноо,зарубки (на стреле),not-reviewed,,,
+onoo,word,оноо,зарубки (на стреле),source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 ono,word,оно,способ,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 godli,word,годли,стрела,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 bayna,word,байна,стоит,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-tere,word,тэрэ,указ. местоим. тот,not-reviewed,,,
+tere,word,тэрэ,указ. местоим. тот,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 bodol,word,бодол,мысль,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 boodol,word,боодол,место завязки,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 undegen,word,ундэгэн,яйцо,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 tashuur,word,ташуур,кнут,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zurakha,word,зураха,рисовать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khueyten-2,word,хүйтэн,холод,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-buda,word,Буда,хүнэй нэрэ,not-reviewed,,,
-ug,word,уг,корень,not-reviewed,,,
+buda,word,Буда,хүнэй нэрэ,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
+ug,word,уг,корень,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 uukha,word,ууха,пить,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 yerekhe,word,ерэхэ,приходить,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-tukha,word,туха,досуг,not-reviewed,,,
+tukha,word,туха,досуг,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 mal,word,мал,скот,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-tukhamni-bolonoguey,word,тухамни болоногүй,руки не доходят,not-reviewed,,,
+tukhamni-bolonoguey,word,тухамни болоногүй,руки не доходят,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 zuurakha,word,зуураха,замерзать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 buudakha,word,буудаха,стрелять,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 ug-garbal,word,уг гарбал,происхождение,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -260,17 +260,17 @@ tekhe,word,тэхэ,козел,source-pair-match,https://nom.buryat-lang.ru/shor
 muergedeg,word,мүргэдэг,бодающийся,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khaana,word,хаана,где,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 eshe,word,эшэ,ручка инструмента (топора),source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-eshee-n,word,эшээ(н),нора,not-reviewed,,,
+eshee-n,word,эшээ(н),нора,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 noohon,word,нооһон,шерсть,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 beley,word,бэлэй,связка выражает прошедшее время,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-beshe,word,бэшэ,другой,not-reviewed,,,
+beshe,word,бэшэ,другой,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 nukher,word,нүхэр,друг,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: нүхэр. Написание и значение сверены; проверка носителем остаётся открытой."
-tuekhyeerkhe,word,түхеэрхэ,устраивать,not-reviewed,,,
+tuekhyeerkhe,word,түхеэрхэ,устраивать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 zueuebshe,word,зүүбшэ,подвески,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zuebshekhe,word,зүбшэхэ,советоваться,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khuergekhe,word,хүргэхэ,провожать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khueuerge,word,хүүргэ,мост,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-duere,word,дүрэ,вид,not-reviewed,,,
+duere,word,дүрэ,вид,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 tuemer,word,түмэр,железо,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 dueuerekhe,word,дүүрэхэ,заканчиваться,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 barikha,word,бариха,строить,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -278,42 +278,42 @@ ueuerge-2,word,үүргэ,обязанность,source-pair-match,https://nom.b
 naran,word,наран,солнце,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 ezhy,word,эжы,мать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 dueuergekhe,word,дүүргэхэ,выполнять,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-kharakha,word,хараха,смотреть,not-reviewed,,,
+kharakha,word,хараха,смотреть,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 aashalkha,word,аашалха,баловаться,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 duerekhe,word,дүрэхэ,гореть,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 uergekhe,word,үргэхэ,поднимать,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 dueuerekhe-2,word,дүүрэхэ,наполняться,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 gakhayshan,word,гахайшан,свинарь,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-ayl,word,айл,семья,not-reviewed,,,
+ayl,word,айл,семья,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
 albatay,word,албатай,несущий службу,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-dayda,word,дайда,земля,not-reviewed,,,
-zayran,word,зайран,бродяга,not-reviewed,,,
-gubshakha,word,губшаха,ловить неводом,not-reviewed,,,
-uta,word,ута,длинный,not-reviewed,,,
+dayda,word,дайда,земля,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
+zayran,word,зайран,бродяга,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
+gubshakha,word,губшаха,ловить неводом,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+uta,word,ута,длинный,source-pair-match,https://ru.wiktionary.org/wiki/ута,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 bayra,word,байра,помещение (свинарник),source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-tezheekhe,word,тэжээхэ,кормить,not-reviewed,,,
+tezheekhe,word,тэжээхэ,кормить,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 zaykha,word,зайха,бродить,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 arkhi,word,архи,водка (спиртное),not-reviewed,,,
-azhaltay,word,ажалтай,имеющий работу,not-reviewed,,,
-ayran,word,айран,трус,not-reviewed,,,
+azhaltay,word,ажалтай,имеющий работу,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
+ayran,word,айран,трус,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
 dalay,word,далай,океан,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-zam,word,зам,путь,not-reviewed,,,
+zam,word,зам,путь,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 alkham,word,алхам,шаг,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 tolgoy,word,толгой,голова,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khoohon,word,хооһон,пустой,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-tokhonog,word,тохоног,локоть,not-reviewed,,,
+tokhonog,word,тохоног,локоть,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 oy-2,word,ой,юбилей,not-reviewed,,,
-seezhe,word,сээжэ,грудь,not-reviewed,,,
+seezhe,word,сээжэ,грудь,source-pair-match,https://ru.wiktionary.org/wiki/сээжэ,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 dokholon,word,дохолон,хромой,not-reviewed,,,
-tuerehen,word,түрэһэн,родной,not-reviewed,,,
+tuerehen,word,түрэһэн,родной,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 hanaatay,word,һанаатай,имеющий какую-то мысль,not-reviewed,,,
 nozog,word,нозог,головотяпь,not-reviewed,,,
 dotoroo,word,дотороо,внутри,not-reviewed,,,
 udkhen,word,удхэн,густой,not-reviewed,,,
 noyon,word,ноён,чиновник,not-reviewed,,,
 minaa,word,минаа,плеть,not-reviewed,,,
-oligtoy,word,олигтой,путный,not-reviewed,,,
-hokhor,word,һохор,слепой,not-reviewed,,,
+oligtoy,word,олигтой,путный,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
+hokhor,word,һохор,слепой,source-pair-match,https://ru.wiktionary.org/wiki/һохор,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 nokhoy,word,нохой,собака,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 nobsho,word,нобшо,сор,not-reviewed,,,
 uytan,word,уйтан,узкий,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -321,57 +321,57 @@ khabshakha,word,хабшаха,давить,not-reviewed,,,
 khashadag,word,хашадаг,притесняет,not-reviewed,,,
 khun,word,хүн,человек,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: хүн. Написание и значение сверены; проверка носителем остаётся открытой."
 amzhalta,word,амжалта,успех (достижение),not-reviewed,,,
-agnuuri,word,агнуури,промысел,not-reviewed,,,
-gutal,word,гутал,обувь,not-reviewed,,,
+agnuuri,word,агнуури,промысел,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+gutal,word,гутал,обувь,source-pair-match,https://ru.wiktionary.org/wiki/гутал,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 uymar,word,уймар,глупый (сумасбродный),source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khul,word,хүл,нога,corrected-from-source,https://buryat-lang.ru/,2026-12-10,"Burlang.Toli, бурятско-русский поиск: хүл. Написание и значение сверены; проверка носителем остаётся открытой."
 haalishad,word,һаалишад,доярки,not-reviewed,,,
 tuylakha,word,туйлаха,достигать,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 guykha,word,гуйха,просить,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-ekhe,word,эхэ,мать,not-reviewed,,,
+ekhe,word,эхэ,мать,source-pair-match,https://ru.wiktionary.org/wiki/эхэ,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 khelen,word,хэлэн,язык,not-reviewed,,,
 asha-tupa,word,аша тупа,польза,not-reviewed,,,
 khuendy,word,хүнды,пустота,not-reviewed,,,
-khuyten,word,хуйтэн,холодный,not-reviewed,,,
-miisgey,word,миисгэй,кошка,not-reviewed,,,
-deere,word,дээрэ,на,not-reviewed,,,
+khuyten,word,хуйтэн,холодный,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-16,Бурятская форма и русский эквивалент в примере.
+miisgey,word,миисгэй,кошка,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-16,Бурятская форма и русский эквивалент в примере.
+deere,word,дээрэ,на,source-pair-match,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
 ekhe-esege,word,эхэ эсэгэ,мать с отцом,not-reviewed,,,
-uelgekhe,word,үлгэхэ,вешать,not-reviewed,,,
+uelgekhe,word,үлгэхэ,вешать,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 uergemzhe,word,үргэмжэ,содержание (на иждивении),not-reviewed,,,
-buekhen,word,бүхэн,каждый,not-reviewed,,,
-sagaan,word,сагаан,белый,not-reviewed,,,
+buekhen,word,бүхэн,каждый,source-pair-match,https://nom.buryat-lang.ru/pronouns-buri-bukhen,2026-12-16,Бурятская форма и русский эквивалент в примере.
+sagaan,word,сагаан,белый,source-pair-match,https://nom.buryat-lang.ru/adjectives-degree-of-quality,2026-12-16,Бурятская форма и русский эквивалент в примере.
 eber-2,word,эбэр,рога,not-reviewed,,,
-uengerkhe,word,үнгэрхэ,проходить,not-reviewed,,,
-uetelhen,word,үтэлһэн,престарелый,not-reviewed,,,
+uengerkhe,word,үнгэрхэ,проходить,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+uetelhen,word,үтэлһэн,престарелый,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 kheregtey,word,хэрэгтэй,нужный,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-too,word,тоо,число,not-reviewed,,,
-gay,word,гай,беда,not-reviewed,,,
+too,word,тоо,число,source-pair-match,https://ru.wiktionary.org/wiki/тоо,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+gay,word,гай,беда,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 uragshaguey,word,урагшагүй,неудачный (безуспешный),source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 ukhaaguey,word,ухаагүй,бестолковый (глупый),source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 taharshaguey,word,таһаршагүй,неразрывно,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 tooloshoguey,word,тоолошогүй,неисчислимый,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-torokho,word,торохо,спотыкаться,not-reviewed,,,
+torokho,word,торохо,спотыкаться,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 gartakha,word,гартаха,быть проходимым,not-reviewed,,,
-zhargal,word,жаргал,счастье,not-reviewed,,,
+zhargal,word,жаргал,счастье,source-pair-match,https://ru.wiktionary.org/wiki/жаргал,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 medekheguey,word,мэдэхэгүй,не знает,source-pair-match,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 zobolon,word,зоболон,мучение,not-reviewed,,,
 khemnesheguy,word,хэмнэшэгүй,неизмеримый,corrected-from-source,https://nom.buryat-lang.ru/diphthongs,2026-12-10,Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой.
 shandagan,word,шандаган,заяц,not-reviewed,,,
-sag,word,саг,время,not-reviewed,,,
+sag,word,саг,время,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 burgaahan,word,бургааһан,кустарник,not-reviewed,,,
 obyoorkhoguy,word,обёорхогуй,не заметить,not-reviewed,,,
 unge,word,унгэ,цвет,not-reviewed,,,
 orokho,word,орохо,идти,not-reviewed,,,
-shugy,word,шугы,роща,not-reviewed,,,
+shugy,word,шугы,роща,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 kharanguey,word,харангүй,не увидев,not-reviewed,,,
 ubel,word,үбэл,зима,corrected-from-source,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Написание и перевод совпадают с примером учебника; проверка носителем остаётся открытой.
 uber,word,убэр,передняя или солнечная сторона,not-reviewed,,,
-sahan,word,саһан,снег,not-reviewed,,,
-bayarlakha,word,баярлаха,радоваться,not-reviewed,,,
-harshaganakha,word,һаршаганаха,шелестеть,not-reviewed,,,
+sahan,word,саһан,снег,source-pair-match,https://ru.wiktionary.org/wiki/саһан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+bayarlakha,word,баярлаха,радоваться,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+harshaganakha,word,һаршаганаха,шелестеть,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 ayran-2,word,айран,трусливый,not-reviewed,,,
 khurdan,word,хурдан,быстрый,not-reviewed,,,
-khaluun,word,халуун,горячий,not-reviewed,,,
+khaluun,word,халуун,горячий,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 khalyuun,word,халюун,выдра,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 kharuu,word,харуу,скупой,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 rroo,word,рроо,вошел,not-reviewed,,,
@@ -379,8 +379,8 @@ kholoo,word,холоо,натирать мозоли,source-pair-match,https://n
 kholyoo,word,холёо,смешал,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khalaa,word,халаа,подогревать,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khalyaa,word,халяа,переливаться через край посуды,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-baraa-2,word,бараа,закончил,not-reviewed,,,
-baryaa,word,баряа,поймал,not-reviewed,,,
+baraa-2,word,бараа,закончил,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
+baryaa,word,баряа,поймал,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 khada,word,хада,гора,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khuda,word,худа,сват,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 khura,word,хура,дождь,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
@@ -395,213 +395,380 @@ boroo,word,бороо,дождь,source-pair-match,https://nom.buryat-lang.ru/lo
 shueder,word,шүдэр,путы,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 shueueder,word,шүүдэр,роса,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 ueuelen-2,word,үүлэн,тучи,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-sayn-bayna,word,Сайн байна!,Здравствуйте!,not-reviewed,,,
-hayn-bayna-guet,word,Һайн байна гүт?,Как поживаете?,not-reviewed,,,
-hayn-hayn-daa,word,"Һайн, һайн даа!","Хорошо, спасибо.",not-reviewed,,,
+sayn-bayna,word,Сайн байна!,Здравствуйте!,source-context,https://zugaa.buryat-lang.ru/,2026-12-16,Приветствие. Один из вариантов в строке или адаптация перевода к разговору.
+hayn-bayna-guet,word,Һайн байна гүт?,Как поживаете?,source-context,https://zugaa.buryat-lang.ru/,2026-12-16,Приветствие. Один из вариантов в строке или адаптация перевода к разговору.
+hayn-hayn-daa,word,"Һайн, һайн даа!","Хорошо, спасибо.",source-context,https://zugaa.buryat-lang.ru/,2026-12-16,Приветствие. Один из вариантов в строке или адаптация перевода к разговору.
 amgalan-ueder,word,Амгалан үдэр!,Добрый день!,source-pair-match,https://zugaa.buryat-lang.ru/,2026-12-10,Точное совпадение полной пары реплика—перевод.
-taniiye-ueniney-kharaagueyb,word,Таниие үнинэй хараагүйб,Давно вас не видела.,not-reviewed,,,
+taniiye-ueniney-kharaagueyb,word,Таниие үнинэй хараагүйб,Давно вас не видела.,source-context,https://zugaa.buryat-lang.ru/,2026-12-16,Приветствие. Один из вариантов в строке или адаптация перевода к разговору.
 bi-baha,word,Би баһа,Я тоже.,source-pair-match,https://zugaa.buryat-lang.ru/,2026-12-10,Точное совпадение полной пары реплика—перевод.
 yuu-honin-be,word,Юу һонин бэ?,Какие новости?,source-pair-match,https://zugaa.buryat-lang.ru/,2026-12-10,Точное совпадение полной пары реплика—перевод.
 bayarlaa,word,Баярлаа!,Спасибо!,not-reviewed,,,
-bayartay,word,Баяртай!,До свидания!,not-reviewed,,,
+bayartay,word,Баяртай!,До свидания!,source-pair-match,https://zugaa.buryat-lang.ru/topic/parting,2026-12-16,Пара в таблице разговорника.
 uulzataraa-bayartay,word,Уулзатараа баяртай!,До встречи!,not-reviewed,,,
-bi-seseg-gezhe-nereteyb,word,Би Сэсэг гэжэ нэрэтэйб.,Меня зовут Сэсэг.,not-reviewed,,,
-bi-bair-gezhe-nereteyb,word,Би Баир гэжэ нэрэтэйб.,Меня зовут Баир.,not-reviewed,,,
-tanilsahandaa-bayartay-baynab,word,Танилсаһандаа баяртай байнаб.,Рад познакомиться.,not-reviewed,,,
-khen-gezhe-nereteysh,word,Хэн гэжэ нэрэтэйш?,Как тебя зовут?,not-reviewed,,,
-shinii-nereshni-khen-be,word,Шинии нэрэшни хэн бэ?,Как твоё имя?,not-reviewed,,,
-shi-khaanakhimshi,word,Ши хаанахимши?,Откуда ты?,not-reviewed,,,
-bi-ulaan-uedehoeoe-yereeb,word,Би Улаан-Үдэһөө ерээб.,Я из Улан-Удэ.,not-reviewed,,,
-bi-moskvahaa-yereeb,word,Би Москваһаа ерээб.,Я из Москвы.,not-reviewed,,,
+bi-seseg-gezhe-nereteyb,word,Би Сэсэг гэжэ нэрэтэйб.,Меня зовут Сэсэг.,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Знакомство. Изменено имя, обращение или состав фразы."
+bi-bair-gezhe-nereteyb,word,Би Баир гэжэ нэрэтэйб.,Меня зовут Баир.,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Знакомство. Изменено имя, обращение или состав фразы."
+tanilsahandaa-bayartay-baynab,word,Танилсаһандаа баяртай байнаб.,Рад познакомиться.,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Знакомство. Изменено имя, обращение или состав фразы."
+khen-gezhe-nereteysh,word,Хэн гэжэ нэрэтэйш?,Как тебя зовут?,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Знакомство. Изменено имя, обращение или состав фразы."
+shinii-nereshni-khen-be,word,Шинии нэрэшни хэн бэ?,Как твоё имя?,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Знакомство. Изменено имя, обращение или состав фразы."
+shi-khaanakhimshi,word,Ши хаанахимши?,Откуда ты?,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Знакомство. Изменено имя, обращение или состав фразы."
+bi-ulaan-uedehoeoe-yereeb,word,Би Улаан-Үдэһөө ерээб.,Я из Улан-Удэ.,pattern,https://nom.buryat-lang.ru/ablative,2026-12-16,Исходный падеж. Форма с названием города требует отдельной проверки.
+bi-moskvahaa-yereeb,word,Би Москваһаа ерээб.,Я из Москвы.,pattern,https://nom.buryat-lang.ru/ablative,2026-12-16,Исходный падеж. Форма с названием города требует отдельной проверки.
 bi-ulaan-uedede-azhahuudagbi,word,Би Улаан-Үдэдэ ажаһуудагби.,Я живу в Улан-Удэ.,not-reviewed,,,
-ene-minii-ezhy,word,Энэ минии эжы.,Это моя мать.,not-reviewed,,,
-ene-minii-aba,word,Энэ минии аба.,Это мой отец.,not-reviewed,,,
-ene-minii-akha,word,Энэ минии аха.,Это мой старший брат.,not-reviewed,,,
-ene-minii-dueue-basagan,word,Энэ минии дүү басаган.,Это моя младшая сестра.,not-reviewed,,,
-ta-olon-ger-bueletey-guet,word,Та олон гэр бүлэтэй гүт?,У вас большая семья?,not-reviewed,,,
-bi-yekhe-ger-bueleteyb,word,Би ехэ гэр бүлэтэйб.,У меня большая семья.,not-reviewed,,,
-bi-akhatayb,word,Би ахатайб.,У меня есть брат.,not-reviewed,,,
-bi-egesheteyb,word,Би эгэшэтэйб.,У меня есть сестра.,not-reviewed,,,
-say-uukha-duratay-guet,word,Сай ууха дуратай гүт?,Хотите чаю?,not-reviewed,,,
-tiime-bayarlaab,word,"Тиимэ, баярлааб.","Да, спасибо.",not-reviewed,,,
+ene-minii-ezhy,word,Энэ минии эжы.,Это моя мать.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+ene-minii-aba,word,Энэ минии аба.,Это мой отец.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+ene-minii-akha,word,Энэ минии аха.,Это мой старший брат.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+ene-minii-dueue-basagan,word,Энэ минии дүү басаган.,Это моя младшая сестра.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+ta-olon-ger-bueletey-guet,word,Танай бүлэ ехэ гү?,У вас большая семья?,source-context,https://zugaa.buryat-lang.ru/topic/family,2026-12-16,Семья. Отредактирован вопрос о размере семьи.
+bi-yekhe-ger-bueleteyb,word,Би ехэ гэр бүлэтэйб.,У меня большая семья.,pattern,https://nom.buryat-lang.ru/comitative,2026-12-16,"Совместный падеж и личные частицы. См. также БГУ, 2016, с. 44–47."
+bi-akhatayb,word,Би ахатайб.,У меня есть старший брат.,pattern,https://nom.buryat-lang.ru/comitative,2026-12-16,"Совместный падеж и личные частицы. См. также БГУ, 2016, с. 44–47."
+bi-egesheteyb,word,Би эгэшэтэйб.,У меня есть старшая сестра.,pattern,https://nom.buryat-lang.ru/comitative,2026-12-16,"Совместный падеж и личные частицы. См. также БГУ, 2016, с. 44–47."
+say-uukha-duratay-guet,word,Сай ууха дуратай гүт?,Вы любите пить чай?,not-reviewed,,,
+tiime-bayarlaab,word,"Тиимэ, баярлаа.","Да, спасибо.",pattern,https://zugaa.buryat-lang.ru/topic/family,2026-12-16,Составлено из ответа «да» и формулы благодарности.
 namda-nege-say-uegyt-daa,word,Намда нэгэ сай үгыт даа.,"Дайте мне чаю, пожалуйста.",not-reviewed,,,
 khedy-senteyb,word,Хэды сэнтэйб?,Сколько это стоит?,not-reviewed,,,
 yekhe-amtatay,word,Ехэ амтатай.,Очень вкусно.,not-reviewed,,,
 uegloeoeder-uulzaya,word,Үглөөдэр уулзая.,Увидимся завтра.,not-reviewed,,,
-aba,word,аба,отец,not-reviewed,,,
-akha,word,аха,старший брат,not-reviewed,,,
-egeshe,word,эгэшэ,старшая сестра,not-reviewed,,,
+aba,word,аба,отец,source-pair-match,https://ru.wiktionary.org/wiki/аба,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+akha,word,аха,старший брат,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «аха». В курсе дано бытовое значение."
+egeshe,word,эгэшэ,старшая сестра,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 dueue-khuebueuen,word,дүү хүбүүн,младший брат,not-reviewed,,,
-dueue-basagan,word,дүү басаган,младшая сестра,not-reviewed,,,
-basagan,word,басаган,дочь,not-reviewed,,,
+dueue-basagan,word,дүү басаган,младшая сестра,source-context,https://zugaa.buryat-lang.ru/topic/family,2026-12-16,"В составе вопроса или ответа о семье. См. также БГУ, 2016, с. 71."
+basagan,word,басаган,дочь,source-pair-match,https://ru.wiktionary.org/wiki/басаган,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 khuegshen-aba,word,хүгшэн аба,дедушка,not-reviewed,,,
-khuegshen-ezhy,word,хүгшэн эжы,бабушка,not-reviewed,,,
-uebgen-2,word,үбгэн,муж,not-reviewed,,,
-buuza,word,бууза,позы,not-reviewed,,,
-khileemen,word,хилээмэн,хлеб,not-reviewed,,,
-myakhan,word,мяхан,мясо,not-reviewed,,,
-shuelen,word,шүлэн,суп,not-reviewed,,,
-tohon,word,тоһон,масло,not-reviewed,,,
-dabhan,word,дабһан,соль,not-reviewed,,,
-khartaabkha,word,хартаабха,картофель,not-reviewed,,,
-uendegen,word,үндэгэн,яйцо,not-reviewed,,,
-sonkho,word,сонхо,окно,not-reviewed,,,
-stul,word,стул,стул,not-reviewed,,,
-khalbaga,word,халбага,ложка,not-reviewed,,,
-tuempen,word,түмпэн,миска,not-reviewed,,,
-khibes,word,хибэс,ковёр,not-reviewed,,,
-dere,word,дэрэ,подушка,not-reviewed,,,
-khuenzhel,word,хүнжэл,одеяло,not-reviewed,,,
-gal,word,гал,огонь,not-reviewed,,,
+khuegshen-ezhy,word,хүгшэн эжы,бабушка,source-context,https://zugaa.buryat-lang.ru/topic/family,2026-12-16,"В составе вопроса или ответа о семье. См. также БГУ, 2016, с. 71."
+uebgen-2,word,үбгэн,муж,source-pair-match,https://ru.wiktionary.org/wiki/үбгэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+buuza,word,бууза,буузы,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «бууза». В курсе дано бытовое значение."
+khileemen,word,хилээмэн,хлеб,source-pair-match,https://ru.wiktionary.org/wiki/хилээмэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+myakhan,word,мяхан,мясо,source-pair-match,https://ru.wiktionary.org/wiki/мяхан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+shuelen,word,шүлэн,суп,source-pair-match,https://ru.wiktionary.org/wiki/шүлэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+tohon,word,тоһон,масло,source-pair-match,https://ru.wiktionary.org/wiki/тоһон,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+dabhan,word,дабһан,соль,source-pair-match,https://ru.wiktionary.org/wiki/дабһан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+khartaabkha,word,хартаабха,картофель,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+uendegen,word,үндэгэн,яйцо,source-pair-match,https://ru.wiktionary.org/wiki/үндэгэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+sonkho,word,сонхо,окно,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+stul,word,стул,стул,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+khalbaga,word,халбага,ложка,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+tuempen,word,түмпэн,миска,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «түмпэн». В курсе дано бытовое значение."
+khibes,word,хибэс,ковёр,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+dere,word,дэрэ,подушка,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «дэрэ». В курсе дано бытовое значение."
+khuenzhel,word,хүнжэл,одеяло,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+gal,word,гал,огонь,source-pair-match,https://ru.wiktionary.org/wiki/гал,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 khana,word,хана,стена,source-pair-match,https://nom.buryat-lang.ru/consonant-N,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-morin,word,морин,конь,not-reviewed,,,
+morin,word,морин,конь,source-pair-match,https://nom.buryat-lang.ru/declension,2026-12-16,Бурятская форма и русский эквивалент в примере.
 khonin,word,хонин,овца,source-pair-match,https://nom.buryat-lang.ru/consonant-N,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-yamaan,word,ямаан,коза,not-reviewed,,,
-bukha,word,буха,бык,not-reviewed,,,
-temeen,word,тэмээн,верблюд,not-reviewed,,,
+yamaan,word,ямаан,коза,source-pair-match,https://ru.wiktionary.org/wiki/ямаан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+bukha,word,буха,бык,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «буха». В курсе дано бытовое значение."
+temeen,word,тэмээн,верблюд,source-pair-match,https://ru.wiktionary.org/wiki/тэмээн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 khuhan-2,word,хуһан,берёза,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
 nom,word,ном,книга,source-pair-match,https://nom.buryat-lang.ru/consonant-N,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-debter,word,дэбтэр,тетрадь,not-reviewed,,,
-sueuemkhe,word,сүүмхэ,сумка,not-reviewed,,,
-bagsha,word,багша,учитель,not-reviewed,,,
-huragsha,word,һурагша,ученик,not-reviewed,,,
-sambar,word,самбар,доска,not-reviewed,,,
-shugam,word,шугам,линейка,not-reviewed,,,
-khesheel,word,хэшээл,урок,not-reviewed,,,
-unshakha,word,уншаха,читать,not-reviewed,,,
+debter,word,дэбтэр,тетрадь,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+sueuemkhe,word,сүүмхэ,сумка,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+bagsha,word,багша,учитель,source-pair-match,https://nom.buryat-lang.ru/plural,2026-12-16,Бурятская форма и русский эквивалент в примере.
+huragsha,word,һурагша,ученик,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «һурагша». В курсе дано бытовое значение."
+sambar,word,самбар,доска,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+shugam,word,шугам,линейка,source-pair-match,https://ru.wiktionary.org/wiki/шугам,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+khesheel,word,хэшээл,урок,source-context,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, словарная статья «хэшээл». В курсе дано бытовое значение."
+unshakha,word,уншаха,читать,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 alima,word,алима,яблоко,not-reviewed,,,
-kharandaa,word,харандаа,карандаш,source-pair-match,https://buryat-lang.ru/,2026-12-10,"Словарная статья «карандаш» (русско-бурятский поиск): харандааш, харандаа."
+kharandaa,word,карандаш,карандаш,corrected-from-source,https://nom.buryat-lang.ru/negative-particles,2026-12-16,Энэ карандаш бэшэ. Написание также в Burlang.Toli.
 sheree,word,шэрээ,стол,source-pair-match,https://buryat-lang.ru/,2026-12-10,"Словарная статья «шэрээ», значение 2: стол."
-ene-khen-be,word,Энэ хэн бэ?,Кто это?,not-reviewed,,,
-ene-minii-khuebueuen,word,Энэ минии хүбүүн.,Это мой сын.,not-reviewed,,,
-ene-minii-hamgan,word,Энэ минии һамган.,Это моя жена.,not-reviewed,,,
-uekhibueuedtey-guet,word,Үхибүүдтэй гүт?,У вас есть дети?,not-reviewed,,,
-bi-basagatayb,word,Би басагатайб.,У меня есть дочь.,not-reviewed,,,
-ene-minii-khuegshen-ezhy,word,Энэ минии хүгшэн эжы.,Это моя бабушка.,not-reviewed,,,
-yuu-uukhabshi,word,Юу уухабши?,Что ты будешь пить?,not-reviewed,,,
+ene-khen-be,word,Энэ хэн бэ?,Кто это?,source-context,,2026-12-16,"Начальный курс БГУ, 2016, с. 14, специальный вопрос."
+ene-minii-khuebueuen,word,Энэ минии хүбүүн.,Это мой сын.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+ene-minii-hamgan,word,Энэ минии һамган.,Это моя жена.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+uekhibueuedtey-guet,word,Үхибүүдтэй гүт?,У вас есть дети?,pattern,https://nom.buryat-lang.ru/comitative,2026-12-16,"Совместный падеж и личные частицы. См. также БГУ, 2016, с. 44–47."
+bi-basagatayb,word,Би басагатайб.,У меня есть дочь.,pattern,https://nom.buryat-lang.ru/comitative,2026-12-16,"Совместный падеж и личные частицы. См. также БГУ, 2016, с. 44–47."
+ene-minii-khuegshen-ezhy,word,Энэ минии хүгшэн эжы.,Это моя бабушка.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+yuu-uukhabshi,word,Юу уухабши?,Что ты будешь пить?,pattern,https://nom.buryat-lang.ru/verbs-future-tense,2026-12-16,Модель будущего времени. Проверить падеж и вопросительные формы.
 bi-huetey-say-uukha-hanaatayb,word,Би һүтэй сай ууха һанаатайб.,Я хочу чай с молоком.,not-reviewed,,,
 namda-uha-uegyt-daa,word,Намда уһа үгыт даа.,"Дайте воды, пожалуйста.",not-reviewed,,,
 shuelen-amtatay-gue,word,Шүлэн амтатай гү?,Суп вкусный?,not-reviewed,,,
 shueleniin-yekhe-amtatay,word,Шүлэниинь ехэ амтатай.,Суп очень вкусный.,not-reviewed,,,
 namda-khileeme-uegyt-daa,word,Намда хилээмэ үгыт даа.,"Дайте хлеба, пожалуйста.",not-reviewed,,,
 bi-alimda-duratayb,word,Би алимда дуратайб.,Я люблю яблоки.,not-reviewed,,,
-bi-khartaabkha-khudaldazha-abaab,word,Би хартаабха худалдажа абааб.,Я купил картофель.,not-reviewed,,,
-bi-uendege-khudaldazha-abaab,word,Би үндэгэ худалдажа абааб.,Я купил яйца.,not-reviewed,,,
-ene-tanay-ger-gue,word,Энэ танай гэр гү?,Это ваш дом?,not-reviewed,,,
-tiime-ene-minii-ger,word,"Тиимэ, энэ минии гэр.","Да, это мой дом.",not-reviewed,,,
-minii-ger-yekhe,word,Минии гэр ехэ.,Мой дом большой.,not-reviewed,,,
+bi-khartaabkha-khudaldazha-abaab,word,Би хартаабха худалдажа абааб.,Я купил картофель.,pattern,,2026-12-16,"Начальный курс БГУ, 2016, с. 52. Прошедшее время."
+bi-uendege-khudaldazha-abaab,word,Би үндэгэ худалдажа абааб.,Я купил яйца.,pattern,,2026-12-16,"Начальный курс БГУ, 2016, с. 52. Прошедшее время."
+ene-tanay-ger-gue,word,Энэ танай гэр гү?,Это ваш дом?,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+tiime-ene-minii-ger,word,"Тиимэ, энэ минии гэр.","Да, это мой дом.",pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+minii-ger-yekhe,word,Минии гэр ехэ.,Мой дом большой.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
 ayaga-khaanab,word,Аяга хаанаб?,Где чашка?,not-reviewed,,,
-stol-deere-ayaga,word,Стол дээрэ аяга.,Чашка на столе.,not-reviewed,,,
-tahag-soo-yuun-baynab,word,Таһаг соо юун байнаб?,Что в комнате?,not-reviewed,,,
-tahag-soo-stol-bii,word,Таһаг соо стол бии.,В комнате есть стол.,not-reviewed,,,
-tahag-dulaan-bayna,word,Таһаг дулаан байна.,В комнате тепло.,not-reviewed,,,
-shi-nokhoytoy-guesh,word,Ши нохойтой гүш?,У тебя есть собака?,not-reviewed,,,
-tiime-bi-nokhoytoyb,word,"Тиимэ, би нохойтойб.","Да, у меня есть собака.",not-reviewed,,,
-ene-morin-gue,word,Энэ морин гү?,Это лошадь?,not-reviewed,,,
+stol-deere-ayaga,word,Стол дээрэ аяга.,Чашка на столе.,pattern,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Модель выражения места или состояния.
+tahag-soo-yuun-baynab,word,Таһаг соо юун байнаб?,Что в комнате?,pattern,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Модель выражения места или состояния.
+tahag-soo-stol-bii,word,Таһаг соо стол бии.,В комнате есть стол.,pattern,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Модель выражения места или состояния.
+tahag-dulaan-bayna,word,Таһаг дулаан байна.,В комнате тепло.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Модель выражения места или состояния.
+shi-nokhoytoy-guesh,word,Ши нохойтой гүш?,У тебя есть собака?,pattern,https://nom.buryat-lang.ru/comitative,2026-12-16,"Совместный падеж и личные частицы. См. также БГУ, 2016, с. 44–47."
+tiime-bi-nokhoytoyb,word,"Тиимэ, би нохойтойб.","Да, у меня есть собака.",pattern,https://nom.buryat-lang.ru/comitative,2026-12-16,"Совместный падеж и личные частицы. См. также БГУ, 2016, с. 44–47."
+ene-morin-gue,word,Энэ морин гү?,Это лошадь?,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
 tiime-morin-geeshe,word,"Тиимэ, морин гээшэ.","Да, это лошадь.",not-reviewed,,,
 ene-khonin-geeshe,word,Энэ хонин гээшэ.,Это овца.,not-reviewed,,,
 yamar-goyo-nuur-geesheb,word,Ямар гоё нуур гээшэб!,Какое красивое озеро!,not-reviewed,,,
-nuur-yekhe,word,Нуур ехэ.,Озеро большое.,not-reviewed,,,
+nuur-yekhe,word,Нуур ехэ.,Озеро большое.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
 yamar-haykhan-oy-geesheb,word,Ямар һайхан ой гээшэб!,Какой красивый лес!,not-reviewed,,,
 naran-dulaan-bayna,word,Наран дулаан байна.,Солнце тёплое.,not-reviewed,,,
-ene-tanay-nom-gue,word,Энэ танай ном гү?,Это ваша книга?,not-reviewed,,,
-tiime-ene-minii-nom,word,"Тиимэ, энэ минии ном.","Да, это моя книга.",not-reviewed,,,
+ene-tanay-nom-gue,word,Энэ танай ном гү?,Это ваша книга?,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+tiime-ene-minii-nom,word,"Тиимэ, энэ минии ном.","Да, это моя книга.",pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
 minii-debter-khaanab,word,Минии дэбтэр хаанаб?,Где моя тетрадь?,not-reviewed,,,
-shi-hurguuli-oshono-guesh,word,Ши һургуули ошоно гүш?,Ты идёшь в школу?,not-reviewed,,,
-tiime-bi-hurguuli-oshokhob,word,"Тиимэ, би һургуули ошохоб.","Да, я иду в школу.",not-reviewed,,,
-tanay-bagsha-khen-be,word,Танай багша хэн бэ?,Кто ваш учитель?,not-reviewed,,,
-yuu-khezhe-baynash,word,Юу хэжэ байнаш?,Что ты делаешь?,not-reviewed,,,
+shi-hurguuli-oshono-guesh,word,Ши һургуули ошоно гүш?,Ты идёшь в школу?,pattern,https://nom.buryat-lang.ru/verbs-present-tense,2026-12-16,Модель настоящего времени. Нужна проверка управления и вопросительных форм.
+tiime-bi-hurguuli-oshokhob,word,"Тиимэ, би һургуули ошохоб.","Да, я пойду в школу.",pattern,https://nom.buryat-lang.ru/verbs-future-tense,2026-12-16,Модель будущего времени. Проверить падеж и вопросительные формы.
+tanay-bagsha-khen-be,word,Танай багша хэн бэ?,Кто ваш учитель?,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,"Модель именного предложения. См. также БГУ, 2016, с. 14–18."
+yuu-khezhe-baynash,word,Юу хэжэ байнаш?,Что ты делаешь?,pattern,https://nom.buryat-lang.ru/verbs-present-tense,2026-12-16,Модель настоящего времени. Нужна проверка управления и вопросительных форм.
 bi-nom-unshazha-baynab,word,Би ном уншажа байнаб.,Я читаю книгу.,not-reviewed,,,
-bi-nege-uege-besheneb,word,Би нэгэ үгэ бэшэнэб.,Я пишу слово.,not-reviewed,,,
-minii,word,минии,мой,not-reviewed,,,
-obog,word,обог,фамилия,not-reviewed,,,
-ezhy-2,word,эжы,мама,not-reviewed,,,
+bi-nege-uege-besheneb,word,Би нэгэ үгэ бэшэнэб.,Я пишу слово.,pattern,https://nom.buryat-lang.ru/verbs-present-tense,2026-12-16,Модель настоящего времени. Нужна проверка управления и вопросительных форм.
+minii,word,минии,мой,source-pair-match,https://ru.wiktionary.org/wiki/минии,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+obog,word,обог,фамилия,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+ezhy-2,word,эжы,мама,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 tiime-ene-minii-nuekher,word,"Тиимэ, энэ минии нүхэр","да, это мой друг",not-reviewed,,,
 mende,word,Мэндэ,привет,not-reviewed,,,
 nagasa-ezhy,word,нагаса эжы,бабушка,not-reviewed,,,
 shi-khaanakhibshi,word,Ши хаанахибши?,ты откуда родом,not-reviewed,,,
 ta-khaanakhibta,word,Та хаанахибта?,откуда вы родом,not-reviewed,,,
 tere-khaanakhib,word,Тэрэ хаанахиб?,откуда он родом,not-reviewed,,,
-garbal,word,гарбал,происхождение,not-reviewed,,,
-gurban,word,гурбан,три,not-reviewed,,,
-zurgaan,word,зургаан,шесть,not-reviewed,,,
-doloon,word,долоон,семь,not-reviewed,,,
-arban,word,арбан,десять,not-reviewed,,,
-nayman,word,найман,восемь,not-reviewed,,,
-hara-2,word,һара,луна,not-reviewed,,,
-magtakha,word,магтаха,хвалить,not-reviewed,,,
+garbal,word,гарбал,происхождение,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
+gurban,word,гурбан,три,source-pair-match,https://ru.wiktionary.org/wiki/гурбан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+zurgaan,word,зургаан,шесть,source-pair-match,https://ru.wiktionary.org/wiki/зургаан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+doloon,word,долоон,семь,source-pair-match,https://ru.wiktionary.org/wiki/долоон,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+arban,word,арбан,десять,source-pair-match,https://nom.buryat-lang.ru/numeral,2026-12-16,Бурятская форма и русский эквивалент в примере.
+nayman,word,найман,восемь,source-pair-match,https://ru.wiktionary.org/wiki/найман,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+hara-2,word,һара,луна,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+magtakha,word,магтаха,хвалить,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 hanakha,word,һанаха,вспомнить,not-reviewed,,,
 ulaan,word,улаан,красный,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-bogoni,word,богони,короткий,not-reviewed,,,
-shara,word,шара,желтый,not-reviewed,,,
-khuekhe,word,хүхэ,синий,not-reviewed,,,
-yagaan,word,ягаан,розовый,not-reviewed,,,
+bogoni,word,богони,короткий,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+shara,word,шара,желтый,source-pair-match,https://ru.wiktionary.org/wiki/шара,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+khuekhe,word,хүхэ,синий,source-pair-match,https://nom.buryat-lang.ru/adjectives-degree-of-quality,2026-12-16,Бурятская форма и русский эквивалент в примере.
+yagaan,word,ягаан,розовый,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 bi-unshanab,word,Би уншанаб,я читаю,not-reviewed,,,
 shi-unshanash,word,Ши уншанаш,ты читаешь,not-reviewed,,,
 bide-unshanabdi,word,Бидэ уншанабди,мы читаем,not-reviewed,,,
-khamar,word,хамар,нос,not-reviewed,,,
-aman,word,аман,рот,not-reviewed,,,
+khamar,word,хамар,нос,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+aman,word,аман,рот,source-pair-match,https://ru.wiktionary.org/wiki/аман,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 zaga,word,зага,воротник,not-reviewed,,,
 buehe,word,бүһэ,пояс,not-reviewed,,,
-taylakha,word,тайлаха,снимать,not-reviewed,,,
-khuushan,word,хуушан,старый,not-reviewed,,,
-malgay,word,малгай,шапка,not-reviewed,,,
-samsa,word,самса,рубашка,not-reviewed,,,
-uemden,word,үмдэн,брюки,not-reviewed,,,
-degel,word,дэгэл,шуба,not-reviewed,,,
-khuekhe-samsa,word,хүхэ самса,синяя рубашка,not-reviewed,,,
-zoeoekhey,word,зөөхэй,сметана,not-reviewed,,,
-zagahan,word,загаһан,рыба,not-reviewed,,,
-tabikha,word,табиха,ставить,not-reviewed,,,
+taylakha,word,тайлаха,снимать,source-context,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Значение в статье или примере употребления.
+khuushan,word,хуушан,старый,source-pair-match,https://ru.wiktionary.org/wiki/хуушан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+malgay,word,малгай,шапка,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+samsa,word,самса,рубашка,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+uemden,word,үмдэн,брюки,source-pair-match,https://ru.wiktionary.org/wiki/үмдэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+degel,word,дэгэл,шуба,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+khuekhe-samsa,word,хүхэ самса,синяя рубашка,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+zoeoekhey,word,зөөхэй,сметана,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+zagahan,word,загаһан,рыба,source-pair-match,https://ru.wiktionary.org/wiki/загаһан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+tabikha,word,табиха,ставить,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 khatuu,word,хатуу,твердый,not-reviewed,,,
 shuluun,word,шулуун,камень,source-pair-match,https://nom.buryat-lang.ru/sounds,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-baga,word,бага,маленький,not-reviewed,,,
+baga,word,бага,маленький,source-pair-match,https://ru.wiktionary.org/wiki/бага,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 uuzham-2,word,уужам,просторный,not-reviewed,,,
-tahalga,word,таһалга,комната,not-reviewed,,,
+tahalga,word,таһалга,комната,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 oron,word,орон,кровать,not-reviewed,,,
 sugluulkha,word,суглуулха,собирать,not-reviewed,,,
 hamar,word,һамар,орех,not-reviewed,,,
-urgakha-2,word,ургаха,расти,not-reviewed,,,
-tende,word,тэндэ,там,not-reviewed,,,
-khabar,word,хабар,весна,not-reviewed,,,
-uegloeoe,word,үглөө,утро,not-reviewed,,,
+urgakha-2,word,ургаха,расти,source-pair-match,https://ru.wiktionary.org/wiki/ургаха,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+tende,word,тэндэ,там,source-pair-match,https://ru.wiktionary.org/wiki/тэндэ,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+khabar,word,хабар,весна,source-context,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Значение в статье или примере употребления.
+uegloeoe,word,үглөө,утро,source-pair-match,https://ru.wiktionary.org/wiki/үглөө,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 ueder,word,үдэр,день,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-tala,word,тала,степь,not-reviewed,,,
-dalay-2,word,далай,море,not-reviewed,,,
+tala,word,тала,степь,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+dalay-2,word,далай,море,source-pair-match,https://ru.wiktionary.org/wiki/далай,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 sakhilgaan,word,сахилгаан,молния,not-reviewed,,,
 manan,word,манан,туман,source-pair-match,https://nom.buryat-lang.ru/consonant-N,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-muenoeoeder-dulaan,word,Мүнөөдэр дулаан,сегодня тепло,not-reviewed,,,
+muenoeoeder-dulaan,word,Мүнөөдэр дулаан,сегодня тепло,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
 shono,word,шоно,волк,not-reviewed,,,
 tonshuul,word,тоншуул,дятел,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-10,Точное совпадение пары слово—перевод в структурированном примере источника. Не независимая проверка носителем.
-melkhey,word,мэлхэй,черепаха,not-reviewed,,,
-toskhon,word,тосхон,деревня,not-reviewed,,,
-talmay,word,талмай,площадь,not-reviewed,,,
-amarkha,word,амарха,отдыхать,not-reviewed,,,
-honirkhokho,word,һонирхохо,интересоваться,not-reviewed,,,
+melkhey,word,мэлхэй,черепаха,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+toskhon,word,тосхон,деревня,source-pair-match,https://ru.wiktionary.org/wiki/тосхон,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+talmay,word,талмай,площадь,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+amarkha,word,амарха,отдыхать,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+honirkhokho,word,һонирхохо,интересоваться,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 urda,word,урда,южный,not-reviewed,,,
-khoyto,word,хойто,северный,not-reviewed,,,
+khoyto,word,хойто,северный,source-pair-match,https://ru.wiktionary.org/wiki/хойто,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 nyutag-3,word,нютаг,местность,not-reviewed,,,
-khoto,word,хото,город,not-reviewed,,,
-seserlig,word,сэсэрлиг,сад,not-reviewed,,,
-zueuen,word,зүүн,левый,not-reviewed,,,
+khoto,word,хото,город,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+seserlig,word,сэсэрлиг,сад,source-pair-match,https://ru.wiktionary.org/wiki/сэсэрлиг,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+zueuen,word,зүүн,левый,source-pair-match,https://ru.wiktionary.org/wiki/зүүн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
 minii-nyutag-buryaad-oron,word,Минии нютаг Буряад орон,моя родина бурятия,not-reviewed,,,
 tuerel-toskhon,word,Түрэл тосхон,родная деревня,not-reviewed,,,
-uedeshe,word,үдэшэ,вечером,not-reviewed,,,
-herikhe,word,һэрихэ,проснуться,not-reviewed,,,
-untakha,word,унтаха,спать,not-reviewed,,,
-delgueuer,word,дэлгүүр,магазин,not-reviewed,,,
-altan,word,алтан,золото,not-reviewed,,,
-tuelekhe,word,түлэхэ,платить,not-reviewed,,,
+uedeshe,word,үдэшэ,вечер,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-16,Бурятская форма и русский эквивалент в примере.
+herikhe,word,һэрихэ,просыпаться,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+untakha,word,унтаха,спать,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+delgueuer,word,дэлгүүр,рынок,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+altan,word,алтан,золото,source-pair-match,https://ru.wiktionary.org/wiki/алтан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+tuelekhe,word,түлэхэ,платить,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
 nemekhe,word,нэмэхэ,добавить,not-reviewed,,,
-muengen,word,мүнгэн,деньги,not-reviewed,,,
+muengen,word,мүнгэн,деньги,source-context,https://nom.buryat-lang.ru/genitive-participle,2026-12-16,Значение «деньги» в двуязычном примере с энэ мүнгэн.
 uenetey,word,үнэтэй,дорогой,not-reviewed,,,
-muengen-2,word,мүнгэн,серебро,not-reviewed,,,
-khudaldakha,word,худалдаха,продавать,not-reviewed,,,
-uegloeoegueuer,word,үглөөгүүр,утром,not-reviewed,,,
-sagaalgan,word,Сагаалган,праздник белого месяца,not-reviewed,,,
-s-l1-e5-1,sentence,Хара нохой.,Чёрная собака.,not-reviewed,,,
+muengen-2,word,мүнгэн,серебро,source-pair-match,https://ru.wiktionary.org/wiki/мүнгэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+khudaldakha,word,худалдаха,продавать,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+uegloeoegueuer,word,үглөөгүүр,утром,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+sagaalgan,word,Сагаалган,праздник белого месяца,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-chisla-l1-w1,word,нэгэн,один,source-pair-match,https://ru.wiktionary.org/wiki/нэгэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chisla-l1-w3,word,гурба,три,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l1-w4,word,дүрбэ,четыре,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l1-w6,word,табан ном,пять книг,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l2-w1,word,зургаа,шесть,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l2-w2,word,долоо,семь,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l2-w3,word,найма,восемь,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l2-w5,word,арба,десять,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l2-w6,word,арбан ном,десять книг,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l3-w1,word,арбан нэгэ,одиннадцать,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-chisla-l3-w2,word,арбан хоёр,двенадцать,source-context,https://nom.buryat-lang.ru/numeral,2026-12-16,"Burlang.Nom. Формы в таблице или примере. БГУ, 2016, с. 24 и Ошоров, 2017, с. 95."
+t-chisla-l3-w3,word,хорин,двадцать,source-pair-match,https://ru.wiktionary.org/wiki/хорин,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chisla-l3-w4,word,хорин гурба,двадцать три,pattern,https://nom.buryat-lang.ru/numeral,2026-12-16,"Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере. БГУ, 2016, с. 24 и Ошоров, 2017, с. 95."
+t-chisla-l4-w1,word,гушан,тридцать,source-pair-match,https://ru.wiktionary.org/wiki/гушан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chisla-l4-w2,word,дүшэн,сорок,source-pair-match,https://ru.wiktionary.org/wiki/дүшэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chisla-l4-w3,word,табин,пятьдесят,source-pair-match,https://ru.wiktionary.org/wiki/табин,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chisla-l4-w4,word,зуун,сто,source-pair-match,https://ru.wiktionary.org/wiki/зуун,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chisla-l4-w5,word,мянган,тысяча,source-context,https://nom.buryat-lang.ru/numeral,2026-12-16,"Burlang.Nom. Формы в таблице или примере. БГУ, 2016, с. 24 и Ошоров, 2017, с. 95."
+t-chisla-l4-w6,word,зуун түхэриг,сто рублей,source-pair-match,https://nom.buryat-lang.ru/numeral,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-tsveta-l2-w5,word,хүрин,коричневый,source-pair-match,https://ru.wiktionary.org/wiki/хүрин,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-tsveta-l3-w5,word,томо гэр,большой дом,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-tsveta-l4-w1,word,хара нохой,чёрная собака,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-tsveta-l4-w2,word,сагаан хонин,белая овца,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-tsveta-l4-w3,word,боро ямаан,серая коза,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-tsveta-l4-w4,word,сагаан миисгэй,белая кошка,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-odezhda-l1-w1,word,хубсаһан,одежда,source-pair-match,https://ru.wiktionary.org/wiki/хубсаһан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-odezhda-l2-w5,word,малгай үмдэхэ,надевать шапку,source-pair-match,https://buryat-lang.ru/,2026-12-16,"Burlang.Toli, пример в статье «малгай»."
+t-odezhda-l3-w4,word,шэнэ дэгэл,новая шуба,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-odezhda-l3-w5,word,улаан малгай,красная шапка,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-odezhda-l4-w4,word,түхэриг,рубль,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+t-odezhda-l4-w5,word,табин түхэриг,пятьдесят рублей,pattern,https://nom.buryat-lang.ru/numeral,2026-12-16,"Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере. БГУ, 2016, с. 24 и Ошоров, 2017, с. 95."
+t-chasti-tela-l2-w1,word,бэе,тело,source-pair-match,https://nom.buryat-lang.ru/vowels-in-notes,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-chasti-tela-l2-w4,word,хурган,палец,source-pair-match,https://ru.wiktionary.org/wiki/хурган,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chasti-tela-l2-w5,word,табан хурганууд,пять пальцев,source-pair-match,https://nom.buryat-lang.ru/numeral,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-chasti-tela-l3-w2,word,Минии бэе һайн.,Я здоров.,source-context,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-chasti-tela-l3-w3,word,Танай бэе һайн гү?,Как ваше здоровье?,source-context,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-chasti-tela-l4-w1,word,шүдэн,зуб,source-pair-match,https://ru.wiktionary.org/wiki/шүдэн,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-chasti-tela-l4-w2,word,Юунтнай үбдэнэб?,Что у вас болит?,source-pair-match,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,Пара в таблице разговорника.
+t-chasti-tela-l4-w3,word,Толгоймни үбдэнэ.,У меня болит голова.,source-context,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-chasti-tela-l4-w4,word,Эндэмни ехээр үбдэнэ.,Здесь сильно болит.,source-context,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-calendar-l1-w1,word,гарагай нэгэн,воскресенье,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l1-w2,word,гарагай хоёр,понедельник,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l1-w3,word,гарагай гурбан,вторник,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l1-w4,word,гарагай дүрбэн,среда,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l2-w1,word,гарагай табан,четверг,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l2-w2,word,гарагай зургаан,пятница,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l2-w3,word,гарагай долоон,суббота,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l2-w4,word,Мүнөөдэр гараг хэдыб?,Какой сегодня день недели?,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l2-w5,word,Мүнөөдэр гарагай хоёр.,Сегодня понедельник.,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l3-w1,word,үсэгэлдэр,вчера,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l3-w2,word,мүнөөдэр,сегодня,source-pair-match,https://zugaa.buryat-lang.ru/topic/weather,2026-12-16,Пара в таблице разговорника.
+t-calendar-l3-w3,word,үглөөдэр,завтра,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l3-w4,word,нүгөөдэр,послезавтра,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l3-w5,word,үдэр бүри,каждый день,source-pair-match,https://nom.buryat-lang.ru/pronouns-buri-bukhen,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-calendar-l4-w2,word,табан сагта,в пять часов,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-calendar-l4-w3,word,хоёр хахад,половина третьего,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 30."
+t-calendar-l4-w4,word,Хэды саг болооб?,Который час?,source-context,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-calendar-l4-w5,word,Арбан саг.,Десять часов.,source-context,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-weather-l2-w5,word,бороон,дождь,source-pair-match,https://nom.buryat-lang.ru/long-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-weather-l3-w4,word,һэрюун,прохладно,source-pair-match,https://zugaa.buryat-lang.ru/topic/weather,2026-12-16,Пара в таблице разговорника.
+t-weather-l3-w5,word,хүйтэн намар,холодная осень,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-weather-l4-w1,word,уларил,погода,source-pair-match,https://zugaa.buryat-lang.ru/topic/weather,2026-12-16,Пара в таблице разговорника.
+t-weather-l4-w2,word,үүлэтэй,облачно,source-pair-match,https://zugaa.buryat-lang.ru/topic/weather,2026-12-16,Пара в таблице разговорника.
+t-weather-l4-w4,word,Мүнөөдэр ямар уларил бэ?,Какая сегодня погода?,source-context,https://zugaa.buryat-lang.ru/topic/weather,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-weather-l4-w5,word,Мүнөөдэр үүлэгүй.,Сегодня безоблачно.,source-context,https://zugaa.buryat-lang.ru/topic/weather,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-town-l1-w3,word,үйлсэ,улица,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+t-town-l2-w4,word,баруун,правый,source-pair-match,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Совпадает заголовочное слово и значение в начале статьи.
+t-town-l2-w5,word,баруун гар,правая рука,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-town-l3-w1,word,стол дээрэ,на столе,source-pair-match,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-town-l3-w2,word,таһалга соо,в комнате,source-pair-match,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-town-l3-w3,word,гэр соо,в доме,pattern,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-town-l3-w4,word,ном дээрэ,на книге,pattern,https://nom.buryat-lang.ru/location-postpositions,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-town-l4-w1,word,голой зэргэдэ,возле реки,source-pair-match,https://nom.buryat-lang.ru/genitive-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-town-l4-w2,word,гэрэй хойно,за домом,source-pair-match,https://nom.buryat-lang.ru/genitive-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-town-l4-w3,word,хэшээлэй һүүлдэ,после урока,source-pair-match,https://nom.buryat-lang.ru/genitive-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-town-l4-w4,word,һургуулиин хажууда,около школы,source-pair-match,https://nom.buryat-lang.ru/genitive-postpositions,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-people-l1-w1,word,би,я,source-pair-match,https://zugaa.buryat-lang.ru/topic/pronouns,2026-12-16,Пара в таблице разговорника.
+t-people-l1-w2,word,ши,ты,source-pair-match,https://zugaa.buryat-lang.ru/topic/pronouns,2026-12-16,Пара в таблице разговорника.
+t-people-l1-w3,word,та,вы,source-pair-match,https://nom.buryat-lang.ru/personal-pronouns,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-people-l1-w4,word,тэдэ,они,source-pair-match,https://nom.buryat-lang.ru/personal-pronouns,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-people-l1-w5,word,бидэ,мы,source-pair-match,https://nom.buryat-lang.ru/personal-pronouns,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-people-l2-w2,word,шинии,твой,source-context,https://zugaa.buryat-lang.ru/topic/pronouns,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-people-l2-w4,word,танай,ваш,source-context,https://zugaa.buryat-lang.ru/topic/pronouns,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-people-l2-w5,word,манай багша,наш учитель,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-people-l3-w1,word,нэрэ,имя,source-pair-match,https://nom.buryat-lang.ru/consonant-N,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-people-l3-w2,word,Та хэн гэжэ нэрэтэйбта?,Как вас зовут?,source-context,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-people-l3-w3,word,Минии нэрэ Баир.,Моё имя Баир.,pattern,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"Составлено по модели. Целиком требует сверки. О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-people-l3-w4,word,Танилсаһандаа ехэ баяртайб.,Очень рад познакомиться!,source-pair-match,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,Пара в таблице разговорника.
+t-people-l4-w1,word,оюутан,студент,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 14."
+t-people-l4-w2,word,Би һуранаб.,Я учусь.,source-pair-match,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,Пара в таблице разговорника.
+t-people-l4-w3,word,Та юу хэдэгбта?,Чем вы занимаетесь?,source-pair-match,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,Пара в таблице разговорника.
+t-people-l4-w4,word,Би оюутанби.,Я студент.,source-context,https://zugaa.buryat-lang.ru/topic/aquaintance,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-actions-l1-w4,word,һүни,ночь,source-pair-match,https://ru.wiktionary.org/wiki/һүни,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-actions-l1-w5,word,хахад үдэр,полдень,source-pair-match,https://zugaa.buryat-lang.ru/topic/time,2026-12-16,Пара в таблице разговорника.
+t-actions-l2-w5,word,ном уншаха,читать книгу,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Составлено по модели. Целиком требует сверки. Burlang.Nom. Формы в таблице или примере.
+t-actions-l3-w1,word,Би бэшэнэб.,Я пишу.,source-context,https://nom.buryat-lang.ru/verbs-present-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-actions-l3-w2,word,Ши бэшэнэш.,Ты пишешь.,source-context,https://nom.buryat-lang.ru/verbs-present-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-actions-l3-w3,word,Бидэ бэшэнэбди.,Мы пишем.,source-context,https://nom.buryat-lang.ru/verbs-present-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-actions-l3-w4,word,Та бэшэнэт.,Вы пишете.,source-context,https://nom.buryat-lang.ru/verbs-present-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-actions-l4-w1,word,Би уншабаб.,Я прочитал.,source-context,https://nom.buryat-lang.ru/verbs-past-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-actions-l4-w2,word,Ши уншабаш.,Ты прочитал.,source-context,https://nom.buryat-lang.ru/verbs-past-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-actions-l4-w3,word,Тэрэ уншаба.,Он прочитал.,source-context,https://nom.buryat-lang.ru/verbs-past-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-actions-l4-w4,word,Бидэ уншабабди.,Мы прочитали.,source-context,https://nom.buryat-lang.ru/verbs-past-tense,2026-12-16,"Burlang.Nom. Формы в таблице или примере. Морфемы записаны слитно. См. также БГУ, 2016, с. 52."
+t-order-l1-w1,word,нэгэдэхи,первый,source-pair-match,https://ru.wiktionary.org/wiki/нэгэдэхи,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l1-w2,word,хоёрдохи,второй,source-pair-match,https://ru.wiktionary.org/wiki/хоёрдохи,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l1-w3,word,гурбадахи,третий,source-pair-match,https://ru.wiktionary.org/wiki/гурбадахи,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l1-w4,word,дүрбэдэхи,четвёртый,source-pair-match,https://nom.buryat-lang.ru/numeral,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-order-l1-w5,word,табадахи,пятый,source-pair-match,https://nom.buryat-lang.ru/numeral,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-order-l2-w1,word,зургаадахи,шестой,source-pair-match,https://ru.wiktionary.org/wiki/зургаадахи,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l2-w2,word,долоодохи,седьмой,source-pair-match,https://ru.wiktionary.org/wiki/долоодохи,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l2-w3,word,наймадахи,восьмой,source-pair-match,https://ru.wiktionary.org/wiki/наймадахи,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l2-w4,word,юһэдэхи,девятый,source-pair-match,https://ru.wiktionary.org/wiki/юһэдэхи,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l2-w5,word,арбадахи,десятый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 27."
+t-order-l3-w1,word,жаран,шестьдесят,source-pair-match,https://ru.wiktionary.org/wiki/жаран,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l3-w2,word,далан,семьдесят,source-pair-match,https://ru.wiktionary.org/wiki/далан,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l3-w3,word,наян,восемьдесят,source-pair-match,https://ru.wiktionary.org/wiki/наян,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-order-l4-w1,word,хоёр зуун,двести,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-order-l4-w2,word,табан зуун,пятьсот,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-order-l4-w3,word,түмэн,десять тысяч,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-order-l4-w4,word,бум,сто тысяч,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 24. Формы при счёте и в сочетаниях. В таблице переменное н в скобках."
+t-order-l4-w5,word,сая,миллион,source-pair-match,https://ru.wiktionary.org/wiki/сая,2026-12-16,"Русский Викисловарь, бурятский раздел через Kaikki/Wiktextract. Совпадает отдельное значение."
+t-shades-l1-w1,word,улаабтар,красноватый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l1-w2,word,шарабтар,желтоватый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l1-w3,word,хүхэбтэр,синеватый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l1-w4,word,ногообтор,зеленоватый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l2-w1,word,харабтар,черноватый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l2-w2,word,боробтор,сероватый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l2-w3,word,сагаабтар,беловатый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l2-w4,word,боробтор дэгэл,сероватая шуба,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 50. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l3-w1,word,уб улаан,ярко-красный,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l3-w2,word,шаб шара,ярко-жёлтый,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l3-w3,word,хүб хүхэ,ярко-синий,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l3-w4,word,ноб ногоон,ярко-зелёный,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l4-w1,word,саб сагаан,белоснежный,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l4-w2,word,хүб хүхэ самса,ярко-синяя рубашка,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l4-w3,word,уб улаан малгай,ярко-красная шапка,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-shades-l4-w4,word,саб сагаан дэгэл,белоснежная шуба,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 51. См. также С. Г. Ошоров, Практикум по родному языку, 2017, с. 91."
+t-many-l1-w1,word,оюутад,студенты,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l1-w2,word,һурагшад,ученики,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 37. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l1-w3,word,багшанар,учителя,source-pair-match,https://nom.buryat-lang.ru/plural,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-many-l1-w4,word,нүхэд,друзья,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l2-w1,word,басагад,девочки,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l2-w2,word,хүбүүд,мальчики,source-pair-match,https://nom.buryat-lang.ru/synharmonism,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-many-l2-w3,word,хүнүүд,люди,source-pair-match,https://nom.buryat-lang.ru/plural,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-many-l2-w4,word,хүршэнэр,соседи,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l3-w1,word,малгайнууд,шапки,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 37. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l3-w2,word,дэгэлнүүд,шубы,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 37. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l3-w3,word,баллуурнууд,ластики,source-context,,2026-12-16,"Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 37. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l3-w4,word,номууд,книги,source-pair-match,https://nom.buryat-lang.ru/plural,2026-12-16,Бурятская форма и русский эквивалент в примере.
+t-many-l4-w1,word,минии номууд,мои книги,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l4-w2,word,шинии нүхэд,твои друзья,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l4-w3,word,танай һурагшад,ваши ученики,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-many-l4-w4,word,манай багшанар,наши учителя,pattern,,2026-12-16,"Составлено по модели. Целиком требует сверки. Л. Б. Будажапова, Р. С. Дылыкова. Бурятский язык. Начальный курс. БГУ, 2016, с. 36. Таблица форм множественного числа. Перевод по значению основы."
+t-visit-l1-w1,word,хэн,кто,source-pair-match,https://zugaa.buryat-lang.ru/topic/questions,2026-12-16,Пара в таблице разговорника.
+t-visit-l1-w2,word,юун,что,source-pair-match,https://zugaa.buryat-lang.ru/topic/questions,2026-12-16,Пара в таблице разговорника.
+t-visit-l1-w4,word,хэзээ,когда,source-pair-match,https://zugaa.buryat-lang.ru/topic/questions,2026-12-16,Пара в таблице разговорника.
+t-visit-l1-w5,word,хэдыдэ,во сколько,source-context,https://zugaa.buryat-lang.ru/topic/questions,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-visit-l2-w1,word,бүлэг,группа,source-context,https://buryat-lang.ru/,2026-12-16,Burlang.Toli. Значение в статье или примере употребления.
+t-visit-l2-w2,word,Танай бүлэг томо гү?,Ваша группа большая?,source-pair-match,https://zugaa.buryat-lang.ru/topic/university,2026-12-16,Пара в таблице разговорника.
+t-visit-l2-w3,word,"Үгы, томо бэшэ.","Нет, небольшая.",source-pair-match,https://zugaa.buryat-lang.ru/topic/university,2026-12-16,Пара в таблице разговорника.
+t-visit-l2-w4,word,Бүлэг соо хэды хүн бэ?,Сколько человек в группе?,source-pair-match,https://zugaa.buryat-lang.ru/topic/university,2026-12-16,Пара в таблице разговорника.
+t-visit-l2-w5,word,Арбан табан хүн.,Пятнадцать человек.,source-context,https://zugaa.buryat-lang.ru/topic/university,2026-12-16,"О. Г. Макарова, Burlang.Zugaa. В русском тексте возможны сокращения и редактура."
+t-visit-l3-w1,word,Та спортдо дуратай гүт?,Вы любите спорт?,source-pair-match,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,Пара в таблице разговорника.
+t-visit-l3-w2,word,Тиимэ.,Да.,source-pair-match,https://zugaa.buryat-lang.ru/topic/family,2026-12-16,Пара в таблице разговорника.
+t-visit-l3-w3,word,Та волейбол наададаг гүт?,Вы играете в волейбол?,source-pair-match,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,Пара в таблице разговорника.
+t-visit-l3-w4,word,Би волейбол наадаха дуратайб.,Я люблю играть в волейбол.,source-pair-match,https://zugaa.buryat-lang.ru/topic/human,2026-12-16,Пара в таблице разговорника.
+t-visit-l4-w7,word,Уулзатараа!,До встречи!,source-pair-match,https://zugaa.buryat-lang.ru/topic/parting,2026-12-16,Пара в таблице разговорника.
+s-l1-e5-1,sentence,Хара нохой.,Чёрная собака.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Сопоставлено с авторским примером курса. Нужна проверка сочетания.
 s-l1-e5-2,sentence,Һонин ном.,Интересная книга.,not-reviewed,,,
-s-l1-e5-3,sentence,Хүйтэн намар.,Холодная осень.,not-reviewed,,,
+s-l1-e5-3,sentence,Хүйтэн намар.,Холодная осень.,pattern,https://nom.buryat-lang.ru/sentences,2026-12-16,Сопоставлено с авторским примером курса. Нужна проверка сочетания.
 s-l1-e5-4,sentence,Манай нютаг.,Наш родной край.,not-reviewed,,,
 s-l1-e5-5,sentence,Ноябрь-намарай һүүлшын һара.,Ноябрь — последний месяц осени.,not-reviewed,,,
 s-l1-e5-6,sentence,Нимгэн мүльһэн.,Тонкий лёд.,not-reviewed,,,
@@ -655,7 +822,7 @@ s-l2-t1-9,sentence,Хүн зоной ажал хүдэлмэри түлэг ду
 s-l2-t1-10,sentence,"Поли дээгүур трактор, комбайнууд баян ургаса хуряана.",По полю тракторы и комбайны убирают богатый урожай.,not-reviewed,,,
 s-l3-e1-1,sentence,Γхэрэй һүн. һан һууха.,,not-reviewed,,,
 s-l3-e1-2,sentence,Бэрхэ хүн.,Умелый человек.,not-reviewed,,,
-s-l3-e1-3,sentence,Хун шубуун.,Лебедь.,not-reviewed,,,
+s-l3-e1-3,sentence,Хун шубуун.,Лебедь.,source-pair-match,https://nom.buryat-lang.ru/short-vowels,2026-12-16,Бурятская форма и русский эквивалент в примере.
 s-l3-e1-4,sentence,Шэнэ гэр.,Новый дом.,not-reviewed,,,
 s-l3-e1-5,sentence,Гар барилсаха.,Пожать друг другу руки.,not-reviewed,,,
 s-l3-e1-6,sentence,Һайн үдэр.,Добрый день.,not-reviewed,,,

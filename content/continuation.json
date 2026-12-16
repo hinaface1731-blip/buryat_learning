@@ -1,0 +1,989 @@
+{
+  "units": [
+    {
+      "id": "t-chisla",
+      "title": "Числа",
+      "description": "От одного до тысячи. Счёт и цены.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-chisla-l1",
+          "title": "Сосчитай до пяти",
+          "skill": "считать до пяти",
+          "wordIds": [
+            "t-chisla-l1-w1",
+            "khoyor",
+            "t-chisla-l1-w3",
+            "t-chisla-l1-w4",
+            "taba",
+            "t-chisla-l1-w6"
+          ],
+          "challenge": "Сколько книг на полке? «Пять книг»."
+        },
+        {
+          "id": "t-chisla-l2",
+          "title": "Сосчитай до десяти",
+          "skill": "считать от шести до десяти",
+          "wordIds": [
+            "t-chisla-l2-w1",
+            "t-chisla-l2-w2",
+            "t-chisla-l2-w3",
+            "yuhe",
+            "t-chisla-l2-w5",
+            "t-chisla-l2-w6"
+          ],
+          "challenge": "Сколько книг в коробке? «Десять книг»."
+        },
+        {
+          "id": "t-chisla-l3",
+          "title": "Назови номер автобуса",
+          "skill": "составлять двузначные числа",
+          "wordIds": [
+            "t-chisla-l3-w1",
+            "t-chisla-l3-w2",
+            "t-chisla-l3-w3",
+            "t-chisla-l3-w4"
+          ],
+          "challenge": "Вам нужен автобус № 23. Назовите число."
+        },
+        {
+          "id": "t-chisla-l4",
+          "title": "Прочитай ценник",
+          "skill": "называть десятки и сотни",
+          "wordIds": [
+            "t-chisla-l4-w1",
+            "t-chisla-l4-w2",
+            "t-chisla-l4-w3",
+            "t-chisla-l4-w4",
+            "t-chisla-l4-w5",
+            "t-chisla-l4-w6"
+          ],
+          "challenge": "На ценнике 100 ₽. Назовите сумму."
+        }
+      ],
+      "badge": "badge-numbers"
+    },
+    {
+      "id": "t-tsveta",
+      "title": "Цвет и размер",
+      "description": "Цвета и признаки предметов. Первые сочетания с прилагательными.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-tsveta-l1",
+          "title": "Узнай цвет",
+          "skill": "называть основные цвета",
+          "wordIds": [
+            "ulaan",
+            "shara",
+            "khuekhe",
+            "nogoon"
+          ],
+          "challenge": "Назовите цвет летней травы."
+        },
+        {
+          "id": "t-tsveta-l2",
+          "title": "Различи оттенки",
+          "skill": "различать светлые и тёмные цвета",
+          "wordIds": [
+            "khara",
+            "sagaan",
+            "boro",
+            "yagaan",
+            "t-tsveta-l2-w5"
+          ],
+          "challenge": "Назовите коричневый цвет."
+        },
+        {
+          "id": "t-tsveta-l3",
+          "title": "Сравни размер",
+          "skill": "описывать размер и длину",
+          "wordIds": [
+            "uta",
+            "bogoni",
+            "tomo",
+            "baga",
+            "t-tsveta-l3-w5"
+          ],
+          "challenge": "Как сказать «большой дом»?"
+        },
+        {
+          "id": "t-tsveta-l4",
+          "title": "Опиши животное",
+          "skill": "ставить цвет перед названием животного",
+          "wordIds": [
+            "t-tsveta-l4-w1",
+            "t-tsveta-l4-w2",
+            "t-tsveta-l4-w3",
+            "t-tsveta-l4-w4"
+          ],
+          "challenge": "Вы ищете белую кошку."
+        }
+      ],
+      "badge": "mascot-star"
+    },
+    {
+      "id": "t-odezhda",
+      "title": "Одежда и покупки",
+      "description": "Подберите одежду и назовите цену покупки.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-odezhda-l1",
+          "title": "Собери одежду",
+          "skill": "называть предметы одежды",
+          "wordIds": [
+            "t-odezhda-l1-w1",
+            "samsa",
+            "uemden",
+            "gutal",
+            "malgay"
+          ],
+          "challenge": "На улице мороз. Найдите шапку."
+        },
+        {
+          "id": "t-odezhda-l2",
+          "title": "Оденься теплее",
+          "skill": "говорить о зимней одежде",
+          "wordIds": [
+            "degel",
+            "beeley-2",
+            "uemdekhe",
+            "taylakha",
+            "t-odezhda-l2-w5"
+          ],
+          "challenge": "На улице похолодало. Что сделать с шапкой?"
+        },
+        {
+          "id": "t-odezhda-l3",
+          "title": "Выбери рубашку",
+          "skill": "описывать одежду по цвету и состоянию",
+          "wordIds": [
+            "shene",
+            "khuushan",
+            "khuekhe-samsa",
+            "t-odezhda-l3-w4",
+            "t-odezhda-l3-w5"
+          ],
+          "challenge": "Что на витрине? «Красная шапка»."
+        },
+        {
+          "id": "t-odezhda-l4",
+          "title": "Оплати покупку",
+          "skill": "называть цену в рублях",
+          "wordIds": [
+            "delgueuer",
+            "muengen",
+            "tuelekhe",
+            "t-odezhda-l4-w4",
+            "t-odezhda-l4-w5"
+          ],
+          "challenge": "Покупка стоит 50 ₽. Назовите сумму."
+        }
+      ],
+      "badge": "mascot-scarf"
+    },
+    {
+      "id": "t-chasti-tela",
+      "title": "Тело и самочувствие",
+      "description": "Части тела, здоровье и разговор с врачом.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-chasti-tela-l1",
+          "title": "Назови части лица",
+          "skill": "называть части лица",
+          "wordIds": [
+            "tolgoy",
+            "nyuden",
+            "shekhen",
+            "khamar",
+            "aman"
+          ],
+          "challenge": "Как назвать рот?"
+        },
+        {
+          "id": "t-chasti-tela-l2",
+          "title": "Назови части тела",
+          "skill": "называть части тела",
+          "wordIds": [
+            "t-chasti-tela-l2-w1",
+            "gar",
+            "khul",
+            "t-chasti-tela-l2-w4",
+            "t-chasti-tela-l2-w5"
+          ],
+          "challenge": "Сколько пальцев на руке? «Пять пальцев»."
+        },
+        {
+          "id": "t-chasti-tela-l3",
+          "title": "Спроси о здоровье",
+          "skill": "спрашивать о самочувствии",
+          "wordIds": [
+            "hayn",
+            "t-chasti-tela-l3-w2",
+            "t-chasti-tela-l3-w3"
+          ],
+          "dialogueId": "d-t-chasti-tela-l3"
+        },
+        {
+          "id": "t-chasti-tela-l4",
+          "title": "Объясни, что болит",
+          "skill": "говорить о боли",
+          "wordIds": [
+            "t-chasti-tela-l4-w1",
+            "t-chasti-tela-l4-w2",
+            "t-chasti-tela-l4-w3",
+            "t-chasti-tela-l4-w4"
+          ],
+          "dialogueId": "d-t-chasti-tela-l4"
+        }
+      ],
+      "badge": "badge-speech"
+    },
+    {
+      "id": "t-calendar",
+      "title": "Календарь и часы",
+      "description": "Дни недели, даты и время встречи.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-calendar-l1",
+          "title": "Спланируй неделю",
+          "skill": "называть дни с воскресенья по среду",
+          "wordIds": [
+            "t-calendar-l1-w1",
+            "t-calendar-l1-w2",
+            "t-calendar-l1-w3",
+            "t-calendar-l1-w4"
+          ],
+          "challenge": "Занятие в среду. Назовите день недели."
+        },
+        {
+          "id": "t-calendar-l2",
+          "title": "Назови день недели",
+          "skill": "спрашивать, какой сегодня день",
+          "wordIds": [
+            "t-calendar-l2-w1",
+            "t-calendar-l2-w2",
+            "t-calendar-l2-w3",
+            "t-calendar-l2-w4",
+            "t-calendar-l2-w5"
+          ],
+          "dialogueId": "d-t-calendar-l2"
+        },
+        {
+          "id": "t-calendar-l3",
+          "title": "Различи даты",
+          "skill": "различать вчера, сегодня и завтра",
+          "wordIds": [
+            "t-calendar-l3-w1",
+            "t-calendar-l3-w2",
+            "t-calendar-l3-w3",
+            "t-calendar-l3-w4",
+            "t-calendar-l3-w5"
+          ],
+          "challenge": "Как часто вы занимаетесь? Каждый день."
+        },
+        {
+          "id": "t-calendar-l4",
+          "title": "Спроси время",
+          "skill": "узнавать время и отвечать",
+          "wordIds": [
+            "sag",
+            "t-calendar-l4-w2",
+            "t-calendar-l4-w3",
+            "t-calendar-l4-w4",
+            "t-calendar-l4-w5"
+          ],
+          "dialogueId": "d-t-calendar-l4"
+        }
+      ],
+      "badge": "badge-numbers"
+    },
+    {
+      "id": "t-weather",
+      "title": "Погода и сезоны",
+      "description": "Сезоны, прогноз и планы на день.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-weather-l1",
+          "title": "Назови время года",
+          "skill": "называть времена года",
+          "wordIds": [
+            "khabar",
+            "zun",
+            "namar",
+            "uebel"
+          ],
+          "challenge": "Какой сезон наступает после осени?"
+        },
+        {
+          "id": "t-weather-l2",
+          "title": "Опиши небо",
+          "skill": "говорить об осадках и облаках",
+          "wordIds": [
+            "halkhin",
+            "sahan",
+            "manan",
+            "ueuelen",
+            "t-weather-l2-w5"
+          ],
+          "challenge": "На улице дождь. Назовите осадки."
+        },
+        {
+          "id": "t-weather-l3",
+          "title": "Сравни погоду",
+          "skill": "различать жару и холод",
+          "wordIds": [
+            "khaluun",
+            "dulaan",
+            "khueyten",
+            "t-weather-l3-w4",
+            "t-weather-l3-w5"
+          ],
+          "challenge": "Как сказать «холодная осень»?"
+        },
+        {
+          "id": "t-weather-l4",
+          "title": "Обсуди прогноз",
+          "skill": "узнавать погоду на сегодня",
+          "wordIds": [
+            "t-weather-l4-w1",
+            "t-weather-l4-w2",
+            "muenoeoeder-dulaan",
+            "t-weather-l4-w4",
+            "t-weather-l4-w5"
+          ],
+          "dialogueId": "d-t-weather-l4"
+        }
+      ],
+      "badge": "badge-flame"
+    },
+    {
+      "id": "t-town",
+      "title": "В городе",
+      "description": "Улицы, ориентиры и направление движения.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-town-l1",
+          "title": "Узнай место",
+          "skill": "называть городские ориентиры",
+          "wordIds": [
+            "khoto",
+            "toskhon",
+            "t-town-l1-w3",
+            "talmay",
+            "zam"
+          ],
+          "challenge": "Назовите путь, по которому мы идём."
+        },
+        {
+          "id": "t-town-l2",
+          "title": "Покажи направление",
+          "skill": "различать левую и правую стороны",
+          "wordIds": [
+            "ende",
+            "tende",
+            "zueuen",
+            "t-town-l2-w4",
+            "t-town-l2-w5"
+          ],
+          "challenge": "Покажите правую руку."
+        },
+        {
+          "id": "t-town-l3",
+          "title": "Скажи, где предмет",
+          "skill": "описывать положение предметов",
+          "wordIds": [
+            "t-town-l3-w1",
+            "t-town-l3-w2",
+            "t-town-l3-w3",
+            "t-town-l3-w4"
+          ],
+          "challenge": "Карандаш на книге. Где он?"
+        },
+        {
+          "id": "t-town-l4",
+          "title": "Договорись о встрече",
+          "skill": "называть место и время встречи",
+          "wordIds": [
+            "t-town-l4-w1",
+            "t-town-l4-w2",
+            "t-town-l4-w3",
+            "t-town-l4-w4"
+          ],
+          "challenge": "Место встречи — около школы."
+        }
+      ],
+      "badge": "badge-journey"
+    },
+    {
+      "id": "t-people",
+      "title": "Люди и учёба",
+      "description": "От личных местоимений к разговору о себе.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-people-l1",
+          "title": "Назови участников",
+          "skill": "различать личные местоимения",
+          "wordIds": [
+            "t-people-l1-w1",
+            "t-people-l1-w2",
+            "t-people-l1-w3",
+            "t-people-l1-w4",
+            "t-people-l1-w5"
+          ],
+          "challenge": "Говорите от лица всей группы. Как сказать «мы»?"
+        },
+        {
+          "id": "t-people-l2",
+          "title": "Скажи, чья вещь",
+          "skill": "указывать, кому принадлежит вещь",
+          "wordIds": [
+            "minii",
+            "t-people-l2-w2",
+            "manay",
+            "t-people-l2-w4",
+            "t-people-l2-w5"
+          ],
+          "challenge": "Представьте вашего общего учителя."
+        },
+        {
+          "id": "t-people-l3",
+          "title": "Представься вежливо",
+          "skill": "представляться при знакомстве",
+          "wordIds": [
+            "t-people-l3-w1",
+            "t-people-l3-w2",
+            "t-people-l3-w3",
+            "t-people-l3-w4"
+          ],
+          "dialogueId": "d-t-people-l3"
+        },
+        {
+          "id": "t-people-l4",
+          "title": "Расскажи об учёбе",
+          "skill": "спрашивать об учёбе и отвечать",
+          "wordIds": [
+            "t-people-l4-w1",
+            "t-people-l4-w2",
+            "t-people-l4-w3",
+            "t-people-l4-w4"
+          ],
+          "dialogueId": "d-t-people-l4"
+        }
+      ],
+      "badge": "badge-family"
+    },
+    {
+      "id": "t-actions",
+      "title": "Мой день",
+      "description": "От частей дня к действиям в настоящем и прошедшем времени.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-actions-l1",
+          "title": "Опиши распорядок",
+          "skill": "называть части дня",
+          "wordIds": [
+            "uegloeoe",
+            "uder",
+            "uedeshe",
+            "t-actions-l1-w4",
+            "t-actions-l1-w5"
+          ],
+          "challenge": "Назовите середину дня."
+        },
+        {
+          "id": "t-actions-l2",
+          "title": "Назови действие",
+          "skill": "говорить о повседневных делах",
+          "wordIds": [
+            "herikhe",
+            "amarkha",
+            "untakha",
+            "naadakha",
+            "t-actions-l2-w5"
+          ],
+          "challenge": "Перед сном вы хотите почитать книгу."
+        },
+        {
+          "id": "t-actions-l3",
+          "title": "Кто пишет?",
+          "skill": "различать формы глагола «писать»",
+          "wordIds": [
+            "t-actions-l3-w1",
+            "t-actions-l3-w2",
+            "t-actions-l3-w3",
+            "t-actions-l3-w4"
+          ],
+          "challenge": "Обратитесь к группе. «Вы пишете»."
+        },
+        {
+          "id": "t-actions-l4",
+          "title": "Что было вчера?",
+          "skill": "говорить о чтении в прошедшем времени",
+          "wordIds": [
+            "t-actions-l4-w1",
+            "t-actions-l4-w2",
+            "t-actions-l4-w3",
+            "t-actions-l4-w4"
+          ],
+          "challenge": "Книгу прочитала вся группа. «Мы прочитали»."
+        }
+      ],
+      "badge": "mascot-book"
+    },
+    {
+      "id": "t-order",
+      "title": "Номера и количество",
+      "description": "Порядок, десятки и большие числа.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-order-l1",
+          "title": "Назови этаж",
+          "skill": "называть порядковый номер",
+          "wordIds": [
+            "t-order-l1-w1",
+            "t-order-l1-w2",
+            "t-order-l1-w3",
+            "t-order-l1-w4",
+            "t-order-l1-w5"
+          ],
+          "challenge": "На лифте кнопка 5. Какой это этаж?"
+        },
+        {
+          "id": "t-order-l2",
+          "title": "Найди своё место",
+          "skill": "различать порядковые числа до десяти",
+          "wordIds": [
+            "t-order-l2-w1",
+            "t-order-l2-w2",
+            "t-order-l2-w3",
+            "t-order-l2-w4",
+            "t-order-l2-w5"
+          ],
+          "challenge": "В зале десять рядов. Какой ряд последний?"
+        },
+        {
+          "id": "t-order-l3",
+          "title": "Досчитай до ста",
+          "skill": "называть десятки после пятидесяти",
+          "wordIds": [
+            "t-order-l3-w1",
+            "t-order-l3-w2",
+            "t-order-l3-w3",
+            "yeren",
+            "t-chisla-l4-w4"
+          ],
+          "challenge": "В кассу сдали 100 билетов. Сколько?"
+        },
+        {
+          "id": "t-order-l4",
+          "title": "Прочитай большие числа",
+          "skill": "различать сотни, тысячи и миллионы",
+          "wordIds": [
+            "t-order-l4-w1",
+            "t-order-l4-w2",
+            "t-order-l4-w3",
+            "t-order-l4-w4",
+            "t-order-l4-w5"
+          ],
+          "challenge": "На счётчике 1 000 000. Назовите число."
+        }
+      ],
+      "badge": "badge-numbers"
+    },
+    {
+      "id": "t-shades",
+      "title": "Оттенки и краски",
+      "description": "От лёгкого оттенка к насыщенному цвету.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-shades-l1",
+          "title": "Подбери оттенок",
+          "skill": "различать оттенки по окончанию",
+          "wordIds": [
+            "t-shades-l1-w1",
+            "t-shades-l1-w2",
+            "t-shades-l1-w3",
+            "t-shades-l1-w4"
+          ],
+          "challenge": "У листа лёгкий зелёный оттенок. Какой он?"
+        },
+        {
+          "id": "t-shades-l2",
+          "title": "Сравни тона",
+          "skill": "различать серые, белые и чёрные тона",
+          "wordIds": [
+            "t-shades-l2-w1",
+            "t-shades-l2-w2",
+            "t-shades-l2-w3",
+            "t-shades-l2-w4"
+          ],
+          "challenge": "Ищете шубу с серым оттенком."
+        },
+        {
+          "id": "t-shades-l3",
+          "title": "Сделай цвет ярче",
+          "skill": "усиливать название цвета",
+          "wordIds": [
+            "t-shades-l3-w1",
+            "t-shades-l3-w2",
+            "t-shades-l3-w3",
+            "t-shades-l3-w4"
+          ],
+          "challenge": "Летний луг ярко-зелёный. Назовите цвет."
+        },
+        {
+          "id": "t-shades-l4",
+          "title": "Выбери наряд",
+          "skill": "сочетать цвет и предмет одежды",
+          "wordIds": [
+            "t-shades-l4-w1",
+            "t-shades-l4-w2",
+            "t-shades-l4-w3",
+            "t-shades-l4-w4"
+          ],
+          "challenge": "Вам нужна белоснежная шуба."
+        }
+      ],
+      "badge": "mascot-star"
+    },
+    {
+      "id": "t-many",
+      "title": "Один и много",
+      "description": "Говорим о людях и предметах во множественном числе.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-many-l1",
+          "title": "Назови однокурсников",
+          "skill": "называть людей в группе",
+          "wordIds": [
+            "t-many-l1-w1",
+            "t-many-l1-w2",
+            "t-many-l1-w3",
+            "t-many-l1-w4"
+          ],
+          "challenge": "Как представить своих друзей одним словом?"
+        },
+        {
+          "id": "t-many-l2",
+          "title": "Расскажи о соседях",
+          "skill": "употреблять разные формы множественного числа",
+          "wordIds": [
+            "t-many-l2-w1",
+            "t-many-l2-w2",
+            "t-many-l2-w3",
+            "t-many-l2-w4"
+          ],
+          "challenge": "Рядом живут соседи. Как их назвать?"
+        },
+        {
+          "id": "t-many-l3",
+          "title": "Собери вещи",
+          "skill": "называть несколько вещей",
+          "wordIds": [
+            "t-many-l3-w1",
+            "t-many-l3-w2",
+            "t-many-l3-w3",
+            "t-many-l3-w4"
+          ],
+          "challenge": "Как назвать несколько книг?"
+        },
+        {
+          "id": "t-many-l4",
+          "title": "Расскажи о классе",
+          "skill": "сочетать притяжательное местоимение и существительное",
+          "wordIds": [
+            "t-many-l4-w1",
+            "t-many-l4-w2",
+            "t-many-l4-w3",
+            "t-many-l4-w4"
+          ],
+          "challenge": "Вы представляете учителей своей группы."
+        }
+      ],
+      "badge": "badge-family"
+    },
+    {
+      "id": "t-visit",
+      "title": "Встреча в Улан-Удэ",
+      "description": "Соедините вопросы, время, место и ответы в коротких разговорах.",
+      "locked": false,
+      "lessons": [
+        {
+          "id": "t-visit-l1",
+          "title": "Задай вопрос",
+          "skill": "выбирать вопросительное слово",
+          "wordIds": [
+            "t-visit-l1-w1",
+            "t-visit-l1-w2",
+            "khaana",
+            "t-visit-l1-w4",
+            "t-visit-l1-w5"
+          ],
+          "challenge": "Уточните время встречи. «Во сколько?»"
+        },
+        {
+          "id": "t-visit-l2",
+          "title": "Спроси о группе",
+          "skill": "узнавать размер группы",
+          "wordIds": [
+            "t-visit-l2-w1",
+            "t-visit-l2-w2",
+            "t-visit-l2-w3",
+            "t-visit-l2-w4",
+            "t-visit-l2-w5"
+          ],
+          "dialogueId": "d-t-visit-l2"
+        },
+        {
+          "id": "t-visit-l3",
+          "title": "Предложи занятие",
+          "skill": "обсуждать интересы",
+          "wordIds": [
+            "t-visit-l3-w1",
+            "t-visit-l3-w2",
+            "t-visit-l3-w3",
+            "t-visit-l3-w4"
+          ],
+          "dialogueId": "d-t-visit-l3"
+        },
+        {
+          "id": "t-visit-l4",
+          "title": "Назначь встречу",
+          "skill": "договариваться о новой встрече",
+          "wordIds": [
+            "t-visit-l1-w4",
+            "t-calendar-l3-w3",
+            "t-visit-l1-w5",
+            "t-calendar-l4-w2",
+            "khaana",
+            "t-town-l4-w4",
+            "t-visit-l4-w7"
+          ],
+          "dialogueId": "d-t-visit-l4"
+        }
+      ],
+      "badge": "mascot-graduate"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-t-chasti-tela-l3",
+      "title": "Спроси о здоровье",
+      "scene": "Сэсэг интересуется вашим здоровьем.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-chasti-tela-l3-w3"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-chasti-tela-l3-w2"
+        }
+      ]
+    },
+    {
+      "id": "d-t-chasti-tela-l4",
+      "title": "Объясни, что болит",
+      "scene": "На приёме у врача.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-chasti-tela-l4-w2"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-chasti-tela-l4-w3"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-chasti-tela-l4-w4"
+        }
+      ]
+    },
+    {
+      "id": "d-t-calendar-l2",
+      "title": "Назови день недели",
+      "scene": "Вы с Сэсэг сверяете расписание.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-calendar-l2-w4"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-calendar-l2-w5"
+        }
+      ]
+    },
+    {
+      "id": "d-t-calendar-l4",
+      "title": "Спроси время",
+      "scene": "На часах ровно десять.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-calendar-l4-w4"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-calendar-l4-w5"
+        }
+      ]
+    },
+    {
+      "id": "d-t-weather-l4",
+      "title": "Обсуди прогноз",
+      "scene": "Вы решаете, идти ли гулять.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-weather-l4-w4"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-weather-l4-w5"
+        },
+        {
+          "role": "learner",
+          "wordId": "muenoeoeder-dulaan"
+        }
+      ]
+    },
+    {
+      "id": "d-t-people-l3",
+      "title": "Представься вежливо",
+      "scene": "Вы знакомитесь с новым соседом.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-people-l3-w2"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-people-l3-w3"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-people-l3-w4"
+        }
+      ]
+    },
+    {
+      "id": "d-t-people-l4",
+      "title": "Расскажи об учёбе",
+      "scene": "На знакомстве вас спрашивают о занятиях.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-people-l4-w3"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-people-l4-w2"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-people-l4-w4"
+        }
+      ]
+    },
+    {
+      "id": "d-t-visit-l2",
+      "title": "Спроси о группе",
+      "scene": "Вы знакомите Сэсэг со своей группой.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-visit-l2-w2"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-visit-l2-w3"
+        },
+        {
+          "role": "partner",
+          "wordId": "t-visit-l2-w4"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-visit-l2-w5"
+        }
+      ]
+    },
+    {
+      "id": "d-t-visit-l3",
+      "title": "Предложи занятие",
+      "scene": "После занятий разговор зашёл о спорте.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-visit-l3-w1"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-visit-l3-w2"
+        },
+        {
+          "role": "partner",
+          "wordId": "t-visit-l3-w3"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-visit-l3-w4"
+        }
+      ]
+    },
+    {
+      "id": "d-t-visit-l4",
+      "title": "Назначь встречу",
+      "scene": "Сэсэг уточняет планы на завтра.",
+      "lines": [
+        {
+          "role": "partner",
+          "wordId": "t-visit-l1-w4",
+          "punctuation": "?"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-calendar-l3-w3",
+          "punctuation": "."
+        },
+        {
+          "role": "partner",
+          "wordId": "t-visit-l1-w5",
+          "punctuation": "?"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-calendar-l4-w2",
+          "punctuation": "."
+        },
+        {
+          "role": "partner",
+          "wordId": "khaana",
+          "punctuation": "?"
+        },
+        {
+          "role": "learner",
+          "wordId": "t-town-l4-w4",
+          "punctuation": "."
+        },
+        {
+          "role": "learner",
+          "wordId": "t-visit-l4-w7"
+        }
+      ]
+    }
+  ]
+}

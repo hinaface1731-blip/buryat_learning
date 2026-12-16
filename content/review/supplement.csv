@@ -1,0 +1,148 @@
+﻿id,kind,bxr,ru,reference,status
+mp-khaluun-khalyuun,contrast,халуун / халюун,soft,https://nom.buryat-lang.ru/vowels-in-notes,components-found
+mp-kharuu-kharyuu,contrast,харуу / харюу,soft,https://nom.buryat-lang.ru/vowels-in-notes,components-found
+mp-rroo-oryoo,contrast,рроо / орёо,other,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-kholoo-kholyoo,contrast,холоо / холёо,soft,https://nom.buryat-lang.ru/vowels-in-notes,components-found
+mp-khalaa-khalyaa,contrast,халаа / халяа,soft,https://nom.buryat-lang.ru/vowels-in-notes,components-found
+mp-baraa-baryaa,contrast,бараа / баряа,soft,https://nom.buryat-lang.ru/vowels-in-notes,components-found
+mp-huen-han,contrast,һүн / һан,quality,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-khuen-khun,contrast,хүн / хун,quality,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-ger-gar,contrast,гэр / гар,quality,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-ueder-udar,contrast,үдэр / удар,other,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-huukha-haakha,contrast,һууха / һааха,other,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-buekhe-bakha,contrast,бүхэ / баха,other,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-zon-zun,contrast,зон / зун,quality,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-dakha-daakha,contrast,даха / дааха,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-taba-taaba,contrast,таба / тааба,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-shakha-shaakha,contrast,шаха / шааха,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-khataba-khataaba,contrast,хатаба / хатааба,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-zan-zaan,contrast,зан / заан,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-bara-baraa,contrast,бара / бараа,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-dara-daaraa,contrast,дара / даараа,other,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-doro-doroo,contrast,доро / дороо,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-ono-onoo,contrast,оно / оноо,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-bozho-boozho,contrast,божо / боожо,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-bodol-boodo-l,contrast,бодол / боодо л,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-bolgokho-boolgokho,contrast,болгохо / боолгохо,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-zuraba-zuuraba,contrast,зураба / зуураба,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-buda-buuda,contrast,буда / бууда,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-ug-uug,contrast,уг / ууг,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-urag-uurag,contrast,ураг / уураг,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-tukha-tuukha,contrast,туха / тууха,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-beeley-beley,contrast,бээлэй / бэлэй,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-tekhe-teekhe,contrast,тэхэ / тээхэ,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-beshe-beshee,contrast,бэшэ / бэшээ,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-eshe-eshee-n,contrast,эшэ / эшээ (н),other,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-zuebshe-zueuebshe,contrast,зүбшэ / зүүбшэ,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-khuerge-khueuerge,contrast,хүргэ / хүүргэ,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-uerge-ueuerge,contrast,үргэ / үүргэ,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-duere-dueuere,contrast,дүрэ / дүүрэ,length,https://nom.buryat-lang.ru/long-vowels,on-hold
+mp-duerekhe-dueuerekhe,contrast,дүрэхэ / дүүрэхэ,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-khada-khuda,contrast,хада / худа,quality,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-khara-khura,contrast,хара / хура,quality,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-ula-uula,contrast,ула / уула,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-ula-ulaa,contrast,ула / улаа,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-dara-daara,contrast,дара / даара,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-boro-boroo,contrast,боро / бороо,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-shueder-shueueder,contrast,шүдэр / шүүдэр,length,https://nom.buryat-lang.ru/long-vowels,components-found
+mp-uelen-ueuelen,contrast,үлэн / үүлэн,length,https://nom.buryat-lang.ru/long-vowels,components-found
+note-alphabet,note,,Бурятский алфавит,https://nom.buryat-lang.ru/abc,topic-only
+note-special-sounds,note,,"Особые звуки: һ, ү, өө",https://nom.buryat-lang.ru/sounds,topic-only
+note-n,note,,Два звука н,https://nom.buryat-lang.ru/consonant-N,topic-only
+note-iotated,note,,Йотированные гласные,https://nom.buryat-lang.ru/vowels-in-notes,topic-only
+note-short-long,note,,Краткие и долгие гласные,https://nom.buryat-lang.ru/long-vowels,topic-only
+note-diphthongs,note,,Дифтонги,https://nom.buryat-lang.ru/diphthongs,topic-only
+note-vowel-harmony,note,,Ряды гласных и сингармонизм,https://nom.buryat-lang.ru/synharmonism,topic-only
+vowel-rows,table,,Гармония гласных,https://nom.buryat-lang.ru/synharmonism,topic-only
+znakomstvo-1-0,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
+znakomstvo-1-1,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
+znakomstvo-1-2,conversation,Мэндэ!,Привет!,mende,see-card
+znakomstvo-1-3,conversation,Баяртай!,До свидания!,bayartay,see-card
+znakomstvo-2-0,conversation,Хэн гэжэ нэрэтэйш?,Как тебя зовут?,khen-gezhe-nereteysh,see-card
+znakomstvo-2-1,conversation,Би Баир гэжэ нэрэтэйб.,Меня зовут Баир.,bi-bair-gezhe-nereteyb,see-card
+znakomstvo-2-2,conversation,Шинии нэрэшни хэн бэ?,Как твоё имя?,shinii-nereshni-khen-be,see-card
+znakomstvo-2-3,conversation,Би Улаан-Үдэһөө ерээб.,Я из Улан-Удэ.,bi-ulaan-uedehoeoe-yereeb,see-card
+znakomstvo-3-0,conversation,Ши хаанахимши?,Откуда ты?,shi-khaanakhimshi,see-card
+znakomstvo-3-1,conversation,Би Улаан-Үдэһөө ерээб.,Я из Улан-Удэ.,bi-ulaan-uedehoeoe-yereeb,see-card
+znakomstvo-3-2,conversation,Би Улаан-Үдэдэ ажаһуудагби.,Я живу в Улан-Удэ.,bi-ulaan-uedede-azhahuudagbi,see-card
+znakomstvo-3-3,conversation,Би баһа.,Я тоже.,bi-baha,see-card
+znakomstvo-4-0,conversation,Уулзатараа баяртай!,До встречи!,uulzataraa-bayartay,see-card
+znakomstvo-4-1,conversation,Баяртай!,До свидания!,bayartay,see-card
+znakomstvo-4-2,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
+znakomstvo-4-3,conversation,Юу һонин бэ?,Какие новости?,yuu-honin-be,see-card
+rynok-1-0,conversation,Сайн байна! Юу абахабта?,Здравствуйте! Что будете брать?,,needs-review
+rynok-1-1,conversation,Би хартаабха абахаб.,Я возьму картофель.,,needs-review
+rynok-1-2,conversation,Би хартаабха худалдажа абааб.,Я купил картофель.,bi-khartaabkha-khudaldazha-abaab,see-card
+rynok-1-3,conversation,Ехэ амтатай.,Очень вкусно.,yekhe-amtatay,see-card
+rynok-2-0,conversation,Ондоо юумэн хэрэгтэй гү?,Ещё что-нибудь нужно?,,needs-review
+rynok-2-1,conversation,"Үгы, баярлаа. Хэды сэнтэйб?","Нет, спасибо. Сколько стоит?",,needs-review
+rynok-2-2,conversation,"Тиимэ, баярлаа.","Да, спасибо.",tiime-bayarlaab,see-card
+rynok-2-3,conversation,Энэ хэн бэ?,Кто это?,ene-khen-be,see-card
+rynok-3-0,conversation,Зуун табин түхэриг.,Сто пятьдесят рублей.,,needs-review
+rynok-3-1,conversation,Баярлаа! Баяртай!,Спасибо! До свидания!,,needs-review
+rynok-3-2,conversation,Ехэ үнэтэй!,Очень дорого!,,needs-review
+rynok-3-3,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
+kafe-1-0,conversation,Юу уухабта?,Что будете пить?,,needs-review
+kafe-1-1,conversation,Намда нэгэ сай үгыт даа.,"Дайте мне чаю, пожалуйста.",namda-nege-say-uegyt-daa,see-card
+kafe-1-2,conversation,Сай.,Чай.,say,see-card
+kafe-1-3,conversation,Хэды сэнтэйб?,Сколько это стоит?,khedy-senteyb,see-card
+kafe-2-0,conversation,Юу эдихэбта?,Что будете есть?,,needs-review
+kafe-2-1,conversation,Намда шүлэн үгыт даа.,"Дайте мне суп, пожалуйста.",,needs-review
+kafe-2-2,conversation,Шүлэн амтатай гү?,Суп вкусный?,shuelen-amtatay-gue,see-card
+kafe-2-3,conversation,Би нохойтойб.,У меня есть собака.,,needs-review
+kafe-3-0,conversation,Шүлэн амтатай гү?,Суп вкусный?,shuelen-amtatay-gue,see-card
+kafe-3-1,conversation,Шүлэниинь ехэ амтатай.,Суп очень вкусный.,shueleniin-yekhe-amtatay,see-card
+kafe-3-2,conversation,Ехэ амтатай.,Очень вкусно.,yekhe-amtatay,see-card
+kafe-3-3,conversation,Нуур ехэ.,Озеро большое.,nuur-yekhe,see-card
+kafe-4-0,conversation,Ондоо юумэн хэрэгтэй гү?,Ещё что-нибудь нужно?,,needs-review
+kafe-4-1,conversation,"Үгы, баярлаа. Хэды сэнтэйб?","Нет, спасибо. Сколько стоит?",,needs-review
+kafe-4-2,conversation,Баярлаа!,Спасибо!,bayarlaa,see-card
+kafe-4-3,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
+turel-1-0,conversation,Энэ хэн бэ?,Кто это? (на фото — ваша мама),ene-khen-be,context-differs
+turel-1-1,conversation,Энэ минии эжы.,Это моя мама.,ene-minii-ezhy,context-differs
+turel-1-2,conversation,Минии эжы.,Моя мама.,,needs-review
+turel-1-3,conversation,Энэ минии аба.,Это мой отец.,ene-minii-aba,see-card
+turel-2-0,conversation,Танай бүлэ ехэ гү?,У вас большая семья?,ta-olon-ger-bueletey-guet,see-card
+turel-2-1,conversation,Би ехэ гэр бүлэтэйб.,У меня большая семья.,bi-yekhe-ger-bueleteyb,see-card
+turel-2-2,conversation,Тиимэ.,Да.,t-visit-l3-w2,see-card
+turel-2-3,conversation,Энэ минии гэр.,Это мой дом.,,needs-review
+turel-3-0,conversation,Үхибүүдтэй гүт?,У вас есть дети?,uekhibueuedtey-guet,see-card
+turel-3-1,conversation,Би басагатайб.,У меня есть дочь.,bi-basagatayb,see-card
+turel-3-2,conversation,Би эгэшэтэйб.,У меня есть старшая сестра.,bi-egesheteyb,see-card
+turel-3-3,conversation,Ехэ амтатай.,Очень вкусно.,yekhe-amtatay,see-card
+turel-4-0,conversation,Ямар һайхан гэр бүлэ гээшэб!,Какая прекрасная семья!,,needs-review
+turel-4-1,conversation,Баярлаа!,Спасибо!,bayarlaa,see-card
+turel-4-2,conversation,Баяртай!,До свидания!,bayartay,see-card
+turel-4-3,conversation,Юу һонин бэ?,Какие новости?,yuu-honin-be,see-card
+ulaan-ude-1-0,conversation,Сайн байна! Һайн байна гүт?,Здравствуйте! Как поживаете?,,needs-review
+ulaan-ude-1-1,conversation,"Һайн, һайн даа!","Хорошо, спасибо.",hayn-hayn-daa,see-card
+ulaan-ude-1-2,conversation,Һайн.,Хорошо.,hayn,context-differs
+ulaan-ude-1-3,conversation,Баяртай!,До свидания!,bayartay,see-card
+ulaan-ude-2-0,conversation,Ши Москваһаа ерээ гүш?,Ты приехал из Москвы?,,needs-review
+ulaan-ude-2-1,conversation,"Тиимэ, би Москваһаа ерээб.","Да, я из Москвы.",,needs-review
+ulaan-ude-2-2,conversation,Тиимэ.,Да.,t-visit-l3-w2,see-card
+ulaan-ude-2-3,conversation,Би Улаан-Үдэдэ ажаһуудагби.,Я живу в Улан-Удэ.,bi-ulaan-uedede-azhahuudagbi,see-card
+ulaan-ude-3-0,conversation,Ямар гоё нуур гээшэб!,Какое красивое озеро!,yamar-goyo-nuur-geesheb,see-card
+ulaan-ude-3-1,conversation,"Тиимэ, ехэ гоё!","Да, очень красиво!",,needs-review
+ulaan-ude-3-2,conversation,Нуур ехэ.,Озеро большое.,nuur-yekhe,see-card
+ulaan-ude-3-3,conversation,Ехэ амтатай.,Очень вкусно.,yekhe-amtatay,see-card
+ulaan-ude-4-0,conversation,Үглөөдэр уулзая.,Увидимся завтра.,uegloeoeder-uulzaya,see-card
+ulaan-ude-4-1,conversation,Уулзатараа баяртай!,До встречи!,uulzataraa-bayartay,see-card
+ulaan-ude-4-2,conversation,Баяртай!,До свидания!,bayartay,see-card
+ulaan-ude-4-3,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
+gostyakh-1-0,conversation,"Орогты, орогты!","Проходите, проходите!",,needs-review
+gostyakh-1-1,conversation,Баярлаа!,Спасибо!,bayarlaa,see-card
+gostyakh-1-2,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
+gostyakh-1-3,conversation,Баяртай!,До свидания!,bayartay,see-card
+gostyakh-2-0,conversation,Сай ууха дуратай гүт?,Вы любите пить чай?,say-uukha-duratay-guet,see-card
+gostyakh-2-1,conversation,"Тиимэ, баярлаа.","Да, спасибо.",tiime-bayarlaab,see-card
+gostyakh-2-2,conversation,Сай.,Чай.,say,see-card
+gostyakh-2-3,conversation,Хэды сэнтэйб?,Сколько это стоит?,khedy-senteyb,see-card
+gostyakh-3-0,conversation,Энэ манай гэр.,Это наш дом.,,needs-review
+gostyakh-3-1,conversation,Ямар һайхан гэр гээшэб!,Какой красивый дом!,,needs-review
+gostyakh-3-2,conversation,Минии гэр ехэ.,Мой дом большой.,minii-ger-yekhe,see-card
+gostyakh-3-3,conversation,Гоё.,Красиво.,goyo,context-differs
+gostyakh-4-0,conversation,Дахин ерэгты!,Приходите ещё!,,needs-review
+gostyakh-4-1,conversation,Баярлаа! Уулзатараа баяртай!,Спасибо! До встречи!,,needs-review
+gostyakh-4-2,conversation,Баяртай!,До свидания!,bayartay,see-card
+gostyakh-4-3,conversation,Сайн байна!,Здравствуйте!,sayn-bayna,see-card
