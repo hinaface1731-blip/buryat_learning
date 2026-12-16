@@ -119,7 +119,7 @@ export function ProgressBar({ value, color }: { value: number; color?: string })
   }, [fill, clamped, reduce]);
   const width = fill.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] });
   return (
-    <View style={[styles.progressTrack, { backgroundColor: c.surfaceAlt }]} accessibilityRole="progressbar" accessibilityLabel="Прогресс" accessibilityValue={{ min: 0, max: 100, now: Math.round(clamped * 100) }}>
+    <View style={[styles.progressTrack, { backgroundColor: c.surfaceAlt }]} accessibilityRole="progressbar" accessibilityLabel="Прогресс" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(clamped * 100)}>
       <Animated.View style={[styles.progressFill, { width, backgroundColor: color ?? c.primary }]} />
     </View>
   );

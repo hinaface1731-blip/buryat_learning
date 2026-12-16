@@ -3,7 +3,7 @@ import * as Haptics from 'expo-haptics';
 import { playSfx } from '@/audio/sfx';
 import { useRouter } from 'expo-router';
 import { type ComponentRef, useEffect, useRef, useState } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { getCourse } from '@/content/course';
@@ -67,7 +67,6 @@ const FEEDBACK_POSE: Record<Feedback['result'], PoseId> = { correct: 'bair-wave'
 
 export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKey, practice, skill, onComplete }: Props) {
   const { c } = useTheme();
-  const { width } = useWindowDimensions();
   const router = useRouter();
   const { pools, stamp } = getCourse();
   const [session, setSession] = useState(() => initial ?? startSession(queue));
@@ -178,7 +177,6 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
         <ScrollView ref={scroll} contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
           <Appear key={ex.key} style={{ gap: space.md, width:'100%', maxWidth: ex.type === 'multiple_choice' || ex.type === 'intro' && ex.opening ? 1020 : 680, alignSelf: 'center' }}>
             <ExerciseView ex={ex} {...viewProps} />
-            {session.hinted && !answered && <T v="caption" color={c.hint}>С подсказкой · в конце попробуем ещё раз</T>}
           </Appear>
         </ScrollView>
         <View style={[styles.footer, { borderColor: c.border, backgroundColor: result ? { correct: c.successBg, almost: c.warningBg, wrong: c.errorBg }[result] : c.bg }]}>
@@ -197,11 +195,6 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
             </Appear>
           )}
           {canContinue && <Button title="Дальше" onPress={next} />}
-          {Platform.OS === 'web' && width >= 640 && (
-            <T v="caption" muted style={{ textAlign: 'center' }}>
-              {[canContinue ? 'Enter — дальше' : ex.type === 'spell_word' ? 'Буквы — с клавиатуры, Enter — проверить' : ex.type === 'speak_repeat' ? null : 'Клавиши 1–4 — выбор ответа', 'Esc — выйти, прогресс сохранится'].filter(Boolean).join(' · ')}
-            </T>
-          )}
         </View>
       </KeyboardAvoidingView>
     </SafeAreaView>

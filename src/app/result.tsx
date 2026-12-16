@@ -131,7 +131,7 @@ export default function ResultScreen() {
       {!next && <T v="heading">Все главы бета-курса пройдены!</T>}
       {result.outOfHearts || !next ? <Button title="К тренировкам" onPress={() => router.replace('/practice')} /> :
         <Button title={`Следующий урок · ${next.title}`} onPress={() => router.replace({ pathname: '/lesson/[id]', params: { id: next.id } })} />}
-      <Button kind="ghost" title="К главам" onPress={() => router.replace('/')} />
+      <Button kind="ghost" title="К курсу" onPress={() => router.replace('/')} />
     </Screen>
   );
 }

@@ -12,7 +12,7 @@ import { ART } from '@/ui/art';
 import { Button, Card, ProgressBar, Row, Screen, T, UnverifiedBadge } from '@/ui/components';
 import { fonts, radius, space, useTheme } from '@/ui/theme';
 
-/** Веб (output: static): страница на каждое место карты. */
+/** Веб (output: static): сохраняем старые ссылки на культурные остановки. */
 export async function generateStaticParams(): Promise<{ id: string }[]> {
   return PLACES.map((p) => ({ id: p.id }));
 }

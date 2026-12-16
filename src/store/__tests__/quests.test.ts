@@ -1,3 +1,4 @@
+import { newCard } from '@/srs/sm2';
 import { activeEvent, eventStart, type SeasonEvent } from '../events';
 import { completeListening, initialProgress, joinEvent, LISTEN_XP } from '../logic';
 import { allQuestsDone, dailyQuests, weekStart, weeklyChallenge, weeksWon, WEEKLY_XP } from '../quests';
@@ -19,6 +20,14 @@ describe('задания дня', () => {
       const ids = dailyQuests(initialProgress(day), day, 20).map((x) => x.id);
       expect(ids.filter((id) => id.startsWith('lesson')).length).toBeLessThanOrEqual(1);
     }
+  });
+
+  it('все цели беты достижимы уроками и тренировками без аудиокурса', () => {
+    const lesson = { bestAccuracy: 1, lastCompleted: today };
+    const cards = Object.fromEntries(Array.from({ length: 10 }, (_, i) => [i, { ...newCard(today), lastReviewed: today, reps: 2 }]));
+    const p = { ...initialProgress(today), xpByDate: { [today]: 60 }, completedLessons: { a: lesson, b: lesson }, cards };
+    expect(allQuestsDone(p, today, 50)).toBe(true);
+    expect(allQuestsDone(p, '2026-11-13', 50)).toBe(false);
   });
 
   it('прогресс считается из сегодняшних данных', () => {

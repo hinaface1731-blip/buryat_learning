@@ -27,7 +27,7 @@ export function Bookmark({ id, title }: { id: string; title: string }) {
   </Pressable>;
 }
 
-export function Phrase({ item, bubble = false, onHelp }: { item: StudyItem; bubble?: boolean; onHelp?: () => void }) {
+export function Phrase({ item, bubble = false, onHelp, onToggle }: { item: StudyItem; bubble?: boolean; onHelp?: () => void; onToggle?: (expanded: boolean) => void }) {
   const [index, select] = useState<number | null>(null);
   const { c } = useTheme();
   const ink = bubble ? '#7435BE' : c.hint;
@@ -35,6 +35,7 @@ export function Phrase({ item, bubble = false, onHelp }: { item: StudyItem; bubb
   const meaning = index === null ? null : glosses[item.id]?.[index];
   function choose(i: number) {
     if (i !== index) onHelp?.();
+    onToggle?.(i !== index);
     select(i === index ? null : i);
   }
   return <View style={{ alignItems: 'center', maxWidth: '100%' }}>
@@ -50,11 +51,10 @@ export function Phrase({ item, bubble = false, onHelp }: { item: StudyItem; bubb
         <Row>
           <View style={{ flexShrink: 1, flexGrow: 1 }}>
             {meaning && <T v="caption" color={c.hint}>{words[index]} — {meaning}</T>}
-            <T v="label">{words.length > 1 ? 'Вся фраза · ' : ''}{item.russian}</T>
-            {!item.verified && <T v="caption" muted>Перевод на проверке</T>}
+            <T v="label">{item.russian}</T>
           </View>
           {item.kind === 'word' && <Bookmark id={item.id} title={item.buryat} />}
-          <Pressable accessibilityRole="button" accessibilityLabel="Скрыть перевод" onPress={() => select(null)} style={{ minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center' }}>
+          <Pressable accessibilityRole="button" accessibilityLabel="Скрыть перевод" onPress={() => choose(index)} style={{ minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center' }}>
             <Ionicons name="close" size={21} color={c.text} />
           </Pressable>
         </Row>

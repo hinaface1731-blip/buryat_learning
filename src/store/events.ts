@@ -3,7 +3,7 @@ import eventsJson from '../../content/events.json';
 import { addDays, diffDays, type DateKey } from '@/lib/dates';
 
 // Сезонные события: Сагаалган (дата по лунному календарю — таблицей), День Байкала (правило).
-// Событие идёт days дней с даты начала; в это время на «Пути» — баннер и тематическая тренировка.
+// Событие идёт days дней с даты начала; в это время в «Заданиях» — баннер и тематическая тренировка.
 
 export type SeasonEvent = { id: string; title: string; description: string; days: number; wordIds: string[]; badge: string; start?: Record<string, DateKey>; rule?: 'second-sunday-september' };
 

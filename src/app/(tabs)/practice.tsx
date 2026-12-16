@@ -138,9 +138,6 @@ export default function PracticeTab() {
       <T v="heading" style={{ marginTop: space.md }}>
         Сцены из уроков
       </T>
-      <T v="caption" muted>
-        Короткие сцены с Сэсэг и Баиром: выберите свою реплику.
-      </T>
       <Card style={{ gap: 0, paddingVertical: space.xs }}>
         {content.dialogues.map((d, i) => (
           <Pressable

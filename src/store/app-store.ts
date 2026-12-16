@@ -42,8 +42,6 @@ export type Settings = {
   bookmarks?: Record<string, string[]>;
   /** Час ежедневного напоминания (локальное уведомление) или null — выключено. */
   reminderHour: number | null;
-  /** «Путь» картой Бурятии или списком глав. */
-  pathView: 'map' | 'list';
 };
 
 export const initialSettings: Settings = {
@@ -56,7 +54,6 @@ export const initialSettings: Settings = {
   showUnverified: false,
   sound: true,
   reminderHour: null,
-  pathView: 'map',
 };
 
 // Validate same-version saves too: migrate is not called for them.
@@ -66,7 +63,7 @@ export const persistedStateSchema = z.object({
     heartsEnabled: z.boolean(), theme: z.enum(['system', 'light', 'dark']),
     showUnverified: z.boolean(), name: z.string().max(24), avatar: z.string(), sound: z.boolean(), reduceMotion: z.boolean().optional(),
     bookmarks: z.record(z.string(), z.array(z.string().max(200)).max(5000)).optional(),
-    reminderHour: z.number().int().min(0).max(23).nullable().optional(), pathView: z.enum(['map', 'list']).optional(),
+    reminderHour: z.number().int().min(0).max(23).nullable().optional(),
   }),
   progress: progressSchema,
   owner: z.string().optional(),

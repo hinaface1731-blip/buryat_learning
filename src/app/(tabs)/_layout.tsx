@@ -1,36 +1,53 @@
+import { Image } from 'expo-image';
 import { Tabs } from 'expo-router/js-tabs';
-import { SymbolView, type SymbolViewProps } from 'expo-symbols';
-import Ionicons from '@expo/vector-icons/Ionicons';
-import { Platform, useWindowDimensions, type ColorValue } from 'react-native';
+import { View, useWindowDimensions } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { fonts, useTheme } from '@/ui/theme';
+import { Appear } from '@/ui/motion';
+import { useTheme } from '@/ui/theme';
 
-// SF Symbols на iOS, Ionicons в вебе и на Android.
-function TabIcon({ name, fallback, color }: { name: SymbolViewProps['name']; fallback: IoniconName; color: ColorValue }) {
-  return <SymbolView name={name} tintColor={color} size={24} fallback={<Ionicons name={fallback} size={24} color={color as string} />} />;
+const tabs = [
+  ['index', 'Учиться', require('../../../assets/sain/path/home.svg')],
+  ['quests', 'Задания', require('../../../assets/sain/path/iris.svg')],
+  ['practice', 'Повторение', require('../../../assets/sain/path/practice.svg')],
+  ['dictionary', 'Словарь', require('../../../assets/sain/path/book.svg')],
+  ['profile', 'Профиль', require('../../../assets/sain/path/profile.svg')],
+] as const;
+
+function TabIcon({ source, focused }: { source: number; focused: boolean }) {
+  const { c, scheme } = useTheme();
+  const icon = <Image source={source} accessible={false} accessibilityLabel="" style={{ width: 35, height: 35 }} contentFit="contain" />;
+  return (
+    <View style={{
+      width: 51, height: 50, borderRadius: 14, alignItems: 'center', justifyContent: 'center',
+      borderWidth: 2.5, borderColor: focused ? scheme === 'dark' ? '#58B8E7' : '#2284BC' : 'transparent',
+      backgroundColor: focused ? c.surfaceAlt : 'transparent',
+    }}>
+      {focused ? <Appear kind="pop">{icon}</Appear> : icon}
+    </View>
+  );
 }
-
-type IoniconName = keyof typeof Ionicons.glyphMap;
 
 export default function TabsLayout() {
   const { c } = useTheme();
-  const compact = useWindowDimensions().width < 365;
-
+  const { width } = useWindowDimensions();
+  const { bottom } = useSafeAreaInsets();
   return (
-    <Tabs
-      screenOptions={{
-        headerShown: false,
-        tabBarActiveTintColor: c.primary,
-        tabBarInactiveTintColor: c.textMuted,
-        // В вебе нет безопасной зоны снизу: без отступа подписи упираются в край окна.
-        tabBarStyle: { backgroundColor: c.surface, borderTopColor: c.border, ...(Platform.OS === 'web' ? { height: 72, paddingBottom: 9, paddingTop: 6 } : {}) },
-        tabBarLabelStyle: { fontFamily: fonts.semibold, fontSize: 12 },
-        sceneStyle: { backgroundColor: c.bg },
-      }}>
-      <Tabs.Screen name="index" options={{ title: "Учиться", tabBarIcon: ({ color }) => <TabIcon name="map" fallback="map-outline" color={color} /> }} />
-      <Tabs.Screen name="practice" options={{ title: 'Повторение', tabBarLabel: compact ? 'Повтор' : 'Повторение', tabBarIcon: ({ color }) => <TabIcon name="dumbbell" fallback="barbell-outline" color={color} /> }} />
-      <Tabs.Screen name="dictionary" options={{ title: 'Словарь', tabBarIcon: ({ color }) => <TabIcon name="character.book.closed" fallback="book-outline" color={color} /> }} />
-      <Tabs.Screen name="profile" options={{ title: 'Профиль', tabBarIcon: ({ color }) => <TabIcon name="person.crop.circle" fallback="person-circle-outline" color={color} /> }} />
+    <Tabs screenOptions={{
+      headerShown: false, tabBarShowLabel: false,
+      tabBarStyle: {
+        backgroundColor: c.bg, borderTopColor: c.border, borderTopWidth: 2,
+        height: 70 + bottom, paddingBottom: bottom, paddingHorizontal: Math.max(4, (Math.min(width, 1100) - 620) / 2),
+      },
+      tabBarIconStyle: { width: 51, height: 50 },
+      sceneStyle: { backgroundColor: c.bg },
+    }}>
+      {tabs.map(([name, title, source]) => (
+        <Tabs.Screen key={name} name={name} options={{
+          title, tabBarAccessibilityLabel: title,
+          tabBarIcon: ({ focused }) => <TabIcon source={source} focused={focused} />,
+        }} />
+      ))}
     </Tabs>
   );
 }

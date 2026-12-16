@@ -84,12 +84,12 @@ test('write failures are visible instead of silently losing progress', async ({ 
   await expect(page.getByText('Сайн байна!', { exact: true })).toBeVisible();
 });
 
-test('locked links and the four tabs', async ({ page }) => {
+test('locked links and all five tabs', async ({ page }) => {
   await page.goto('lesson/route-l2');
   await expect(page.getByText('Сначала завершите предыдущие уроки.')).toBeVisible();
   await page.getByRole('button', { name: 'К урокам' }).click();
   await expect(page.getByRole('button', { name: 'Начать', exact: true })).toBeVisible();
-  for (const [tab, title] of [['practice', 'Карточек пока нет'], ['dictionary', 'Первые разговоры'], ['profile', 'Цель на день']]) {
+  for (const [tab, title] of [['quests', 'Задания дня'], ['practice', 'Карточек пока нет'], ['dictionary', 'Первые разговоры'], ['profile', 'Цель на день']]) {
     await page.goto(tab);
     await expect(page.getByText(title, { exact: true }).first()).toBeVisible();
   }
@@ -214,7 +214,7 @@ test('audio samples and external synthesis stay separate from grading', async ({
   await page.getByRole('button', { name: 'Дальше', exact: true }).click();
   await expect(page.getByText('Уулзатараа баяртай!', { exact: true })).toBeVisible();
   await page.goto('lesson/route-l1');
-  const link = page.getByRole('link', { name: /Послушать в Яндексе/ });
+  const link = page.getByRole('link', { name: /Яндекс · послушать/ });
   await expect(link).toHaveAttribute('href', 'https://translate.yandex.ru/?source_lang=bua&target_lang=ru&text=' + encodeURIComponent('Сайн байна!'));
   await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
   await expect(page.getByRole('button', { name: 'Прослушать', exact: true })).toHaveCount(0);
@@ -226,7 +226,7 @@ test('a learner can bookmark a contextual hint and retain it across reloads', as
   await tap('Поздоровайся');
   await tap('Дальше');
   await tap('Сайн · показать перевод');
-  await expect(page.getByText('Вся фраза · Здравствуйте!')).toBeVisible();
+  await expect(page.locator('[aria-live="polite"]').getByText('Здравствуйте!', { exact: true })).toBeVisible();
   await tap('В закладки · Сайн байна!');
   await page.reload();
   await tap('Продолжить');
@@ -237,4 +237,43 @@ test('a learner can bookmark a contextual hint and retain it across reloads', as
   await expect(page.getByRole('button', { name: 'Убрать из закладок · Сайн байна!' })).toBeVisible();
   await tap('Тренировать · 1 слово');
   await expect(page.getByRole('button', { name: 'Закрыть урок' })).toBeVisible();
+});
+
+test('single path, notebook, clean intro, resume ring and daily tab', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
+  await page.goto('./');
+  const tap = (name: string) => page.getByRole('button', { name, exact: true }).click();
+  await expect(page.getByText('Начать', { exact: true })).toBeInViewport();
+  await expect(page.getByText(/По Бурятии|Задания дня/)).toHaveCount(0);
+  await tap('Слова урока');
+  await expect(page.getByText('Амгалан үдэр!', { exact: true })).toBeVisible();
+  await tap('Закрыть');
+  await tap('Спроси о новостях');
+  await expect(page.getByText(/Сначала пройдите/)).toBeVisible();
+  await tap('Закрыть');
+  await tap('Начать');
+  await expect(page.getByText('Здравствуйте!', { exact: true })).toBeVisible();
+  await expect(page.getByText(/Нажмите на слово|ваша реплика|разные буквы|ваша очередь/i)).toHaveCount(0);
+  await tap('Дальше');
+  await tap('Закрыть урок');
+  await expect(page.getByRole('progressbar', { name: 'Прогресс урока' })).toHaveAttribute('aria-valuenow', '6');
+  await page.getByLabel('Задания', { exact: true }).click();
+  await expect(page.getByText('Задания дня')).toBeInViewport();
+  await expect(page.getByRole('progressbar', { name: 'Опыт за неделю' })).toHaveAttribute('aria-valuemax', '150');
+  await page.getByLabel('Учиться', { exact: true }).click();
+  await expect(page.getByText('Продолжить урок')).toBeInViewport();
+});
+
+test('returning learner lands on the next step and opens a completed chest', async ({ page }) => {
+  const completedLessons = Object.fromEntries(course.units[0].lessons.map(l => [l.id, { bestAccuracy: 1, lastCompleted: '2026-10-01' }]));
+  await seed(page, { 'buryat-mvp/v1': JSON.stringify({ version: 7, state: { settings, progress: { ...progress, completedLessons } } }) });
+  await page.goto('./');
+  await expect(page.getByText('Следующий урок', { exact: true })).toBeInViewport();
+  await expect(page.getByText('10/24')).toBeVisible();
+  await page.getByRole('button', { name: 'Сундук слов, уроки 1–4' }).click();
+  await expect(page.getByText('Сайн байна!', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Закрыть', exact: true }).click();
+  await page.getByText('Назови близких', { exact: true }).click();
+  await expect(page.getByText('Следующий урок', { exact: true })).toBeInViewport();
 });

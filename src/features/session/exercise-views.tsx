@@ -11,7 +11,7 @@ import { playSfx } from '@/audio/sfx';
 import type { VowelRowId } from '@/content/schema';
 import { checkBuryat, checkRussian, normalizeAnswer } from '@/engine/check';
 import { EXPLAIN_MATCH, EXPLAIN_ORDER, EXPLAIN_ROWS, explainPair, explainTyped } from '@/engine/feedback';
-import type { Exercise, Outcome, SceneOpening, StudyItem } from '@/engine/types';
+import type { Exercise, Outcome, StudyItem } from '@/engine/types';
 import { BuryatKeysBar, insertAt } from '@/ui/BuryatKeysBar';
 import { Button, Card, OptionButton, Row, T, UnverifiedBadge, type OptionState } from '@/ui/components';
 import { ART } from '@/ui/art';
@@ -44,20 +44,6 @@ const BOOK_LABEL: Record<string, string> = { 'bxr-textbook': 'Учебник', '
 
 function sourceLine(s: { book: string; page?: number; section?: string }): string {
   return [BOOK_LABEL[s.book] ?? s.book, s.page ? `стр. ${s.page}` : null, s.section].filter(Boolean).join(', ');
-}
-
-// Фонетика внутри фразы: особая буква объясняется там, где встретилась.
-const LETTER_TIPS: [string, string][] = [
-  ['һ', 'Һ и Х — разные буквы. Сохраните Һ в ответе, даже если на клавиатуре привычнее Х.'],
-  ['ү', 'Ү и У — разные буквы и могут различать слова. Для Ү используйте кнопку над полем ответа.'],
-  ['ө', 'Ө и О — разные буквы. При вводе сохраните поперечную черту в Ө.'],
-];
-
-function letterTip(text: string): string | null {
-  const lower = text.toLowerCase();
-  const long = lower.match(/([аэиоуүө])\1/u);
-  if (long) return `В «${text}» сочетание ${long[0]} обозначает долгий гласный. Сохраните обе буквы.`;
-  return LETTER_TIPS.find(([ch]) => lower.includes(ch))?.[1] ?? null;
 }
 
 export function PictureChoiceView({ ex, answered, onResult }: ViewProps<'picture_choice'>) {
@@ -104,41 +90,18 @@ export function NoteView({ ex }: { ex: Extract<Exercise, { type: 'note' }> }) {
   );
 }
 
-const USAGE: Record<string, string> = {
-  'hayn-bayna-guet': 'Здесь обращаются на «вы». Обратите внимание на гүт в конце вопроса.',
-  'khen-gezhe-nereteysh': 'Собеседники перешли на «ты». В этой сцене спрашиваем имя у ровесника.',
-  'shinii-nereshni-khen-be': 'Ещё один способ спросить имя. Шинии соответствует русскому «твоё».',
-  'ene-minii-akha': 'Аха — старший брат. При рассказе о семье учитывайте возраст родственника.',
-  'ene-minii-dueue-basagan': 'В этой фразе речь именно о младшей сестре.',
-  'namda-nege-say-uegyt-daa': 'Это просьба за столом. Запомните её целиком, включая заключительное даа.',
-};
-
-const OPENING_INVITE: Record<SceneOpening['speaker'], string> = {
-  seseg: 'Так говорит Сэсэг. Запомните: скоро ваша очередь отвечать.',
-  bair: 'Это ваша реплика. Скоро скажете её Сэсэг сами.',
-};
-
-/** Реплика разговорного урока: сразу герой и его речь, а не словарная карточка. */
-function PhraseIntro({ item, opening }: { item: StudyItem; opening: SceneOpening }) {
-  const { c } = useTheme();
-  const tip = letterTip(item.buryat);
+function PhraseIntro({ item }: { item: StudyItem }) {
+  const [expanded, setExpanded] = useState(false);
   const { width, fontScale } = useWindowDimensions();
   const wide = width >= 820 && fontScale < 1.4;
   return (
     <View style={{ flexDirection: wide ? 'row' : 'column', gap: wide ? 44 : 15, alignItems: wide ? 'center' : 'stretch' }}>
       <View style={wide && { flex: 1 }}>
-        <Baikal><Phrase item={item} bubble /></Baikal>
+        <Baikal><Phrase item={item} bubble onToggle={setExpanded} /></Baikal>
       </View>
-      <View style={{ ...(wide && { flex: 1 }), gap: space.sm }}>
-        <T v="caption" color={c.hint}>Нажмите на слово, чтобы открыть перевод</T>
-        <Row>
-          <T v="title" style={{ flex: 1 }}>{item.russian}</T>
-          <AudioButton id={item.id} autoPlay />
-        </Row>
-        {opening.scene && <T muted>{opening.scene}</T>}
-        <T v="label" color={c.primary}>{OPENING_INVITE[opening.speaker]}</T>
-        {USAGE[item.id] && <T>{USAGE[item.id]}</T>}
-        {tip && <T v="caption" muted>{tip}</T>}
+      <View style={{ ...(wide && { flex: 1 }), alignItems: 'center', gap: space.sm }}>
+        {(!expanded || wide) && <T v="title" style={{ textAlign: 'center' }}>{item.russian}</T>}
+        <AudioButton id={item.id} autoPlay />
         <SynthesisLink id={item.id} phrase={item.buryat} />
         <UnverifiedBadge verified={item.verified} />
       </View>
@@ -148,9 +111,8 @@ function PhraseIntro({ item, opening }: { item: StudyItem; opening: SceneOpening
 
 export function IntroView({ ex }: { ex: Extract<Exercise, { type: 'intro' }> }) {
   const { item } = ex;
-  if (ex.opening) return <PhraseIntro item={item} opening={ex.opening} />;
+  if (ex.opening) return <PhraseIntro item={item} />;
   const extra = item.kind === 'word' ? item.word.alternatives : [];
-  const source = item.kind === 'word' ? item.word.source : item.letter.source;
   return (
     <Card style={{ alignItems: 'flex-start', gap: space.md }}>
       <T v="caption" muted>
@@ -164,10 +126,6 @@ export function IntroView({ ex }: { ex: Extract<Exercise, { type: 'intro' }> }) 
       <T v="heading">{item.kind === 'letter' ? `называется «${item.russian}»` : item.russian}</T>
       {item.kind === 'word' && <SynthesisLink id={item.id} phrase={item.buryat} />}
       {extra.length > 0 && <T muted>также: {extra.join(', ')}</T>}
-      {item.kind === 'word' && letterTip(item.buryat) && <T muted>{letterTip(item.buryat)}</T>}
-      <T v="caption" muted>
-        {sourceLine(source)}
-      </T>
       <UnverifiedBadge verified={item.verified} />
     </Card>
   );
@@ -194,8 +152,7 @@ export function MultipleChoiceView({ ex, answered, onResult, onHelp }: ViewProps
     if (answered) return;
     setPicked(o);
     const ok = buryatOptions ? normalizeAnswer(o) === normalizeAnswer(ex.answer) : checkRussian(o, [ex.answer]) === 'correct';
-    const detail = ok ? undefined : `Запомните пару «${ex.item.buryat}» — «${ex.item.russian}». После занятия можно повторить ошибки.`;
-    onResult(one(ex.item.id, ok ? 'correct' : 'wrong'), { result: ok ? 'correct' : 'wrong', correctAnswer: ex.answer, detail });
+    onResult(one(ex.item.id, ok ? 'correct' : 'wrong'), { result: ok ? 'correct' : 'wrong', correctAnswer: ex.answer });
   };
   useOptionKeys(ex.options, pick, answered);
   const state = (o: string): OptionState => {
@@ -221,14 +178,12 @@ export function MultipleChoiceView({ ex, answered, onResult, onHelp }: ViewProps
         {ex.options.map((o) => (
           <OptionButton key={o} label={o} buryat={buryatOptions} state={state(o)} onPress={() => pick(o)} disabled={answered} />
         ))}
-        {!buryatOptions && !answered && <T v="caption" color={c.hint}>Нажмите на слово для подсказки</T>}
       </View>
     </View>
   );
 }
 
 export function MatchPairsView({ ex, answered, onResult }: ViewProps<'match_pairs'>) {
-  const { c } = useTheme();
   const [left, setLeft] = useState<string | null>(null);
   const [matched, setMatched] = useState<string[]>([]);
   const [flash, setFlash] = useState<string | null>(null);
@@ -272,11 +227,6 @@ export function MatchPairsView({ ex, answered, onResult }: ViewProps<'match_pair
           ))}
         </View>
       </Row>
-      {!left && matched.length === 0 && (
-        <T v="caption" style={{ color: c.textMuted }}>
-          Выберите слово слева, затем перевод справа.
-        </T>
-      )}
     </View>
   );
 }
@@ -365,9 +315,6 @@ export function SpellWordView({ ex, answered, onResult, courseForms }: ViewProps
           </View>
         ))}
       </View>
-      <T v="caption" muted>
-        Буквы можно убрать нажатием. Есть лишние.
-      </T>
       {!answered && <Button title="Проверить" onPress={submit} disabled={!chosen.length} />}
     </View>
   );
@@ -660,11 +607,11 @@ export function DialogueView({ ex, answered, onResult }: ViewProps<'dialogue'>) 
                 <CharacterPose pose="seseg-think" height={84} />
               </Appear>
               <T muted style={{ flex: 1 }}>
-                Сэсэг ждёт другого ответа. Подумайте ещё.
+                Попробуйте ещё раз
               </T>
             </Row>
           )}
-          <T muted>Ваша реплика: «{current.item.russian}»</T>
+          <T v="heading">{current.item.russian}</T>
           {current.options.map((o) => (
             <OptionButton key={o} label={o} buryat state={o === lastWrong ? 'wrong' : 'idle'} onPress={() => pick(o)} />
           ))}

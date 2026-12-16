@@ -14,23 +14,16 @@ const today = <T extends { lastCompleted?: DateKey; lastReviewed?: DateKey | nul
 
 const POOL: QuestSpec[] = [
   { id: 'xp', title: (n) => `Наберите ${n} XP`, target: (goal) => goal + 10, measure: (p, d) => p.xpByDate[d] ?? 0 },
-  { id: 'lessons', title: (n) => `Пройдите ${n} урока`, target: () => 2, measure: (p, d) => today(Object.values(p.completedLessons), d, 'lastCompleted') },
-  { id: 'review', title: (n) => `Повторите ${n} слов`, target: () => 10, measure: (p, d) => today(Object.values(p.cards), d, 'lastReviewed') },
-  { id: 'listen', title: () => 'Дослушайте аудиоурок', target: () => 1, measure: (p, d) => Object.values(p.listened).filter((x) => x === d).length },
-  { id: 'new', title: (n) => `Узнайте ${n} новых слов`, target: () => 5, measure: (p, d) => Object.values(p.cards).filter((c) => c.lastReviewed === d && c.reps <= 1).length },
-  { id: 'lesson', title: () => 'Пройдите урок', target: () => 1, measure: (p, d) => today(Object.values(p.completedLessons), d, 'lastCompleted') },
+  { id: 'lesson', title: (n) => n === 1 ? 'Пройдите урок' : 'Пройдите два урока', target: () => 1, measure: (p, d) => today(Object.values(p.completedLessons), d, 'lastCompleted') },
+  { id: 'review', title: (n) => `Повторите ${n} слов`, target: () => 5, measure: (p, d) => today(Object.values(p.cards), d, 'lastReviewed') },
 ];
 
-/** Три задания на день: набор выбирается по дате, у всех один и тот же. Набрать XP — всегда первое. */
+/** В бете доступны уроки и карточки. Считаем разные слова, в том числе при повторном прохождении. */
 export function dailyQuests(p: ProgressState, day: DateKey, goal: number): Quest[] {
-  const rest = POOL.slice(1);
   const seed = seedFrom(day);
-  const a = rest[seed % rest.length];
-  let b = rest[Math.floor(seed / 7) % rest.length];
-  // «Пройдите урок» и «Пройдите 2 урока» вместе не даём.
-  if (b === a || (a.id.startsWith('lesson') && b.id.startsWith('lesson'))) b = rest.find((q) => q !== a && !(a.id.startsWith('lesson') && q.id.startsWith('lesson')))!;
-  return [POOL[0], a, b].map((q) => {
-    const target = q.target(goal);
+  return POOL.map((q) => {
+    const twice = (q.id === 'lesson' && seed % 2 === 1) || (q.id === 'review' && (seed & 2) !== 0);
+    const target = q.target(goal) * (twice ? 2 : 1);
     const value = Math.min(q.measure(p, day), target);
     return { id: q.id, title: q.title(target), value, target, done: value >= target };
   });
