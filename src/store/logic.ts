@@ -11,6 +11,8 @@ export const HEARTS_PER_DAY = 5;
 export const MASTERY_THRESHOLD = 0.7;
 
 export type ProgressState = {
+  puzzles?: Record<string, true>;
+  outfitOrders?: Record<string, number>;
   storyScores: Record<string, number>;
   xpEvents?: Record<DateKey, Record<string, number>>;
   xpByDate: Record<DateKey, number>;

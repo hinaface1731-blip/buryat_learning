@@ -73,7 +73,7 @@ function Reader({ story, from }: { story: Story; from?: string }) {
         {score === 3 && <Celebration />}
         <T v="title" style={{ textAlign: 'center' }}>{story.title}</T>
         <T style={{ textAlign: 'center', maxWidth: 410 }}>{story.ending}</T>
-        <T v="heading" color={c.primary}>{score} из 3{reward ? '  ·  +' + reward + ' XP' : ''}</T>
+        <T v="heading" color={c.primary}>{score} из 3{reward ? '  ·  +' + reward + ' XP  ·  +' + (reward/3*2) + ' 💎' : ''}</T>
       </Appear>
       {next && <Button title={'Дальше · ' + next.title} onPress={() => router.replace({ pathname: '/stories', params: { id: next.id, from: from ?? '' } })} />}
       <Button title="Прочитать снова" kind="secondary" onPress={() => { setChoice(null); setPage(0); setScore(0); }} />

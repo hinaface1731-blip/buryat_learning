@@ -25,6 +25,7 @@ let applyingRemote = false;
 let generation = 0;
 let timer: ReturnType<typeof setTimeout> | undefined;
 let pending = false;
+let restoreProfile = false;
 
 export function changeSession(session: Session | null) {
   const id = session?.user.id;
@@ -45,13 +46,14 @@ export function changeSession(session: Session | null) {
       useLastResult.setState({ result: null });
     }
     const saved = id ? accounts[id] : undefined;
+    restoreProfile = !!id && !saved;
     if (id) delete accounts[id];
     const local = state.owner ? initialProgress(dateKey()) : state.progress;
     const progress = saved ? mergeProgress(local, saved.progress, dateKey()) : local;
     const name = saved?.name ?? (state.owner ? '' : state.settings.name);
     const avatar = saved?.avatar ?? (state.owner ? 'seal' : state.settings.avatar);
     applyingRemote = true;
-    try { useAppStore.setState({ owner: id, accounts, progress, settings: { ...state.settings, name, avatar } }); }
+    try { useAppStore.setState({ owner: id, accounts, progress, settings: { ...state.settings, name, avatar, onboarded: !!id && (!!name || !!Object.keys(progress.completedLessons).length) } }); }
     finally { applyingRemote = false; }
   }
   if (id) timer = setTimeout(() => void syncProgress(), 0);
@@ -63,7 +65,7 @@ export function startAccount(): void {
   supabase.auth.onAuthStateChange((_event, session) => changeSession(session));
   if (typeof window !== 'undefined') window.addEventListener?.('online', () => void syncProgress());
   useAppStore.subscribe((s, prev) => {
-    if (applyingRemote || s.progress === prev.progress || !useAccount.getState().session) return;
+    if (applyingRemote || (s.progress === prev.progress && s.settings.name === prev.settings.name && s.settings.avatar === prev.settings.avatar) || !useAccount.getState().session) return;
     clearTimeout(timer);
     timer = setTimeout(() => void syncProgress(), 5000);
   });
@@ -104,8 +106,22 @@ export async function syncProgress(): Promise<void> {
     applyingRemote = true;
     try { useAppStore.setState({ progress }); } finally { applyingRemote = false; }
     const { name, avatar } = useAppStore.getState().settings;
-    if (name.trim()) {
-      const profile = await supabase.from('profiles').update({ name: name.trim().slice(0, 24), avatar }).eq('id', id);
+    if (session.user.email && (restoreProfile || (!name.trim() && avatar === 'seal'))) {
+      const remote = await supabase.from('profiles').select('name,avatar').eq('id', id).maybeSingle();
+      if (token !== generation) return;
+      const current = useAppStore.getState();
+      if (remote.error) throw remote.error;
+      const profile = remote.data?.name ? remote.data : session.user.user_metadata;
+      restoreProfile = false;
+      if (typeof profile?.name === 'string' && profile.name && current.settings.name === name && current.settings.avatar === avatar) {
+        applyingRemote = true;
+        try { current.updateSettings({ name: profile.name.slice(0,24), avatar: typeof profile.avatar === 'string' ? profile.avatar.slice(0,32) : 'seal', onboarded: true }); }
+        finally { applyingRemote = false; }
+      }
+    }
+    const selected = useAppStore.getState().settings;
+    if (selected.name.trim()) {
+      const profile = await supabase.from('profiles').update({ name: selected.name.trim().slice(0, 24), avatar:selected.avatar }).eq('id', id);
       if (profile.error) throw profile.error;
     }
     if (token === generation) useAccount.setState({ lastSync: new Date().toISOString() });

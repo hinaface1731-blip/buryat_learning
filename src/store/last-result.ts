@@ -10,6 +10,8 @@ export type LastResult = {
   accuracy: number;
   first?: { correct: number; answered: number; assisted: number; recovered: number };
   xp: number;
+  crystals: number;
+  newPiece?: number;
   /** id единиц с ошибками — уйдут в «Повторение». */
   mistakes: string[];
   outOfHearts: boolean;

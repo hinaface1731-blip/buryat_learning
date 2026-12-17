@@ -1,3 +1,5 @@
+import { Crystals } from '@/features/character/Studio';
+import { rewards } from '@/store/wardrobe';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image } from 'expo-image';
 import { useFocusEffect, useRouter } from 'expo-router';
@@ -59,6 +61,7 @@ export default function Quests() {
   const router = useRouter();
   const compact = useWindowDimensions().height < 720;
   const progress = useAppStore(s => s.progress);
+  const { gems, active: puzzle } = rewards(progress);
   const goal = useAppStore(s => s.settings.dailyGoal);
   const [now, setNow] = useState(() => new Date());
   useFocusEffect(useCallback(() => {
@@ -122,6 +125,15 @@ export default function Quests() {
             </View>
           </Row>
         </Pressable>)}
+        <Row style={{justifyContent:'space-between'}}><T v="label" color={c.primary}>Все три за день · +15 💎</T>
+          <Pressable accessibilityRole="button" accessibilityLabel="Гардероб" onPress={()=>router.push('/wardrobe')}><Crystals value={gems} /></Pressable>
+        </Row>
+        <Pressable accessibilityRole="button" accessibilityLabel={'Пазл '+puzzle.title} onPress={()=>router.push('/puzzle')}
+          style={{backgroundColor:c.surfaceAlt,borderRadius:18,padding:12}}>
+          <Row><Ionicons name="extension-puzzle" color={c.primary} size={36}/>
+            <View style={{flex:1}}><T v="heading">Пазл «{puzzle.title}»</T><T muted>{puzzle.solved ? 'Все пазлы собраны' : puzzle.pieces===4 ? 'Соберите картинку' : 'Детали за уроки · '+puzzle.pieces+'/4'}</T></View>
+            <Ionicons name="chevron-forward" size={22} color={c.textMuted}/></Row>
+        </Pressable>
         <EventBanner today={today} />
       </View>
     </ScrollView>

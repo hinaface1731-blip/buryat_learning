@@ -25,6 +25,7 @@ test('direct start, lesson and saved continuation survive reload', async ({ page
   await page.goto('./');
   await expect(page.getByRole('textbox')).toHaveCount(0);
   await page.getByRole('button', { name: 'Начать', exact: true }).click();
+  await page.getByRole('button', { name: 'Продолжить гостем' }).click();
 
   await expect(page.getByText('Сайн байна!', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Дальше', exact: true }).click();
@@ -81,6 +82,7 @@ test('write failures are visible instead of silently losing progress', async ({ 
   });
   await page.goto('./');
   await page.getByRole('button', { name: 'Начать', exact: true }).click();
+  await page.getByRole('button', { name: 'Продолжить гостем' }).click();
   await expect(page.getByRole('alert')).toContainText('Не удалось сохранить изменения');
   await expect(page.getByText('Сайн байна!', { exact: true })).toBeVisible();
 });
@@ -103,6 +105,7 @@ test('complete three conversations in sequence and retry a mistake', async ({ pa
   const tap = (name: string) => page.getByRole('button', { name, exact: true, disabled: false }).last().click({ timeout: 5000 });
   await page.goto('./');
   await tap('Начать');
+  await page.getByRole('button', { name: 'Продолжить гостем' }).click();
   for (let i = 1; i <= 3; i++) {
     await expect(page).toHaveURL(new RegExp('/lesson/route-l' + i + '$'));
     await tap('Дальше');
@@ -145,6 +148,7 @@ test('after initial cache, start and resume a lesson offline', async ({ page, co
   await context.setOffline(true);
   await page.reload();
   await page.getByRole('button', { name: 'Начать', exact: true }).click();
+  await page.getByRole('button', { name: 'Продолжить гостем' }).click();
   await page.getByRole('button', { name: 'Дальше', exact: true }).click();
   await page.reload();
   await page.getByRole('button', { name: 'Продолжить', exact: true }).click();
@@ -225,6 +229,7 @@ test('a learner can bookmark a contextual hint and retain it across reloads', as
   await page.goto('./');
   const tap = (name: string) => page.getByRole('button', { name, exact: true }).first().click();
   await tap('Поздоровайся');
+  await page.getByRole('button', { name: 'Продолжить гостем' }).click();
   await tap('Дальше');
   await tap('Сайн · показать перевод');
   await expect(page.locator('[aria-live="polite"]').getByText('Здравствуйте!', { exact: true })).toBeVisible();
@@ -254,6 +259,7 @@ test('single path, notebook, clean intro, resume ring and daily tab', async ({ p
   await expect(page.getByText(/Сначала пройдите/)).toBeVisible();
   await tap('Закрыть');
   await tap('Начать');
+  await page.getByRole('button', { name: 'Продолжить гостем' }).click();
   await expect(page.getByText('Здравствуйте!', { exact: true })).toBeVisible();
   await expect(page.getByText(/Нажмите на слово|ваша реплика|разные буквы|ваша очередь/i)).toHaveCount(0);
   await tap('Дальше');
@@ -290,7 +296,8 @@ test('previous beta graduates continue with numbers and keep their first 24 less
   await expect(next).toBeInViewport();
   await next.click();
   await expect(page).toHaveURL(/lesson\/t-chisla-l1$/);
-  await expect(page.getByLabel('нэгэн · показать перевод')).toBeVisible();
+  await expect(page.getByText('нэгэн', {exact:true})).toBeVisible();
+  await expect(page.getByLabel('нэгэн · показать перевод')).toHaveCount(0);
   await page.reload();
   await expect(page.getByRole('button', { name: 'Закрыть урок' })).toBeVisible();
 });
@@ -364,4 +371,69 @@ test('practice prioritizes a missed word and offers recall on the second visit',
   await page.goto('./practice');
   await expect(page.getByRole('button', { name: 'Все истории' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Работа над ошибками' })).toHaveCount(0);
+});
+
+test('onboarding saves character and daily goal before starting a lesson', async ({page}) => {
+  const tap = (name:string) => page.getByRole('button',{name,exact:true}).click();
+  await page.goto('./');
+  await tap('Начать');
+  await page.getByLabel('Имя или ник').fill('Арюна');
+  await tap('Создать персонажа');
+  await tap('Волосы');
+  await tap('Два пучка');
+  await tap('Детали');
+  await tap('Очки');
+  await tap('Дальше');
+  await page.getByText('15 минут',{exact:true}).click();
+  await tap('Начать урок');
+  await expect(page.getByText('Сайн байна!',{exact:true})).toBeVisible();
+  await expect(page.getByRole('button',{name:/показать перевод/})).toHaveCount(0);
+  await page.goto('./profile');
+  await expect(page.getByLabel('Имя',{exact:true})).toHaveValue('Арюна');
+  const saved = await page.evaluate(()=>JSON.parse(localStorage['buryat-mvp/v1']).state.settings);
+  expect(saved).toMatchObject({name:'Арюна',avatar:'sain-130010',dailyGoal:30,onboarded:true});
+});
+
+test('outfits earned, purchased and restored after a reload', async ({page}) => {
+  const tap = (name:string) => page.getByRole('button',{name,exact:true}).click();
+  const completedLessons = Object.fromEntries([1,2,3,4].map(i=>['route-l'+i,{bestAccuracy:1,lastCompleted:'2026-10-01'}]));
+  await seed(page, { 'buryat-mvp/v1': JSON.stringify({version:7,state:{settings,progress:{...progress,completedLessons}}}) });
+  await page.goto('./quests');
+  await tap('Пазл Байкал');
+  for (const i of [1,2,2,4,3,4]) await tap('Деталь '+i);
+  await tap('В гардероб');
+  await tap('Волны Байкала');
+  await expect(page.getByRole('button',{name:'Сохранить образ'})).toBeVisible();
+  await tap('Брусника');
+  await tap('Купить и надеть за 15 💎');
+  await expect(page.getByText('Задания дня',{exact:true})).toBeVisible();
+  await page.goto('./wardrobe');
+  await expect(page.getByText('Брусника',{exact:true})).toBeVisible();
+  await expect(page.getByText('5',{exact:true})).toBeVisible();
+  await tap('Тайга');
+  await expect(page.getByRole('button',{name:/Не хватает/})).toBeDisabled();
+});
+
+test('listening reveals choices after playback and allows an ungraded retry', async ({page}) => {
+  test.setTimeout(80000);
+  await page.goto('./practice');
+  const tap = (name:string) => page.getByRole('button',{name,exact:true}).click();
+  await tap('Аудирование');
+  await expect(page.getByText('Что звучит?')).toBeVisible();
+  for(let i=0;i<5;i++){
+    await tap(i===1?'Медленно':'Прослушать');
+    const choices = page.getByRole('button').filter({hasNotText:/Пропустить|Медленно/});
+    await expect(choices).toHaveCount(5);
+    await choices.nth(2).click();
+    await expect(page.getByText(/Верно!|Правильный ответ/)).toBeVisible();
+    await tap('Дальше');
+  }
+  await expect(page.getByText(/из 5 верно/)).toBeVisible();
+  if (await page.getByRole('button',{name:/Повторить ошибки/}).count()) {
+    await page.getByRole('button',{name:/Повторить ошибки/}).click();
+    await expect(page.getByRole('button',{name:'Прослушать',exact:true})).toBeVisible();
+  }
+  const result = await page.evaluate(()=>JSON.parse(localStorage['buryat-mvp/v1']??'null')?.state.progress);
+  expect(result?.cards??{}).toEqual({});
+  expect(result?.xpByDate??{}).toEqual({});
 });

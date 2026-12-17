@@ -13,6 +13,7 @@ import type { Exercise, Outcome } from '@/engine/types';
 import { dateKey } from '@/lib/dates';
 import { isUnitDone, newlyUnlocked } from '@/store/achievements';
 import { useAppStore } from '@/store/app-store';
+import { rewards } from '@/store/wardrobe';
 import { useLastResult } from '@/store/last-result';
 import { heartsToday, MASTERY_THRESHOLD } from '@/store/logic';
 import { useSessionStore } from '@/store/session-store';
@@ -107,6 +108,9 @@ export function SessionRunner({ queue, initial, kind, lessonId, title, sessionKe
       accuracy: accuracy(s),
       first: { correct: s.correct, answered: s.answered, assisted: s.assisted ?? 0, recovered: s.recovered ?? 0 },
       xp,
+      crystals: rewards(after).earned - rewards(before).earned,
+      newPiece: counts && !before.completedLessons[lessonId!] && rewards(after).count <= 16
+        ? (rewards(after).count - 1) % 4 + 1 : undefined,
       mistakes: s.mistakes,
       outOfHearts,
       practice: !!practice,

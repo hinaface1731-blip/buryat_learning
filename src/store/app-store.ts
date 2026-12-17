@@ -107,7 +107,7 @@ export const useAppStore = create<AppState>()(
       spendHeart: () => set((s) => ({ progress: loseHeart(s.progress, dateKey()) })),
       finishListening: (lessonId) => set((s) => ({ progress: withQuests(completeListening(s.progress, lessonId, dateKey(), s.settings.dailyGoal), s.settings.dailyGoal) })),
       // Сброс прогресса не трогает настройки (цель, тема), кроме онбординга.
-      resetProgress: () => set((s) => ({ progress: initialProgress(dateKey()), settings: { ...s.settings, onboarded: false } })),
+      resetProgress: () => set((s) => ({ progress: initialProgress(dateKey()), settings: { ...s.settings, onboarded: false, avatar: 'seal' } })),
     }),
     {
       name: STORE_KEY,

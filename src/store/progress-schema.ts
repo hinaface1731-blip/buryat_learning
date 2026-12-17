@@ -13,6 +13,8 @@ const card = z.object({
 
 // Старые выгрузки дополняются пустой историей новых функций; неверные поля отклоняются целиком.
 export const progressSchema = z.object({
+  puzzles: z.record(z.string().regex(/^(baikal|cafe|family|road)$/), z.literal(true)).optional(),
+  outfitOrders: z.record(z.string().regex(/^[567]$/), count).optional(),
   storyScores: z.record(id, count.max(3)).default({}),
   xpEvents: z.record(day, z.record(id, count)).optional(),
   xpByDate: z.record(day, count),

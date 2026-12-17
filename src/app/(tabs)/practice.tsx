@@ -42,7 +42,6 @@ export default function PracticeTab() {
   const [more, toggle] = useState(false);
   const sections: Section[] = [
     { title: 'Слова', hint: 'Короткая тренировка без ожидания повторения. Выбрать тему можно в словаре.', icon: 'albums-outline', href: '/practice/words' },
-    { title: 'Аудирование', hint: `Слушать и узнавать: ${words(audioWords)} с записью`, icon: 'headset-outline', href: '/practice/listening', disabled: audioWords < 4 },
     { title: 'Произношение', hint: 'Послушать, записать себя, сравнить', icon: 'mic-outline', href: '/practice/speaking', disabled: audioWords === 0 },
     { title: 'Грамматика', hint: 'Правило, минимальные пары, ряды гласных', icon: 'school-outline', href: '/practice/grammar' },
   ];
@@ -62,6 +61,12 @@ export default function PracticeTab() {
           <Ionicons name="chevron-forward" size={21} color={c.warning} />
         </Row>
       </Pressable>}
+      <Pressable accessibilityRole="button" accessibilityLabel="Аудирование" onPress={()=>router.push('/hearing')}
+        style={({pressed})=>({borderRadius:20,backgroundColor:c.surface,borderWidth:2,borderColor:c.border,borderBottomWidth:pressed?2:5,padding:14})}>
+        <Row gap={13}><Ionicons name="headset" size={34} color={c.primary} />
+          <View style={{flex:1}}><T v="heading">Аудирование</T><T muted>5 записей · 2 минуты</T></View>
+          <Ionicons name="play-circle" size={30} color={c.primary}/></Row>
+      </Pressable>
       {!due && <StoryShelf />}
       <Card style={{gap: space.md}}>
         <T v="heading">{due ? words(due) : total ? 'На сегодня всё' : 'Карточек пока нет'}</T>

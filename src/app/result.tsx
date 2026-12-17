@@ -67,6 +67,9 @@ export default function ResultScreen() {
         <T v="title" style={{textAlign:"center"}}>{title}</T>
         <T muted>{result.title}</T>
       </View>
+      {result.crystals > 0 && <Button kind="secondary"
+        title={'+' + result.crystals + ' 💎  ·  ' + (result.newPiece ? 'Пазл ' + result.newPiece + '/4' : 'Гардероб')}
+        onPress={() => router.push(result.newPiece === 4 ? '/puzzle' : '/wardrobe')} />}
       {result.chapter && (
         <Appear kind="pop" delay={200}>
           <Card style={{ alignItems: 'center', borderColor: c.accent, borderWidth: 2 }}>

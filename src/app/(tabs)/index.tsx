@@ -15,6 +15,7 @@ import { totalXp } from '@/store/achievements';
 import { useAppStore } from '@/store/app-store';
 import { streak } from '@/store/logic';
 import { latestSavedLesson, useSessionStore } from '@/store/session-store';
+import { decodeLook } from '@/store/wardrobe';
 import { Avatar } from '@/ui/Avatar';
 import { Button, Row, T } from '@/ui/components';
 import { days } from '@/ui/labels';
@@ -62,6 +63,7 @@ export default function PathScreen() {
   const router = useRouter();
   const { c } = useTheme();
   const { width } = useWindowDimensions();
+  const look = decodeLook(useAppStore(s=>s.settings.avatar));
   const span = Math.min(width, 550);
   const done = useAppStore(s => s.progress.completedLessons);
   const { units, lessons, next, allowed } = pathFor(done);
@@ -86,6 +88,10 @@ export default function PathScreen() {
   }, [jump]));
 
   function open(id: string) {
+    if (!useAppStore.getState().settings.onboarded && count === 0 && !resume) {
+      router.push('/onboarding');
+      return;
+    }
     useAppStore.getState().updateSettings({ onboarded: true });
     router.push({ pathname: '/lesson/[id]', params: { id } });
   }
@@ -133,7 +139,7 @@ export default function PathScreen() {
           } : undefined}>
             {decoration && <View pointerEvents="none" style={{ position: 'absolute', transform: [{ translateX: -x * 1.08 }] }}>
               {step % 8 === 2
-                ? <Friend size={size} />
+                ? <Friend size={size} look={look} />
                 : <Image source={require('../../../assets/sain/path/lake.svg')} style={{ width: size, height: size }} contentFit="contain" accessibilityLabel="" />}
             </View>}
             <View style={{ transform: [{ translateX: x }], maxWidth: span - Math.abs(x) * 2 - 12 }}>

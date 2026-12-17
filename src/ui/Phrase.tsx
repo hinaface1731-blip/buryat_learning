@@ -27,7 +27,7 @@ export function Bookmark({ id, title }: { id: string; title: string }) {
 export function Phrase({ item, bubble = false, translated = false, onHelp, onToggle }: { item: StudyItem; bubble?: boolean; translated?: boolean; onHelp?: () => void; onToggle?: (expanded: boolean) => void }) {
   const [index, select] = useState<number | null>(null);
   const { c } = useTheme();
-  const ink = bubble ? '#7435BE' : c.hint;
+  const ink = bubble ? '#193650' : c.text;
   const words = item.buryat.trim().split(/\s+/);
   const meaning = index === null ? null : glosses[item.id]?.[index];
   function choose(i: number) {
@@ -40,7 +40,7 @@ export function Phrase({ item, bubble = false, translated = false, onHelp, onTog
       {words.map((word, i) => <Pressable key={i} accessibilityRole="button" accessibilityLabel={word + ' · показать перевод'}
         accessibilityState={{ expanded: index === i }} onPress={() => choose(i)}
         style={{ minHeight: 44, justifyContent: 'center', maxWidth: '100%', paddingHorizontal: 3, borderRadius: 9, backgroundColor: index === i ? bubble ? '#F2E9FF' : c.hintBg : 'transparent' }}>
-        <Text style={{ color: ink, fontFamily: fonts.bold, fontSize: item.buryat.length > 23 ? 20 : 24, textDecorationLine: 'underline', textDecorationStyle: index === i ? 'solid' : 'dotted', ...(Platform.OS === 'web' && { textUnderlineOffset: 4 }) }}>{word}{i < words.length - 1 ? ' ' : ''}</Text>
+        <Text style={{ color: index === i ? (bubble ? '#7435BE' : c.hint) : ink, fontFamily: fonts.bold, fontSize: item.buryat.length > 23 ? 20 : 24, textDecorationLine: translated && index !== i ? 'none' : 'underline', textDecorationStyle: index === i ? 'solid' : 'dotted', ...(Platform.OS === 'web' && { textUnderlineOffset: 4 }) }}>{word}{i < words.length - 1 ? ' ' : ''}</Text>
       </Pressable>)}
     </View>
     {translated && index === null && <T muted style={{ textAlign: 'center' }}>{item.russian}</T>}

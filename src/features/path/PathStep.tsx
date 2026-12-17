@@ -1,3 +1,5 @@
+import { Person } from '@/features/character/Person';
+import { type Look } from '@/store/wardrobe';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image } from 'expo-image';
 import { useEffect, useState } from 'react';
@@ -31,7 +33,7 @@ function LessonRing({ fraction }: { fraction: number }) {
   </View>;
 }
 
-export function Friend({ size }: { size: number }) {
+export function Friend({ size, look }: { size: number; look?: Look | null }) {
   const reduce = useReduceMotion();
   const [offset] = useState(() => new Animated.Value(0));
   useEffect(() => {
@@ -42,7 +44,7 @@ export function Friend({ size }: { size: number }) {
     return () => float.stop();
   }, [offset, reduce]);
   return <Animated.View style={{ transform: [{ translateY: reduce ? 0 : offset }] }}>
-    <Image source={require('../../../assets/sain/path/pup.svg')} accessibilityLabel="" contentFit="contain" style={{ width: size, height: size }} />
+    {look ? <Person look={look} height={size} /> : <Image source={require('../../../assets/sain/path/pup.svg')} accessibilityLabel="" contentFit="contain" style={{ width: size, height: size }} />}
   </Animated.View>;
 }
 

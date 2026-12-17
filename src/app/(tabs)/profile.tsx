@@ -15,6 +15,8 @@ import { useAppStore, type ThemePref } from '@/store/app-store';
 import { DAILY_GOALS, streak } from '@/store/logic';
 import { useSessionStore } from '@/store/session-store';
 import { ART } from '@/ui/art';
+import { rewards } from '@/store/wardrobe';
+import { Crystals } from '@/features/character/Studio';
 import { Avatar, AVATAR_IDS, avatarLabel } from '@/ui/Avatar';
 import { Button, Card, OptionButton, ProgressBar, Row, Screen, T } from '@/ui/components';
 import { GOAL_LABELS } from '@/ui/labels';
@@ -56,7 +58,7 @@ export default function ProfileScreen() {
   ];
 
   const confirmReset = () => {
-    const msg = 'Удалить гостевой прогресс на устройстве — XP, серию, пройденные уроки и карточки повторения? Настройки сохранятся.';
+    const msg = 'Удалить гостевой прогресс на устройстве — XP, серию, пройденные уроки карточки, кристаллы и наряды? Персонаж тоже сбросится.';
     if (Platform.OS === 'web') {
       if (globalThis.confirm?.(msg)) reset();
       return;
@@ -71,11 +73,14 @@ export default function ProfileScreen() {
     <Screen scroll>
       <T v="title">Профиль</T>
       <View style={{ alignItems: 'center', gap: space.sm }}>
-        <Pressable accessibilityRole="button" accessibilityLabel={`Аватар: ${avatarLabel(settings.avatar)}. Изменить`} accessibilityState={{ expanded: picking }} onPress={() => setPicking(!picking)}>
+        <Pressable accessibilityRole="button" accessibilityLabel={`Аватар: ${avatarLabel(settings.avatar)}. Изменить`} onPress={() => router.push('/wardrobe')}>
           <Avatar id={settings.avatar} size={112} />
           <View style={[styles.editMark, { backgroundColor: c.primary, borderColor: c.bg }]}>
             <Ionicons name="pencil" size={15} color={c.onPrimary} />
           </View>
+        </Pressable>
+        <Pressable accessibilityRole="button" accessibilityState={{ expanded: picking }} onPress={() => setPicking(!picking)} style={{padding:10}}>
+          <T v="label" color={c.primary}>{picking?'Скрыть':'Готовые аватары'}</T>
         </Pressable>
         {picking && (
           <View style={styles.avatarGrid}>
@@ -112,6 +117,12 @@ export default function ProfileScreen() {
         )}
       </View>
 
+      <Pressable accessibilityRole="button" accessibilityLabel="Гардероб" onPress={()=>router.push('/wardrobe')}
+        style={{padding:14,borderRadius:18,backgroundColor:c.surface,borderWidth:2,borderBottomWidth:5,borderColor:c.border}}>
+        <Row><Ionicons name="shirt" size={29} color={c.primary} /><T v="heading" style={{flex:1}}>Гардероб</T>
+          <Crystals value={rewards(progress).gems} /><Ionicons name="chevron-forward" size={21} color={c.textMuted} /></Row>
+      </Pressable>
+      {!signedIn && SERVER_ENABLED && <Button title="Создать аккаунт" onPress={()=>router.push({pathname:'/onboarding',params:{mode:'register'}})} />}
       <View style={styles.statGrid}>
         {stats.map((s) => (
           <Card key={s.label} style={styles.stat}>

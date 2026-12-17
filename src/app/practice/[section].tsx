@@ -1,4 +1,4 @@
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import { Redirect, useLocalSearchParams, useRouter } from 'expo-router';
 import { useState } from 'react';
 
 import { hasSample } from '@/audio/AudioButton';
@@ -49,6 +49,7 @@ export default function PracticeSession() {
   const [queue] = useState(() => build(section, d, { collection, query: q, learnedOnly: learned === '1' }));
   const title = SECTION_TITLES[section as keyof typeof SECTION_TITLES] ?? 'Практикум';
 
+  if (section === 'listening' && !queue.length) return <Redirect href="/hearing" />;
   if (queue.length === 0) {
     return (
       <Screen>

@@ -7,6 +7,8 @@ import { Baikal } from '@/ui/Baikal';
 import { Phrase } from '@/ui/Phrase';
 import { SynthesisLink } from '@/audio/SynthesisLink';
 import { AudioButton } from '@/audio/AudioButton';
+import { useAppStore } from '@/store/app-store';
+import { Avatar } from '@/ui/Avatar';
 import { playSfx } from '@/audio/sfx';
 import type { VowelRowId } from '@/content/schema';
 import { checkBuryat, checkRussian, normalizeAnswer } from '@/engine/check';
@@ -91,16 +93,16 @@ export function NoteView({ ex }: { ex: Extract<Exercise, { type: 'note' }> }) {
 }
 
 function PhraseIntro({ item }: { item: StudyItem }) {
-  const [expanded, setExpanded] = useState(false);
+
   const { width, fontScale } = useWindowDimensions();
   const wide = width >= 820 && fontScale < 1.4;
   return (
     <View style={{ flexDirection: wide ? 'row' : 'column', gap: wide ? 44 : 15, alignItems: wide ? 'center' : 'stretch' }}>
       <View style={wide && { flex: 1 }}>
-        <Baikal><Phrase item={item} bubble onToggle={setExpanded} /></Baikal>
+        <Baikal><T v="title" color="#193650" style={{textAlign:'center'}}>{item.buryat}</T></Baikal>
       </View>
       <View style={{ ...(wide && { flex: 1 }), alignItems: 'center', gap: space.sm }}>
-        {(!expanded || wide) && <T v="title" style={{ textAlign: 'center' }}>{item.russian}</T>}
+        <T v="title" style={{ textAlign: 'center' }}>{item.russian}</T>
         <AudioButton id={item.id} autoPlay />
         <SynthesisLink id={item.id} phrase={item.buryat} />
         <UnverifiedBadge verified={item.verified} />
@@ -120,7 +122,7 @@ export function IntroView({ ex }: { ex: Extract<Exercise, { type: 'intro' }> }) 
       </T>
       {item.kind === 'word' && item.word.image && <Image source={ART[item.word.image]} style={styles.picture} contentFit="contain" loading="eager" accessibilityLabel="" accessible={false} />}
       <Row gap={space.lg}>
-        <View style={{ flexShrink: 1 }}><Phrase item={item} /></View>
+        <View style={{ flexShrink: 1 }}><T v="buryat">{item.buryat}</T></View>
         <AudioButton id={item.id} autoPlay />
       </Row>
       <T v="heading">{item.kind === 'letter' ? `называется «${item.russian}»` : item.russian}</T>
@@ -162,6 +164,8 @@ export function MultipleChoiceView({ ex, answered, onResult, onHelp }: ViewProps
   };
   const prompt = buryatOptions
     ? <T v="heading" color="#193650" style={{ textAlign: 'center', paddingVertical: 5 }}>{ex.prompt}</T>
+    : ex.stage === 'control' || ex.item.kind === 'letter' || !ex.item.buryat.trim().includes(' ')
+    ? <T v="heading" color="#193650" style={{textAlign:'center'}}>{ex.prompt}</T>
     : <Phrase key={ex.key} item={ex.item} bubble onHelp={answered ? undefined : onHelp} />;
   return (
     <View style={{ flexDirection: wide ? 'row' : 'column', gap: wide ? 44 : 14, alignItems: wide ? 'center' : 'stretch' }}>
@@ -532,6 +536,7 @@ export function BuildSentenceView({ ex, answered, onResult }: ViewProps<'build_s
 
 export function DialogueView({ ex, answered, onResult }: ViewProps<'dialogue'>) {
   const { c } = useTheme();
+  const avatar = useAppStore(s=>s.settings.avatar);
   // Реплики партнёра открываются сами до ближайшего хода ученика.
   const nextTurn = (from: number) => {
     let i = from;
@@ -589,12 +594,12 @@ export function DialogueView({ ex, answered, onResult }: ViewProps<'dialogue'>) 
             <Appear key={i} style={[styles.bubbleRow, { justifyContent: partner ? 'flex-start' : 'flex-end' }]}>
               {partner && <CharacterFace id="seseg" />}
               <View style={[styles.bubble, { backgroundColor: partner ? c.surface : c.surfaceAlt, borderColor: c.border }]}>
-                <Phrase item={line.item} />
+                <T v="heading">{line.item.buryat}</T>
                 <T v="caption" muted>
                   {line.item.russian}
                 </T>
               </View>
-              {!partner && <CharacterFace id="bair" />}
+              {!partner && <Avatar id={avatar} size={40} />}
             </Appear>
           );
         })}
